@@ -4,11 +4,15 @@
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Andi Bräu <freifunk@andi95.de>, 2021\n"
-"Language-Team: German (https://www.transifex.com/forderverein-freie-netzwerke-ev/teams/126043/de/)\n"
-"Content-Type: text/plain; charset=UTF-8\n"
+"PO-Revision-Date: 2021-10-26 12:53+0000\n"
+"Last-Translator: Paul Spooren <mail@aparcar.org>\n"
+"Language-Team: German <https://hosted.weblate.org/projects/openwrt/"
+"luciapplicationsexample/de/>\n"
 "Language: de\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.9-dev\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 #: utils/luci-app-example/htdocs/luci-static/resources/view/example/form.js:22
 msgid "A boolean option"
@@ -28,7 +32,7 @@ msgstr "Beispielformular"
 
 #: utils/luci-app-example/htdocs/luci-static/resources/view/example/form.js:10
 msgid "Example Form Configuration."
-msgstr "Beispielformularkonfiguration"
+msgstr "Beispielformularkonfiguration."
 
 #: utils/luci-app-example/htdocs/luci-static/resources/view/example/htmlview.js:16
 msgid "Example HTML Page"
