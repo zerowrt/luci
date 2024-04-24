@@ -1,17 +1,18 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: luci-app-lldpd\n"
-"PO-Revision-Date: 2021-04-06 15:55+0300\n"
-"Last-Translator: Anton Kikin <a.kikin@tano-systems.com>\n"
-"Language-Team: Tano Systems LLC\n"
+"POT-Creation-Date: 2018-05-23 18:25+0300\n"
+"PO-Revision-Date: 2024-04-23 05:41+0000\n"
+"Last-Translator: st7105 <st7105@gmail.com>\n"
+"Language-Team: Russian <https://hosted.weblate.org/projects/openwrt/"
+"luciapplicationslldpd/ru/>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n"
-"%100<10 || n%100>=20) ? 1 : 2);\n"
-"POT-Creation-Date: 2018-05-23 18:25+0300\n"
-"X-Generator: Poedit 2.3\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Weblate 5.5-dev\n"
 
 #: applications/luci-app-lldpd/htdocs/luci-static/resources/view/lldpd/status.js:52
 msgid "Administrative Status"
@@ -117,7 +118,7 @@ msgstr "Отключить отправку инвентарной информ�
 
 #: applications/luci-app-lldpd/htdocs/luci-static/resources/view/lldpd/config.js:390
 msgid "Disable advertising of kernel release, version and machine"
-msgstr ""
+msgstr "Отключите рекламу выпуска, версии ядра и машины"
 
 #: applications/luci-app-lldpd/htdocs/luci-static/resources/view/lldpd/status.js:150
 msgid "Disabled"
@@ -277,6 +278,8 @@ msgid ""
 "Kernel name (ie: Linux) will still be shared, and Inventory software version "
 "will be set to %s."
 msgstr ""
+"имя ядра (например, Linux) будет по-прежнему общим, а версия программного "
+"обеспечения Inventory будет установлена на %s."
 
 #: applications/luci-app-lldpd/htdocs/luci-static/resources/view/lldpd/config.js:449
 #: applications/luci-app-lldpd/root/usr/share/luci/menu.d/luci-app-lldpd.json:3
@@ -293,15 +296,15 @@ msgstr "Класс устройства LLDP-MED"
 
 #: applications/luci-app-lldpd/htdocs/luci-static/resources/view/lldpd/config.js:369
 msgid "LLDP-MED fast-start"
-msgstr ""
+msgstr "Быстрый запуск LLDP-MED"
 
 #: applications/luci-app-lldpd/htdocs/luci-static/resources/view/lldpd/config.js:373
 msgid "LLDP-MED fast-start tx-interval"
-msgstr ""
+msgstr "Быстрый старт LLDP-MED tx-interval"
 
 #: applications/luci-app-lldpd/htdocs/luci-static/resources/view/lldpd/config.js:338
 msgid "LLDP-MED policy"
-msgstr ""
+msgstr "Политика LLDP-MED"
 
 #: applications/luci-app-lldpd/htdocs/luci-static/resources/view/lldpd/config.js:417
 msgid "LLDPDU destination MAC"
@@ -363,7 +366,7 @@ msgstr "Media Endpoint (класс II)"
 
 #: applications/luci-app-lldpd/htdocs/luci-static/resources/view/lldpd/config.js:219
 msgid "Must be a greater than zero number optionally suffixed with \"ms\""
-msgstr ""
+msgstr "Должно быть числом, большим нуля, с дополнительным суффиксом \"ms\""
 
 #: applications/luci-app-lldpd/htdocs/luci-static/resources/view/lldpd/config.js:238
 msgid "Must be a number"
@@ -371,11 +374,11 @@ msgstr "Должно быть числом"
 
 #: applications/luci-app-lldpd/htdocs/luci-static/resources/view/lldpd/config.js:137
 msgid "Must start: 'coordinate ...', 'address ...' or 'elin ...'"
-msgstr ""
+msgstr "Должен начинаться: 'coordinate ...', 'address ...' или 'elin ...'"
 
 #: applications/luci-app-lldpd/htdocs/luci-static/resources/view/lldpd/config.js:363
 msgid "Must start: application ..."
-msgstr ""
+msgstr "Должно начинаться с: application ..."
 
 #: applications/luci-app-lldpd/htdocs/luci-static/resources/view/lldpd/status.js:195
 #: applications/luci-app-lldpd/htdocs/luci-static/resources/view/lldpd/status.js:206
@@ -475,7 +478,7 @@ msgstr "SONMP (NTDP, NDP, BNMP, BDP)"
 
 #: applications/luci-app-lldpd/htdocs/luci-static/resources/view/lldpd/config.js:33
 msgid "See syntax <a %s>here</a>."
-msgstr ""
+msgstr "Смотрите синтаксис <a %s>здесь</a>."
 
 #: applications/luci-app-lldpd/htdocs/luci-static/resources/view/lldpd/config.js:490
 msgid "Send CDP packets even if no CDP peer detected"
