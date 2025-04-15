@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-04-10 12:31+0000\n"
+"PO-Revision-Date: 2025-04-13 23:51+0000\n"
 "Last-Translator: Džiugas Januševičius <dziugas1959@hotmail.com>\n"
 "Language-Team: Lithuanian <https://hosted.weblate.org/projects/openwrt/"
 "luciapplicationsfilemanager/lt/>\n"
@@ -347,19 +347,19 @@ msgstr "Dydis"
 
 #: applications/luci-app-filemanager/htdocs/luci-static/resources/view/system/filemanager.js:834
 msgid "Sort by Last Modified"
-msgstr "(Su)Rūšiuoti pagal paskutinį kartą modifikuotą"
+msgstr "(Su-)Rūšiuoti pagal paskutinį kartą modifikuotą"
 
 #: applications/luci-app-filemanager/htdocs/luci-static/resources/view/system/filemanager.js:795
 msgid "Sort by Name"
-msgstr "(Su)Rūšiuoti pagal pavadinimą"
+msgstr "(Su-)Rūšiuoti pagal pavadinimą"
 
 #: applications/luci-app-filemanager/htdocs/luci-static/resources/view/system/filemanager.js:821
 msgid "Sort by Size"
-msgstr "(Su)Rūšiuoti pagal dydį"
+msgstr "(Su-)Rūšiuoti pagal dydį"
 
 #: applications/luci-app-filemanager/htdocs/luci-static/resources/view/system/filemanager.js:808
 msgid "Sort by Type"
-msgstr "(Su)Rūšiuoti pagal tipą"
+msgstr "(Su-)Rūšiuoti pagal tipą"
 
 #: applications/luci-app-filemanager/htdocs/luci-static/resources/view/system/filemanager.js:2071
 msgid "Successfully deleted %s: \"%s\"."
