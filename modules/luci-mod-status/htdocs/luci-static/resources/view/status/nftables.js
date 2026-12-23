@@ -795,24 +795,9 @@ return view.extend({
 		return node;
 	},
 
-	checkLegacyRules(ipt4save, ipt6save) {
-		const legacy = /\n-A |\n:(INPUT|FORWARD|OUTPUT|PREROUTING|POSTROUTING) (?!ACCEPT)[A-Z]+ /;
-
-		if (legacy.test(ipt4save) || legacy.test(ipt6save)) {
-			ui.addNotification(_('Legacy rules detected'), [
-				E('p', _('There are legacy iptables rules present on the system. Mixing iptables and nftables rules is discouraged and may lead to incomplete traffic filtering.')),
-				E('button', {
-					'class': 'btn cbi-button',
-					'click': function() { location.href = 'nftables/iptables' }
-				}, _('Open iptables rules overview…'))
-			], 'warning');
-		}
-	},
 
 	render([nft, ipt, ipt6]) {
 		const view = E('div');
-
-		this.checkLegacyRules(ipt, ipt6);
 
 		if (!Array.isArray(nft.nftables))
 			return E('em', _('No nftables ruleset loaded.'));

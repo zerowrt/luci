@@ -30,7 +30,26 @@ return view.extend({
 		body.appendChild(E('hr'));
 		body.appendChild(E('button', {
 			'class': 'cbi-button cbi-button-action important',
-			'click': ui.createHandlerFn(this, 'handleReboot')
+			'click': function () {
+				ui.showModal(_('Confirm Reboot'), [
+					E('p', {}, _('Are you sure you want to reboot the system?')),
+					E('button', {
+						'class': 'cbi-button cbi-button-action important',
+						'style': 'margin-left: 0px; background: red!important; border-color: red!important',
+						'click': function () {
+							ui.hideModal();
+							this.handleReboot();
+						}.bind(this)
+					}, _('Confirm')),
+					E('button', {
+						'class': 'btn cbi-button cbi-button-apply',
+						'style': 'margin-left: 20px',
+						'click': function () {
+							ui.hideModal();
+						}
+					}, _('Cancel'))
+				]);
+			}.bind(this)
 		}, _('Perform reboot')));
 
 		return body;

@@ -313,6 +313,7 @@ return view.extend({
 		o.rootPath = '/mnt';
 		o.value('/', _('Use as root filesystem (/)'));
 		o.value('/overlay', _('Use as external overlay (/overlay)'));
+		o.value('/opt', _('Use as docker root directory (/opt)'));
 		o.rmempty = false;
 
 		o = s.taboption('general', form.DummyValue, '__notice', _('Root preparation'));
