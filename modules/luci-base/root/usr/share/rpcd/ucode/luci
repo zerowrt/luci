@@ -641,19 +641,16 @@ const methods = {
 				}
 			}
 
-			/* Workaround for targets that do not enumerate  all netdevs in board.json */
-			if (uname().machine in [ 'x86_64' ] &&
-			    match(ports[0]?.device, /^eth\d+$/)) {
-				let bus = realpath(`/sys/class/net/${ports[0].device}/device/subsystem`);
-
+			/* x86 board.json does not enumerate every physical port. */
+			if (uname().machine in [ 'x86_64', 'i386', 'i686' ]) {
 				for (let netdev in lsdir('/sys/class/net')) {
-					if (!match(netdev, /^eth\d+$/))
+					if (!match(netdev, /^(eth|usb|lan)\d+$/) && netdev != 'wan')
+						continue;
+
+					if (!access(`/sys/class/net/${netdev}/device`))
 						continue;
 
 					if (length(filter(ports, port => port.device == netdev)))
-						continue;
-
-					if (realpath(`/sys/class/net/${netdev}/device/subsystem`) != bus)
 						continue;
 
 					push(ports, { role: 'unknown', device: netdev });
@@ -661,6 +658,95 @@ const methods = {
 			}
 
 			return { result: ports };
+		}
+	},
+
+	getCPUInfo: {
+		call: function() {
+			const cpuinfo = readfile('/proc/cpuinfo') || '';
+			const model = trim(match(cpuinfo, /model name\s*:\s*([^\n]+)/)?.[1] || uname().machine);
+			let threads = 0;
+			let package_id = '0';
+			const cores = {};
+
+			for (let line in split(cpuinfo, '\n')) {
+				if (match(line, /^processor\s*:/))
+					threads++;
+				else if (match(line, /^physical id\s*:/))
+					package_id = trim(split(line, ':')[1]);
+				else if (match(line, /^core id\s*:/))
+					cores[package_id + ':' + trim(split(line, ':')[1])] = true;
+			}
+
+			let freq_khz = 0;
+			for (let path in glob('/sys/devices/system/cpu/cpufreq/policy*/scaling_cur_freq')) {
+				const freq = +trim(readfile(path) || '0');
+				if (freq > freq_khz)
+					freq_khz = freq;
+			}
+			if (!freq_khz) {
+				const mhz = +match(cpuinfo, /cpu MHz\s*:\s*([0-9.]+)/)?.[1];
+				if (mhz)
+					freq_khz = mhz * 1000;
+			}
+
+			let temperature = null;
+			for (let hwmon in glob('/sys/class/hwmon/hwmon*')) {
+				const name = trim(readfile(hwmon + '/name') || '');
+				if (!(name in [ 'coretemp', 'k10temp', 'zenpower', 'cpu_thermal' ]))
+					continue;
+
+				for (let input in glob(hwmon + '/temp*_input')) {
+					const label = trim(readfile(replace(input, /_input$/, '_label')) || '');
+					const value = +trim(readfile(input) || '0') / 1000;
+					if (!value)
+						continue;
+					if (match(label, /^(Package id|Tctl|Tdie)/) || temperature == null)
+						temperature = value;
+					if (match(label, /^(Package id|Tctl|Tdie)/))
+						break;
+				}
+				if (temperature != null)
+					break;
+			}
+			if (temperature == null) {
+				for (let zone in glob('/sys/class/thermal/thermal_zone*')) {
+					const type = trim(readfile(zone + '/type') || '');
+					const value = +trim(readfile(zone + '/temp') || '0') / 1000;
+					if (value && match(type, /x86_pkg_temp|cpu-thermal/)) {
+						temperature = value;
+						break;
+					}
+				}
+			}
+
+			const core_count = length(keys(cores)) || threads;
+			const details = [];
+			if (freq_khz)
+				push(details, sprintf('%.0fMHz', freq_khz / 1000));
+			if (temperature != null)
+				push(details, sprintf('%.1f°C', temperature));
+
+			return {
+				cpuinfo: sprintf('%s x %dC %dT%s', model, core_count, threads,
+					length(details) ? sprintf(' (%s)', join(', ', details)) : ''),
+				cpufreq: freq_khz ? sprintf('%.0fMHz', freq_khz / 1000) : '',
+				temperature: temperature != null ? sprintf('%.1f°C', temperature) : ''
+			};
+		}
+	},
+
+	getCPUUsage: {
+		call: function() {
+			const fd = popen('/bin/busybox top -bn1');
+			if (!fd)
+				return { cpuusage: '?' };
+
+			const output = fd.read('all') || '';
+			fd.close();
+			const m = match(output, /([0-9]+)%\s+idle/);
+
+			return { cpuusage: m ? sprintf('%d%%', 100 - +m[1]) : '?' };
 		}
 	},
 

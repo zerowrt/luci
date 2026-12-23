@@ -9,7 +9,7 @@
 				"/www/luci-static/resources/view/status/include": [ "list" ]
 			},
 			"ubus": {
-				"luci": [ "getVersion", "getUnixtime", "getOdhcp6cStats" ],
+				"luci": [ "getVersion", "getUnixtime", "getOdhcp6cStats", "getCPUInfo", "getCPUUsage" ],
 				"file": [ "list", "read" ],
 				"system": [ "board", "info" ]
 			}
@@ -49,6 +49,15 @@
 		"read": {
 			"ubus": {
 				"dsl": [ "metrics" ]
+			}
+		}
+	},
+
+	"luci-mod-status-index-network-speed": {
+		"description": "Grant access to network speed display",
+		"read": {
+			"ubus": {
+				"network.device": [ "status" ]
 			}
 		}
 	},
