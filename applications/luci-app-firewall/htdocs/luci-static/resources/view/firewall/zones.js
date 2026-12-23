@@ -56,6 +56,51 @@ return view.extend({
 
 		o = s.option(form.Flag, 'drop_invalid', _('Drop invalid packets'));
 
+		/* Netfilter FullCone NAT support */
+
+		if (L.hasSystemFeature('fullcone')) {
+			o = s.option(form.RichListValue, "fullcone_type", _("Full Cone NAT"));
+			o.value('0', _("Disable"));
+			o.value('1', _("Nftables Fullcone nat"), _('Nftables based fullcone nat scheme.'));
+			o.value('2', _("Broadcom Fullcone nat"), _('Broadcom based fullcone nat scheme.'));
+			o.optional = false;
+			o.load = function (section_id) {
+				var fullcone = uci.get('firewall', section_id, 'fullcone');
+				var brcmfullcone = uci.get('firewall', section_id, 'brcmfullcone');
+				return (fullcone === '1')
+					? (brcmfullcone === '1' ? '2' : '1')
+					: '0';
+			};
+			o.write = function(section_id, value) {
+				uci.set('firewall', section_id, 'fullcone', value === '0' ? null : '1');
+				uci.set('firewall', section_id, 'brcmfullcone', value === '2' ? '1' : null);
+
+				if (value === '0') {
+					uci.set('firewall', '@zone[1]', 'fullcone6', '0');
+				}
+			};
+
+			/* nft-fullcone 6 */
+			o = s.option(form.RichListValue, "fullcone6", _("Full Cone NAT6"));
+			o.value('0', _("Disable"));
+			o.value('1', _("Enable"));
+			o.optional = false;
+			o.depends('fullcone_type', '1');
+			o.load = function (section_id) {
+				var fullcone6 = uci.get('firewall', '@zone[1]', 'fullcone6');
+				return (fullcone6 === '1') ? '1' : '0';
+			};
+			o.write = function(section_id, value) {
+				uci.set('firewall', '@zone[1]', 'fullcone6', value === '1' ? '1' : '0');
+			};
+		}
+
+		if (L.hasSystemFeature('ipv6')) {
+			o = s.option(form.Flag, 'nat6',
+				_('IPv6 NAT'),
+				_('Applicable to internet environments where the router is not assigned an IPv6 prefix, such as when using an upstream optical modem for dial-up.'));
+		};
+
 		let p = [
 			s.option(form.ListValue, 'input', _('Input', 'firewall input')),
 			s.option(form.ListValue, 'output', _('Output', 'firewall output')),

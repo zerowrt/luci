@@ -3,7 +3,8 @@
 		"description": "Grant access to firewall configuration",
 		"read": {
 			"file": {
-				"/etc/firewall.user": [ "read" ]
+				"/etc/firewall.user": [ "read" ],
+				"/etc/firewall4.user": [ "read" ]
 			},
 			"ubus": {
 				"file": [ "read" ],
@@ -13,7 +14,8 @@
 		},
 		"write": {
 			"file": {
-				"/etc/firewall.user": [ "write" ]
+				"/etc/firewall.user": [ "write" ],
+				"/etc/firewall4.user": [ "write" ]
 			},
 			"ubus": {
 				"file": [ "write" ]

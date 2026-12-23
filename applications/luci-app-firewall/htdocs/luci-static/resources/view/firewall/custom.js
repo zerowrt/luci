@@ -5,13 +5,13 @@
 
 return view.extend({
 	load() {
-		return L.resolveDefault(fs.read('/etc/firewall.user'), '');
+		return L.resolveDefault(fs.read('/etc/firewall4.user'), '');
 	},
 
 	handleSave(ev) {
 		const value = (document.querySelector('textarea').value || '').trim().replace(/\r\n/g, '\n') + '\n';
 
-		return fs.write('/etc/firewall.user', value).then(function(rc) {
+		return fs.write('/etc/firewall4.user', value).then(function(rc) {
 			document.querySelector('textarea').value = value;
 			ui.addNotification(null, E('p', _('Contents have been saved.')), 'info');
 			fs.exec('/etc/init.d/firewall', ['restart']);
@@ -23,7 +23,7 @@ return view.extend({
 	render(fwuser) {
 		return E([
 			E('h2', _('Firewall - Custom Rules')),
-			E('p', {}, _('Custom rules allow you to execute arbitrary iptables commands which are not otherwise covered by the firewall framework. The commands are executed after each firewall restart, right after the default ruleset has been loaded.')),
+			E('p', {}, _('Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded.')),
 			E('p', {}, E('textarea', { 'style': 'width:100%', 'rows': 25 }, [ fwuser != null ? fwuser : '' ]))
 		]);
 	},

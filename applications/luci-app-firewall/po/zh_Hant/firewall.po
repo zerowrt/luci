@@ -318,6 +318,7 @@ msgstr "丟棄無效封包"
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:234
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:229
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:213
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:86
 msgid "Enable"
 msgstr "啟用"
 
@@ -1582,3 +1583,44 @@ msgstr "有效防火牆標記"
 
 #~ msgid "Output"
 #~ msgstr "傳出"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:62
+msgid "Full Cone NAT"
+msgstr "全錐形 NAT"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:84
+msgid "Full Cone NAT6"
+msgstr "全錐形 NAT6"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:63
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:85
+msgid "Disable"
+msgstr "禁用"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:64
+msgid "Nftables Fullcone nat"
+msgstr "Nftables 全錐形 NAT"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:64
+msgid "Nftables based fullcone nat scheme."
+msgstr "基於 Nftables 的全錐形 NAT 方案。"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:65
+msgid "Broadcom Fullcone nat"
+msgstr "Broadcom 全錐形 NAT"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:65
+msgid "Broadcom based fullcone nat scheme."
+msgstr "基於博通的全錐型 NAT 方案。"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:100
+msgid "IPv6 NAT"
+msgstr "IPv6 網路地址轉換（NAT6）"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:101
+msgid "Applicable to internet environments where the router is not assigned an IPv6 prefix, such as when using an upstream optical modem for dial-up."
+msgstr "適用於沒有給路由分配 IPv6 前綴的上網環境，例如：上級光貓撥號"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
+msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
+msgstr "自訂規則允許您執行不屬於防火牆框架的任意 nft 命令。每次重啟防火牆時，這些命令在預設的規則運行後立即執行。"
