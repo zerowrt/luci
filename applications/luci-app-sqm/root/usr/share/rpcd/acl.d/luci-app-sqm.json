@@ -4,18 +4,18 @@
 		"read": {
 			"file": {
 				"/var/run/sqm/available_qdiscs": [ "list" ],
-				"/usr/lib/sqm/*.qos.help": [ "read" ]
+				"/usr/lib/sqm/*.qos.help": [ "read" ],
+				"/etc/init.d/sqm enable" : [ "exec" ],
+				"/etc/init.d/sqm start" : [ "exec" ]
 			},
 			"uci": [ "sqm" ],
 			"ubus": {
-				"file": [ "read", "list" ]
+				"file": [ "read", "list" ],
+				"luci": [ "setInitAction" ]
 			}
 		},
 		"write": {
-			"uci": [ "sqm" ],
-			"ubus": {
-				"rc": [ "init" ]
-			}
+			"uci": [ "sqm" ]
 		}
 	}
 }

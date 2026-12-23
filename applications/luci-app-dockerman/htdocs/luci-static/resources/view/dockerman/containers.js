@@ -101,8 +101,9 @@ return dm2.dv.extend({
 		s.addremove = false;
 		s.anonymous = true;
 
+		/*
 		const prune = s.option(form.Button, '_prune', null);
-		prune.inputtitle = `${dm2.ActionTypes['prune'].i18n} ${dm2.ActionTypes['prune'].e}`;
+		prune.inputtitle = `${dm2.ActionTypes['prune'].i18n}`;
 		prune.inputstyle = 'negative';
 		prune.onclick = L.bind(function(section_id, ev) {
 			return this.super('handleXHRTransfer', [{
@@ -122,6 +123,7 @@ return dm2.dv.extend({
 				noFileUpload: true,
 			}]);
 		}, this);
+		*/
 
 		const totals = calculateTotals();
 		let running_total = totals.running_total;
@@ -134,7 +136,7 @@ return dm2.dv.extend({
 		conSec.addremove = true;
 		conSec.sortable = true;
 		conSec.filterrow = true;
-		conSec.addbtntitle = `${dm2.ActionTypes['create'].i18n} ${dm2.ActionTypes['create'].e}`;
+		conSec.addbtntitle = `${dm2.ActionTypes['create'].i18n}`;
 		conSec.footer = [
 			`${_('Total')} ${container_list.length}`,
 			[
@@ -177,7 +179,6 @@ return dm2.dv.extend({
 	buildContainerActions(cont, idx) {
 		const view = this;
 		const isRunning = cont?.State === 'running';
-		const isRestarting = cont?.State === 'restarting';
 		const isPaused = cont?.State === 'paused';
 		const btns = [
 			E('button', {
@@ -189,20 +190,20 @@ return dm2.dv.extend({
 					dm2.ActionTypes['inspect'].i18n,
 					{showOutput: true, showSuccess: false}
 				)
-			}, [dm2.ActionTypes['inspect'].e]),
+			}, [dm2.ActionTypes['inspect'].i18n]),
 
 			E('button', {
 				'class': 'cbi-button cbi-button-positive edit',
 				'title': _('Edit this container'),
 				'click': () => window.location.href = `${view.dockerman_url}/container/${cont?.Id}`
-			}, [dm2.ActionTypes['edit'].e]),
+			}, [dm2.ActionTypes['edit'].i18n]),
 
 			(() => {
 				const icon = isRunning
-					? dm2.Types['container'].sub['pause'].e
+					? dm2.Types['container'].sub['pause'].i18n
 					: (isPaused 
-						? dm2.Types['container'].sub['unpause'].e
-						: dm2.Types['container'].sub['start'].e);
+						? dm2.Types['container'].sub['unpause'].i18n
+						: dm2.Types['container'].sub['start'].i18n);
 				const title = isRunning
 					? _('Pause this container')
 					: (isPaused ? _('Unpause this container') : _('Start this container'));
@@ -242,7 +243,7 @@ return dm2.dv.extend({
 					_('Restart'),
 					{showOutput: true, showSuccess: false}
 				)
-			}, [dm2.Types['container'].sub['restart'].e]),
+			}, [dm2.Types['container'].sub['restart'].i18n]),
 
 			E('button', {
 				'class': 'cbi-button cbi-button-neutral stop',
@@ -253,8 +254,8 @@ return dm2.dv.extend({
 					dm2.Types['container'].sub['stop'].i18n,
 					{showOutput: true, showSuccess: false}
 				),
-				'disabled' : !(isRunning || isPaused || isRestarting) ? true : null
-			}, [dm2.Types['container'].sub['stop'].e]),
+				'disabled' : !(isRunning || isPaused) ? true : null
+			}, [dm2.Types['container'].sub['stop'].i18n]),
 
 			E('button', {
 				'class': 'cbi-button cbi-button-negative kill',
@@ -265,8 +266,8 @@ return dm2.dv.extend({
 					dm2.Types['container'].sub['kill'].i18n,
 					{showOutput: true, showSuccess: false}
 				),
-				'disabled' : !(isRunning || isPaused || isRestarting) ? true : null
-			}, [dm2.Types['container'].sub['kill'].e]),
+				'disabled' : !(isRunning || isPaused) ? true : null
+			}, [dm2.Types['container'].sub['kill'].i18n]),
 
 			E('button', {
 				'class': 'cbi-button cbi-button-neutral export',
@@ -274,7 +275,7 @@ return dm2.dv.extend({
 				'click': () => {
 					window.location.href = `${view.dockerman_url}/container/export/${cont.Id}`;
 				}
-			}, [dm2.Types['container'].sub['export'].e]),
+			}, [dm2.Types['container'].sub['export'].i18n]),
 
 			E('div', {
 				'style': 'width: 20px',
@@ -290,7 +291,7 @@ return dm2.dv.extend({
 					dm2.ActionTypes['remove'].i18n,
 					{showOutput: true, showSuccess: false}
 				)
-			}, [dm2.ActionTypes['remove'].e]),
+			}, [dm2.ActionTypes['remove'].i18n]),
 
 			E('button', {
 				'class': 'cbi-button cbi-button-negative important remove',
@@ -301,62 +302,12 @@ return dm2.dv.extend({
 					_('Force Remove'),
 					{showOutput: true, showSuccess: false}
 				)
-			}, [dm2.ActionTypes['force_remove'].e]),
+			}, [dm2.ActionTypes['force_remove'].i18n]),
 		];
 
 		return E('td', { 
 			'class': 'td',
 		}, E('div', btns));
-	},
-
-	buildPortLinks(ports) {
-		// cont.Ports[] from GET /containers/json — flat array.
-		// Published ports have {IP, PrivatePort, PublicPort, Type}.
-		// Exposed-only ports omit IP and PublicPort: {PrivatePort, Type}.
-		if (!Array.isArray(ports) || ports.length === 0) return '';
-
-		const LOCAL_IPS = new Set(['0.0.0.0', '::']);
-
-		// Sort: published (has PublicPort) before exposed-only, then by PrivatePort
-		const sorted = [...ports].sort((a, b) => {
-			const aHasPub = a.PublicPort ? 1 : 0;
-			const bHasPub = b.PublicPort ? 1 : 0;
-			if (aHasPub !== bHasPub) return bHasPub - aHasPub;
-			return (a.PrivatePort || 0) - (b.PrivatePort || 0);
-		});
-
-		const lines = sorted.map(p => {
-			const ip   = p.IP || '';
-			const pub  = p.PublicPort || '';
-			const priv = p.PrivatePort || '';
-			const type = p.Type || '';
-
-			const isIPv6    = ip.includes(':');
-			const isLocal   = LOCAL_IPS.has(ip);
-			const displayIp = isIPv6 ? `[${ip}]` : ip;
-
-			let label;
-			if (pub && ip)  label = `${displayIp}:${pub}->${priv}/${type}`;
-			else if (pub)   label = `${pub}->${priv}/${type}`;
-			else            label = `${priv}/${type}`;
-
-			// Clickable link for published TCP ports only
-			if (type === 'tcp' && pub) {
-				const host = isLocal ? window.location.hostname : displayIp;
-				return E('div', {}, [
-					E('a', {
-						href: `http://${host}:${pub}`,
-						target: '_blank',
-						rel: 'noopener noreferrer',
-						title: _('Open in browser'),
-					}, [label]),
-				]);
-			}
-
-			return E('div', {}, [label]);
-		});
-
-		return E('div', {}, lines);
 	},
 
 	handleSave: null,
@@ -392,8 +343,26 @@ return dm2.dv.extend({
 				cid: cid,
 				_shortId: (cont?.Id || '').substring(0, 12),
 				Networks: this.parseNetworkLinksForContainer(network_list, cont?.NetworkSettings?.Networks || {}, true),
+				Command: cont.Command ? E('div', { 'style': 'word-break: break-all;' }, String(cont.Command)) : '',
 				Created: this.buildTimeString(cont?.Created) || '',
-				Ports: this.buildPortLinks(cont.Ports),
+				Ports: (Array.isArray(cont.Ports) && cont.Ports.length > 0)
+						? cont.Ports.map(p => {
+							const pub = p.PublicPort || '';
+							const priv = p.PrivatePort || '';
+							const type = p.Type || '';
+							const displayText = `${pub ? pub + ':' : ''}${priv}/${type}`;
+							if (!pub) {
+								return displayText;
+							}
+							const host = p.IP;
+							if (!host || host === '0.0.0.0' || host === '::') {
+								const onclick = `window.open((window.location.origin.match(/^(.+):\\d+$/) && window.location.origin.match(/^(.+):\\d+$/)[1] || window.location.origin) + ':${pub}', '_blank')`;
+								return `<a href="javascript:void(0);" onclick="${onclick}">${displayText}</a>`;
+							}
+							const urlHost = host.includes(':') ? `[${host}]` : host;
+							return `<a href="http://${urlHost}:${pub}" target="_blank">${displayText}</a>`;
+						}).join('<br/>')
+						: '',
 			});
 		}
 

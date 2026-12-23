@@ -8,31 +8,22 @@
 'require tools.widgets as widgets';
 
 return view.extend({
-	handleGetHelpText: function(script_name, tbl) {
-		return fs.read("/usr/lib/sqm/" + script_name + ".help").then(function (text) {
-			if (text)
-				return [script_name, text];
-		});
-	},
-
 	handleEnableSQM: rpc.declare({
-		object: 'rc',
-		method: 'init',
-		params: [ 'name', 'action' ],
-		reject: true
+		object: 'luci',
+		method: 'setInitAction',
+		params: [ 'sqm', 'enable' ],
+		expect: { result: false }
 	}),
 
 	load: function() {
 		return Promise.all([
 			L.resolveDefault(fs.list('/var/run/sqm/available_qdiscs'), []),
 			L.resolveDefault(fs.list('/usr/lib/sqm'), []).then(L.bind(function(scripts) {
-				var tasks = [], scriptHelpTbl = {};
-
+				var result = [];
 				for (var i = 0; i < scripts.length; i++)
 					if (scripts[i].name.search(/\.qos$/) != -1)
-						tasks.push(L.resolveDefault(this.handleGetHelpText(scripts[i].name, scriptHelpTbl), [scripts[i].name, null]));
-
-				return Promise.all(tasks);
+						result.push([scripts[i].name]);
+				return result;
 			}, this)),
 			uci.load('sqm')
 		]);
@@ -49,12 +40,10 @@ return view.extend({
 				E('button', {
 					'class': 'btn cbi-button-active',
 					'click': ui.createHandlerFn(this, function() {
-						return this.handleEnableSQM('sqm', 'enable').then(L.bind(function() {
-							return this.handleEnableSQM('sqm', 'start');
-						}, this)).then(function() {
+						return fs.exec('/etc/init.d/sqm', ['enable']).then(function() {
+							return fs.exec('/etc/init.d/sqm', ['start']);
+						}).then(function() {
 							location.reload();
-						}).catch(function(err) {
-							ui.addNotification(null, E('p', _("Failed to enable the sqm initscript: %s").format(err.message)), 'error');
 						});
 					})
 				}, _('Enable SQM'))
@@ -81,11 +70,8 @@ return view.extend({
 		o.rmempty = false;
 		o.write = L.bind(function(section, value) {
 			if (value == "1") {
-				this.handleEnableSQM('sqm', 'enable').then(function() {
-					ui.addNotification(null, E('p', _("The SQM GUI has just enabled the sqm initscript on your behalf. Remember to disable the sqm initscript manually under System Startup menu in case this change was not wished for.")));
-				}).catch(function(err) {
-					ui.addNotification(null, E('p', _("Failed to enable the sqm initscript: %s").format(err.message)), 'error');
-				});
+				this.handleEnableSQM();
+				ui.addNotification(null, E('p', _("The SQM GUI has just enabled the sqm initscript on your behalf. Remember to disable the sqm initscript manually under System Startup menu in case this change was not wished for.")));
 			}
 
 			return uci.set("sqm", section, "enabled", value);
@@ -122,14 +108,31 @@ return view.extend({
 		o.rmempty = false;
 
 		var qos_desc = "";
+		var hasIptables = L.hasSystemFeature('iptables');
+		var helpTexts = {
+			"layer_cake.qos": _("This uses the cake qdisc as a replacement for both htb as shaper and fq_codel as leaf qdisc.") + "<br />"
+				+ _("This exercises cake's diffserv profile(s) as different \"layers\" of priority.") + "<br />"
+				+ _("This script requires that cake is selected as qdisc, and forces its usage.") + "<br />"
+				+ _("See:") + " http://www.bufferbloat.net/projects/codel/wiki/Cake " + _("for more information"),
+			"piece_of_cake.qos": _("This just uses the cake qdisc as a replacement for both htb as shaper and fq_codel as leaf qdisc.") + "<br />"
+				+ _("It just does not come any simpler than this, in other words it truely is a \"piece of cake\".") + "<br />"
+				+ _("This script requires that cake is selected as qdisc, and forces its usage.") + "<br />"
+				+ _("See:") + " http://www.bufferbloat.net/projects/codel/wiki/Cake " + _("for more information"),
+			"simple.qos": _("BW-limited three-tier prioritisation scheme with your qdisc on each queue."),
+			"simplest.qos": _("Simplest possible configuration: HTB rate limiter with your qdisc attached."),
+			"simplest_tbf.qos": _("Simplest possible configuration (TBF): TBF rate limiter with your qdisc attached.") + "<br />"
+				+ _("TBF may give better performance than HTB on some architectures. This script forces fq_codel usage if cake is selected as qdisc.")
+		};
 		o = s.taboption("tab_qdisc", form.ListValue, "script", _("Queue setup script"));
-		for (i = 0; i < scripts.length; i++) {
-			o.value(scripts[i][0]);
-			qos_desc +=  "<p><b>" + scripts[i][0] + ":</b><br />";
-			if (scripts[i][1])
-				qos_desc += scripts[i][1] + "</p>";
-			else
-				qos_desc += "No help text</p>";
+		for (var i = 0; i < scripts.length; i++) {
+			var scriptName = scripts[i][0];
+			if (!hasIptables && scriptName.indexOf("simple") === 0) {
+				continue;
+			}
+			o.value(scriptName);
+			qos_desc += "<b>" + scriptName + ":</b><br />";
+			if (helpTexts[scriptName])
+				qos_desc += helpTexts[scriptName] + "</br></br>";
 		}
 		o.default = "piece_of_cake.qos";
 		o.rmempty = false;
@@ -137,10 +140,6 @@ return view.extend({
 
 		o = s.taboption("tab_qdisc", form.Flag, "qdisc_advanced", _("Advanced Configuration"), _("Advanced options will only be used as long as this box is checked."));
 		o.default = false;
-
-		o = s.taboption("tab_qdisc", form.Flag, "use_mq", _("Enable multi-queue config"), _("Enable multi-queue qdisc on supported hardware. If .qos script does not support mq this option is ignored."));
-		o.default = false;
-		o.depends("qdisc_advanced", "1");
 
 		o = s.taboption("tab_qdisc", form.ListValue, "squash_dscp", _("Squash DSCP (ingress)"), _("Squash DSCP markings on inbound packets"));
 		o.value("1", "SQUASH");

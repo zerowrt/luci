@@ -6,7 +6,6 @@
 'require rpc';
 'require view';
 'require dockerman.api as jsapi';
-'require baseclass';
 
 /*
 Copyright 2026
@@ -334,18 +333,18 @@ const container = Object.freeze({
 	exec_die: {e: '🪦', i18n: _('exec_die')},
 	export: {e: '📤⬇️', i18n: _('export')},
 	health_status: {e: '🩺⚕️', i18n: _('health_status')},
-	kill: {e: '☠️', i18n: _('kill')},
+	kill: {e: '☠️', i18n: _('Kill')},
 	oom: {e: '0️⃣🧠', i18n: _('oom')},
-	pause: {e: '⏸️', i18n: _('pause')},
+	pause: {e: '⏸️', i18n: _('Pause')},
 	rename: {e: '✍️', i18n: _('rename')},
 	resize: {e: '↔️', i18n: _('resize')},
-	restart: {e: '🔄', i18n: _('restart')},
-	start: {e: '▶️', i18n: _('start')},
-	stop: {e: '⏹️', i18n: _('stop')},
+	restart: {e: '🔄', i18n: _('Restart')},
+	start: {e: '▶️', i18n: _('Start')},
+	stop: {e: '⏹️', i18n: _('Stop')},
 	top: {e: '🔝', i18n: _('top')},
-	unpause: {e: '⏯️', i18n: _('unpause')},
-	update: {e: '✏️', i18n: _('update')},
-	prune: {e: '✂️', i18n: _('prune')},
+	unpause: {e: '⏯️', i18n: _('Unpause')},
+	update: {e: '✏️', i18n: _('Update')},
+	prune: {e: '✂️', i18n: _('Prune')},
 });
 
 
@@ -438,7 +437,7 @@ const dv = view.extend({
 	outputText: '', // Initialize output text
 
 	get dockerman_url() {
-		return L.url('admin/services/dockerman');
+		return L.url('admin/docker');
 	},
 
 	parseHeaders(headers, array) {
@@ -489,7 +488,7 @@ const dv = view.extend({
 
 	parseMemory(value) {
 		if (!value) return 0;
-		const rex = /^([0-9.]+) *([bkmgtp])?i? *[Bb]?/i;
+		const rex = /^([0-9.]+) *([bkmgt])?i? *[Bb]?/i;
 		let [, amount, unit] = rex.exec(value.toLowerCase());
 		amount = amount ? Number.parseFloat(amount) : 0;
 		switch (unit) {
@@ -1399,7 +1398,7 @@ const preferApi = (apiMethod, rpcMethod) => (...args) => {
 	return apiReady.then(([ok, host]) => ok ? apiMethod(...args) : rpcMethod(...args));
 };
 
-return baseclass.extend({
+return L.Class.extend({
 	Types: Types,
 	ActionTypes: ActionTypes,
 	ansiToHtml: ansiToHtml,

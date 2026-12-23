@@ -2,7 +2,6 @@
 'require form';
 'require fs';
 'require tools.widgets as widgets';
-'require view';
 
 /* 
 Copyright 2026
@@ -12,7 +11,7 @@ LICENSE: GPLv2.0
 */
 
 
-return view.extend({
+return L.view.extend({
 	render() {
 		const m = new form.Map('dockerd', _('Docker - Configuration'),
 			_('DockerMan is a simple docker manager client for LuCI'));
@@ -22,6 +21,18 @@ return view.extend({
 		s = m.section(form.NamedSection, 'globals', 'section', _('Global settings'));
 
 		t = s.tab('globals', _('Globals'));
+
+		o = s.taboption('globals', form.Flag, 'buildkit',
+			_('Enable BuildKit'),
+			_('BuildKit is an improved backend to replace the legacy builder.'));
+		o.rmempty = false;
+		o.optional = true;
+
+		o = s.taboption('globals', form.Flag, 'experimental',
+			_('Experimental Features'),
+			_('Enable Docker experimental features.'));
+		o.rmempty = false;
+		o.optional = true;
 
 		o = s.taboption('globals', form.Value, 'ps_flags',
 			_('Default ps flags'),
@@ -59,6 +70,24 @@ return view.extend({
 			_('Configure the default bridge network'));
 		o.placeholder = '172.17.0.1/16';
 		o.datatype = 'ipaddr';
+
+		o = s.taboption('globals', form.Value, 'http_proxy',
+			_('HTTP Proxy'),
+			_('Set the HTTP proxy for Docker (optional)'));
+		o.placeholder = _('Example: `http://proxy.example.com:3128`');
+		o.rmempty = true;
+
+		o = s.taboption('globals', form.Value, 'https_proxy',
+			_('HTTPS Proxy'),
+			_('Set the HTTPS proxy for Docker (optional)'));
+		o.placeholder = _('Example: `https://proxy.example.com:3128`');
+		o.rmempty = true;
+
+		o = s.taboption('globals', form.Value, 'no_proxy',
+			_('No Proxy (no_proxy)'),
+			_('Set addresses that bypass the proxy for Docker (optional, comma separated)'));
+		o.placeholder = _('Example: *.test.example.com,.example.org,127.0.0.0/8');
+		o.rmempty = true;
 
 		o = s.taboption('globals', form.DynamicList, 'registry_mirrors',
 			_('Registry Mirrors'),
@@ -105,7 +134,7 @@ return view.extend({
 			_('Destinations prefixed with a Registry host matching an entry in this table invoke its corresponding credentials.') + '<br/>' +
 			_('The first match is used.') + '<br/>' +
 			_('A Token is preferred over a Password.') + '<br/>' +
-			_('Tokens and Passwords are not encrypted in the uci configuration.'));
+			_('Tokes and Passwords are not encrypted in the uci configuration.'));
 		ss = o.subsection;
 		ss.anonymous = true;
 		ss.nodescriptions = true;
