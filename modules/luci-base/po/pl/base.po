@@ -17243,79 +17243,79 @@ msgstr "… i %d więcej."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:34
 msgid "Confirm Reboot"
-msgstr "Confirm Reboot"
+msgstr "Potwierdź ponowne uruchomienie"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:35
 msgid "Are you sure you want to reboot the system?"
-msgstr "Are you sure you want to reboot the system?"
+msgstr "Czy na pewno chcesz uruchomić ponownie system?"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:43
 msgid "Confirm"
-msgstr "Confirm"
+msgstr "Potwierdź"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:265
 msgid "Refresh interval"
-msgstr "Refresh interval"
+msgstr "Interwał odświeżania"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:265
 msgid "Refresh interval in seconds"
-msgstr "Refresh interval in seconds"
+msgstr "Interwał odświeżania w sekundach"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:316
 msgid "Use as docker root directory (/opt)"
-msgstr "Use as docker root directory (/opt)"
+msgstr "Użyj jako katalogu głównego docker (/opt)"
 
 #: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:76
 msgid "NFtables Firewall"
-msgstr "NFtables Firewall"
+msgstr "Zapora NFtables"
 
 #: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:88
 msgid "IPtables Firewall"
-msgstr "IPtables Firewall"
+msgstr "Zapora IPtables"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:121
 msgid "CPU usage"
-msgstr "CPU usage"
+msgstr "Użycie CPU"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:122
 msgid "Help & Feedback"
-msgstr "Help & Feedback"
+msgstr "Pomoc i opinie"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:123
 msgid "Project Website"
-msgstr "Project Website"
+msgstr "Strona internetowa projektu"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:124
 msgid "Issue Feedback"
-msgstr "Issue Feedback"
+msgstr "Zgłaszanie problemów"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:125
 msgid "Donation Address"
-msgstr "Donation Address"
+msgstr "Adres do darowizn"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:130
 msgid "Temperature"
-msgstr "Temperature"
+msgstr "Temperatura"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:15
 msgid "Network Speed"
-msgstr "Network Speed"
+msgstr "Szybkość sieci"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:32
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
 msgid "Download Rate (RX)"
-msgstr "Download Rate (RX)"
+msgstr "Szybkość pobierania (RX)"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:33
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
 msgid "Upload Rate (TX)"
-msgstr "Upload Rate (TX)"
+msgstr "Szybkość wysyłania (TX)"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
 msgid "Calculating..."
-msgstr "Calculating..."
+msgstr "Obliczanie..."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
-msgstr "No active network interfaces"
+msgstr "Brak aktywnych interfejsów sieciowych"

@@ -3715,7 +3715,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1016
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1057
 msgid "Disable"
-msgstr "Dezactivați"
+msgstr "Dezactivează"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:802
 msgid ""
@@ -16924,79 +16924,79 @@ msgstr "… și încă %d."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:34
 msgid "Confirm Reboot"
-msgstr "Confirm Reboot"
+msgstr "Confirmă repornirea"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:35
 msgid "Are you sure you want to reboot the system?"
-msgstr "Are you sure you want to reboot the system?"
+msgstr "Sigur doriți să reporniți sistemul?"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:43
 msgid "Confirm"
-msgstr "Confirm"
+msgstr "Confirmă"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:265
 msgid "Refresh interval"
-msgstr "Refresh interval"
+msgstr "Interval de reîmprospătare"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:265
 msgid "Refresh interval in seconds"
-msgstr "Refresh interval in seconds"
+msgstr "Interval de reîmprospătare în secunde"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:316
 msgid "Use as docker root directory (/opt)"
-msgstr "Use as docker root directory (/opt)"
+msgstr "Utilizează ca director rădăcină docker (/opt)"
 
 #: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:76
 msgid "NFtables Firewall"
-msgstr "NFtables Firewall"
+msgstr "Firewall NFtables"
 
 #: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:88
 msgid "IPtables Firewall"
-msgstr "IPtables Firewall"
+msgstr "Firewall IPtables"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:121
 msgid "CPU usage"
-msgstr "CPU usage"
+msgstr "Utilizarea CPU"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:122
 msgid "Help & Feedback"
-msgstr "Help & Feedback"
+msgstr "Ajutor și feedback"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:123
 msgid "Project Website"
-msgstr "Project Website"
+msgstr "Site-ul web al proiectului"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:124
 msgid "Issue Feedback"
-msgstr "Issue Feedback"
+msgstr "Feedback privind problemele"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:125
 msgid "Donation Address"
-msgstr "Donation Address"
+msgstr "Adresă pentru donații"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:130
 msgid "Temperature"
-msgstr "Temperature"
+msgstr "Temperatură"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:15
 msgid "Network Speed"
-msgstr "Network Speed"
+msgstr "Viteza rețelei"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:32
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
 msgid "Download Rate (RX)"
-msgstr "Download Rate (RX)"
+msgstr "Rată de descărcare (RX)"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:33
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
 msgid "Upload Rate (TX)"
-msgstr "Upload Rate (TX)"
+msgstr "Rată de încărcare (TX)"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
 msgid "Calculating..."
-msgstr "Calculating..."
+msgstr "Se calculează..."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
-msgstr "No active network interfaces"
+msgstr "Nicio interfață de rețea activă"

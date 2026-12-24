@@ -3660,7 +3660,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1016
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1057
 msgid "Disable"
-msgstr "無効"
+msgstr "無効化"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:802
 msgid ""
@@ -16501,79 +16501,79 @@ msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:34
 msgid "Confirm Reboot"
-msgstr "Confirm Reboot"
+msgstr "再起動の確認"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:35
 msgid "Are you sure you want to reboot the system?"
-msgstr "Are you sure you want to reboot the system?"
+msgstr "システムを再起動してもよろしいですか？"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:43
 msgid "Confirm"
-msgstr "Confirm"
+msgstr "確認"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:265
 msgid "Refresh interval"
-msgstr "Refresh interval"
+msgstr "更新間隔"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:265
 msgid "Refresh interval in seconds"
-msgstr "Refresh interval in seconds"
+msgstr "更新間隔（秒）"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:316
 msgid "Use as docker root directory (/opt)"
-msgstr "Use as docker root directory (/opt)"
+msgstr "docker ルートディレクトリとして使用 (/opt)"
 
 #: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:76
 msgid "NFtables Firewall"
-msgstr "NFtables Firewall"
+msgstr "NFtables ファイアウォール"
 
 #: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:88
 msgid "IPtables Firewall"
-msgstr "IPtables Firewall"
+msgstr "IPtables ファイアウォール"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:121
 msgid "CPU usage"
-msgstr "CPU usage"
+msgstr "CPU 使用率"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:122
 msgid "Help & Feedback"
-msgstr "Help & Feedback"
+msgstr "ヘルプとフィードバック"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:123
 msgid "Project Website"
-msgstr "Project Website"
+msgstr "プロジェクトのウェブサイト"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:124
 msgid "Issue Feedback"
-msgstr "Issue Feedback"
+msgstr "問題のフィードバック"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:125
 msgid "Donation Address"
-msgstr "Donation Address"
+msgstr "寄付先アドレス"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:130
 msgid "Temperature"
-msgstr "Temperature"
+msgstr "温度"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:15
 msgid "Network Speed"
-msgstr "Network Speed"
+msgstr "ネットワーク速度"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:32
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
 msgid "Download Rate (RX)"
-msgstr "Download Rate (RX)"
+msgstr "ダウンロード速度 (RX)"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:33
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
 msgid "Upload Rate (TX)"
-msgstr "Upload Rate (TX)"
+msgstr "アップロード速度 (TX)"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
 msgid "Calculating..."
-msgstr "Calculating..."
+msgstr "計算中..."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
-msgstr "No active network interfaces"
+msgstr "アクティブなネットワークインターフェースがありません"

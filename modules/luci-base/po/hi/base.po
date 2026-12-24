@@ -3551,7 +3551,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1016
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1057
 msgid "Disable"
-msgstr ""
+msgstr "अक्षम करें"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:802
 msgid ""
@@ -16106,79 +16106,79 @@ msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:34
 msgid "Confirm Reboot"
-msgstr "Confirm Reboot"
+msgstr "पुनरारंभ की पुष्टि करें"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:35
 msgid "Are you sure you want to reboot the system?"
-msgstr "Are you sure you want to reboot the system?"
+msgstr "क्या आप निश्चित हैं कि आप सिस्टम को पुनरारंभ करना चाहते हैं?"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:43
 msgid "Confirm"
-msgstr "Confirm"
+msgstr "पुष्टि करें"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:265
 msgid "Refresh interval"
-msgstr "Refresh interval"
+msgstr "ताज़ा अंतराल"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:265
 msgid "Refresh interval in seconds"
-msgstr "Refresh interval in seconds"
+msgstr "सेकंड में ताज़ा अंतराल"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:316
 msgid "Use as docker root directory (/opt)"
-msgstr "Use as docker root directory (/opt)"
+msgstr "docker रूट निर्देशिका के रूप में उपयोग करें (/opt)"
 
 #: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:76
 msgid "NFtables Firewall"
-msgstr "NFtables Firewall"
+msgstr "NFtables फ़ायरवॉल"
 
 #: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:88
 msgid "IPtables Firewall"
-msgstr "IPtables Firewall"
+msgstr "IPtables फ़ायरवॉल"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:121
 msgid "CPU usage"
-msgstr "CPU usage"
+msgstr "CPU उपयोग"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:122
 msgid "Help & Feedback"
-msgstr "Help & Feedback"
+msgstr "सहायता और प्रतिक्रिया"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:123
 msgid "Project Website"
-msgstr "Project Website"
+msgstr "परियोजना वेबसाइट"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:124
 msgid "Issue Feedback"
-msgstr "Issue Feedback"
+msgstr "समस्या प्रतिक्रिया"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:125
 msgid "Donation Address"
-msgstr "Donation Address"
+msgstr "दान पता"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:130
 msgid "Temperature"
-msgstr "Temperature"
+msgstr "तापमान"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:15
 msgid "Network Speed"
-msgstr "Network Speed"
+msgstr "नेटवर्क गति"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:32
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
 msgid "Download Rate (RX)"
-msgstr "Download Rate (RX)"
+msgstr "डाउनलोड दर (RX)"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:33
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
 msgid "Upload Rate (TX)"
-msgstr "Upload Rate (TX)"
+msgstr "अपलोड दर (TX)"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
 msgid "Calculating..."
-msgstr "Calculating..."
+msgstr "गणना हो रही है..."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
-msgstr "No active network interfaces"
+msgstr "कोई सक्रिय नेटवर्क इंटरफ़ेस नहीं"

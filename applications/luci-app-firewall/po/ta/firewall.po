@@ -1633,23 +1633,23 @@ msgstr "Full Cone NAT6"
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:63
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:85
 msgid "Disable"
-msgstr "Disable"
+msgstr "முடக்கு"
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:64
 msgid "Nftables Fullcone nat"
-msgstr "Nftables Fullcone nat"
+msgstr "Nftables Fullcone NAT"
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:64
 msgid "Nftables based fullcone nat scheme."
-msgstr "Nftables based fullcone nat scheme."
+msgstr "Nftables அடிப்படையிலான Fullcone NAT திட்டம்."
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:65
 msgid "Broadcom Fullcone nat"
-msgstr "Broadcom Fullcone nat"
+msgstr "Broadcom Fullcone NAT"
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:65
 msgid "Broadcom based fullcone nat scheme."
-msgstr "Broadcom based fullcone nat scheme."
+msgstr "Broadcom அடிப்படையிலான Fullcone NAT திட்டம்."
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:100
 msgid "IPv6 NAT"
@@ -1657,8 +1657,8 @@ msgstr "IPv6 NAT"
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:101
 msgid "Applicable to internet environments where the router is not assigned an IPv6 prefix, such as when using an upstream optical modem for dial-up."
-msgstr "Applicable to internet environments where the router is not assigned an IPv6 prefix, such as when using an upstream optical modem for dial-up."
+msgstr "ரவுட்டருக்கு IPv6 முன்னொட்டு ஒதுக்கப்படாத இணையச் சூழல்களுக்குப் பொருந்தும், எடுத்துக்காட்டாக மேல்நிலை ஆப்டிகல் மோடமை டயல்-அப்பிற்குப் பயன்படுத்தும்போது."
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
-msgstr "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
+msgstr "தனிப்பயன் விதிகள், ஃபயர்வால் கட்டமைப்பில் இல்லாத தன்னிச்சையான nft கட்டளைகளை இயக்க உங்களை அனுமதிக்கின்றன. இயல்புநிலை விதித்தொகுப்பு ஏற்றப்பட்ட உடனேயே, ஒவ்வொரு ஃபயர்வால் மறுதொடக்கத்திற்குப் பிறகும் விதிகள் இயக்கப்படுகின்றன."
