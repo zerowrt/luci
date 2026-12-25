@@ -1228,12 +1228,12 @@ msgstr "XTCP 访问者隧道协议。"
 
 #: applications/luci-app-frpc/root/usr/share/luci/menu.d/luci-app-frpc.json:4
 msgid "frp"
-msgstr "frp"
+msgstr "Frp 客户端"
 
 #: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:1403
 #: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:1410
 msgid "frp Client"
-msgstr "frp 客户端"
+msgstr "Frp 客户端"
 
 #: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:529
 msgid ""

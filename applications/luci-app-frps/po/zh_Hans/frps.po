@@ -747,7 +747,7 @@ msgstr "frp"
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:963
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:970
 msgid "frp Server"
-msgstr "frp 服务器"
+msgstr "Frp 服务器"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:633
 msgid "frps operations handled by this HTTP plugin."
