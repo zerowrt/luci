@@ -1488,3 +1488,7 @@ msgstr "Routerə IPv6 prefiksi təyin edilmədiyi internet mühitlərinə tətbi
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "Xüsusi qaydalar, firewall çərçivəsi tərəfindən əhatə olunmayan ixtiyari nft əmrlərini icra etməyə imkan verir. Qaydalar hər firewall yenidən başladıldıqdan sonra, standart qaydalar dəsti yükləndikdən dərhal sonra icra olunur."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "TCP tıxac nəzarəti"

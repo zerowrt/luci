@@ -1712,3 +1712,7 @@ msgstr "Infheidhme maidir le timpeallachtaí idirlín nach sannfar réimír IPv6
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "Ligeann rialacha saincheaptha duit orduithe nft treallacha a fhorghníomhú nach bhfuil clúdaithe ag creat an bhalla dóiteáin. Forghníomhaítear na rialacha tar éis gach atosú balla dóiteáin, díreach tar éis an tacar rialacha réamhshocraithe a luchtú."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "Rialú plódaithe TCP"

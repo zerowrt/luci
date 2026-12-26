@@ -1690,3 +1690,7 @@ msgstr "上流の光モデムでダイヤルアップする場合など、ルー
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "カスタムルールでは、ファイアウォールフレームワークでカバーされていない任意の nft コマンドを実行できます。ルールは、ファイアウォールが再起動されるたびに、デフォルトのルールセットが読み込まれた直後に実行されます。"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "TCP輻輳制御"

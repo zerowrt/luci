@@ -1529,3 +1529,7 @@ msgstr "Gjelder for internettmiljøer der ruteren ikke er tildelt et IPv6-prefik
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "Tilpassede regler lar deg kjøre vilkårlige nft-kommandoer som ellers ikke dekkes av brannmur-rammeverket. Reglene kjøres etter hver omstart av brannmuren, rett etter at standard regelsett er lastet inn."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "TCP-overbelastningskontroll"

@@ -1621,3 +1621,7 @@ msgstr "חל על סביבות אינטרנט שבהן לנתב לא מוקצי�
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "כללים מותאמים אישית מאפשרים לך לבצע פקודות nft שרירותיות שאינן מכוסות על ידי מסגרת חומת האש. הכללים מבוצעים לאחר כל הפעלה מחדש של חומת האש, מיד לאחר טעינת מערך הכללים המוגדר כברירת מחדל."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "בקרת עומס TCP"

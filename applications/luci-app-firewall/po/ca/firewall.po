@@ -1702,3 +1702,7 @@ msgstr "Applicable a entorns d'internet on no s'assigna un prefix IPv6 al router
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "Les regles personalitzades us permeten executar ordres nft arbitràries que, altrament, no cobreix el marc del tallafoc. Les regles s'executen després de cada reinici del tallafoc, just després de carregar el conjunt de regles per defecte."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "Control de congestió TCP"

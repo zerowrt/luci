@@ -1709,3 +1709,7 @@ msgstr "Se aplică mediilor de internet în care routerului nu i se atribuie un 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "Regulile personalizate vă permit să executați comenzi nft arbitrare care nu sunt acoperite în alt mod de cadrul firewallului. Regulile sunt executate după fiecare repornire a firewallului, imediat după încărcarea setului de reguli implicit."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "Controlul congestiei TCP"

@@ -1633,3 +1633,7 @@ msgstr "ينطبق على بيئات الإنترنت التي لا يُخصص �
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "تسمح لك القواعد المخصصة بتنفيذ أوامر nft عشوائية لا يغطيها إطار عمل جدار الحماية بخلاف ذلك. تُنفذ القواعد بعد كل إعادة تشغيل لجدار الحماية، مباشرة بعد تحميل مجموعة القواعد الافتراضية."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "التحكم في ازدحام TCP"

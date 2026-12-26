@@ -1520,3 +1520,7 @@ msgstr "Приложимо за интернет среди, в които на 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "Потребителските правила ви позволяват да изпълнявате произволни команди nft, които иначе не са обхванати от рамката на защитната стена. Правилата се изпълняват след всяко рестартиране на защитната стена, веднага след зареждането на набора от правила по подразбиране."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "Контрол на претоварването на TCP"

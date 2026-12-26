@@ -1548,3 +1548,7 @@ msgstr "Platí pre internetové prostredia, v ktorých smerovač nedostane pride
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "Vlastné pravidlá vám umožňujú spúšťať ľubovoľné príkazy nft, ktoré nie sú inak pokryté rámcom firewallu. Pravidlá sa spúšťajú po každom reštarte firewallu, hneď po načítaní predvolenej sady pravidiel."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "Riadenie zahltenia TCP"

@@ -1493,3 +1493,7 @@ msgstr "Berkenaan untuk persekitaran internet di mana penghala tidak diberikan a
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "Peraturan tersuai membenarkan anda melaksanakan arahan nft sewenang-wenangnya yang tidak diliputi oleh rangka kerja tembok api. Peraturan dilaksanakan selepas setiap mulakan semula tembok api, sejurus selepas set peraturan lalai dimuatkan."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "Kawalan kesesakan TCP"

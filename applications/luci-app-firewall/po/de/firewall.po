@@ -1717,3 +1717,7 @@ msgstr "Anwendbar auf Internetumgebungen, in denen dem Router kein IPv6-Präfix 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "Benutzerdefinierte Regeln ermöglichen es Ihnen, beliebige nft-Befehle auszuführen, die anderweitig nicht vom Firewall-Framework abgedeckt werden. Die Regeln werden nach jedem Neustart der Firewall ausgeführt, direkt nachdem der Standardregelsatz geladen wurde."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "TCP-Staukontrolle"

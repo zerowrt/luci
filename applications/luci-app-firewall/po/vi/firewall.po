@@ -1676,3 +1676,7 @@ msgstr "Áp dụng cho các môi trường internet mà bộ định tuyến kh�
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "Các quy tắc tùy chỉnh cho phép bạn thực thi các lệnh nft tùy ý không được khung tường lửa bao phủ. Các quy tắc được thực thi sau mỗi lần khởi động lại tường lửa, ngay sau khi bộ quy tắc mặc định đã được tải."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "Kiểm soát tắc nghẽn TCP"

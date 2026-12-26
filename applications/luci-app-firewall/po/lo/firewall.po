@@ -1626,3 +1626,7 @@ msgstr "ໃຊ້ໄດ້ກັບສະພາບແວດລ້ອມອິນ
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "ກົດທີ່ກຳນົດເອງອະນຸຍາດໃຫ້ທ່ານປະຕິບັດຄຳສັ່ງ nft ໃດໆທີ່ບໍ່ໄດ້ຮັບການຄຸ້ມຄອງໂດຍກອບໄຟວໍ. ກົດຈະຖືກປະຕິບັດຫຼັງຈາກການເລີ່ມໄຟວໍຄືນໃໝ່ແຕ່ລະຄັ້ງ, ທັນທີຫຼັງຈາກໂຫຼດຊຸດກົດເລີ່ມຕົ້ນແລ້ວ."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "ການຄວບຄຸມຄວາມແອອັດ TCP"

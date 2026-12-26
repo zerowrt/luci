@@ -1495,3 +1495,7 @@ msgstr "ज्या इंटरनेट वातावरणात राउ
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "सानुकूल नियम तुम्हाला अनियंत्रित nft कमांड कार्यान्वित करण्याची परवानगी देतात जे अन्यथा फायरवॉल फ्रेमवर्कद्वारे समाविष्ट नाहीत. डीफॉल्ट नियमसंच लोड झाल्यानंतर लगेचच, प्रत्येक फायरवॉल रीस्टार्टनंतर नियम कार्यान्वित केले जातात."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "TCP गर्दी नियंत्रण"

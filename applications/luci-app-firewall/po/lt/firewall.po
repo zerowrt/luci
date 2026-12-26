@@ -1707,3 +1707,7 @@ msgstr "Tinka interneto aplinkoms, kuriose maršrutizatoriui nėra priskirtas IP
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "Pasirinktinės taisyklės leidžia vykdyti savavališkas nft komandas, kurių kitaip neapima ugniasienės sistema. Taisyklės vykdomos po kiekvieno ugniasienės paleidimo iš naujo, iš karto įkėlus numatytąjį taisyklių rinkinį."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "TCP perkrovos valdymas"

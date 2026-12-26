@@ -1722,3 +1722,7 @@ msgstr "Olyan internetes környezetekre vonatkozik, ahol az útválasztó nem ka
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "Az egyéni szabályok lehetővé teszik tetszőleges nft parancsok végrehajtását, amelyekre a tűzfal-keretrendszer egyébként nem terjed ki. A szabályok minden tűzfal-újraindítás után, közvetlenül az alapértelmezett szabálykészlet betöltése után futnak le."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "TCP torlódásvezérlés"

@@ -1662,3 +1662,7 @@ msgstr "ரவுட்டருக்கு IPv6 முன்னொட்டு
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "தனிப்பயன் விதிகள், ஃபயர்வால் கட்டமைப்பில் இல்லாத தன்னிச்சையான nft கட்டளைகளை இயக்க உங்களை அனுமதிக்கின்றன. இயல்புநிலை விதித்தொகுப்பு ஏற்றப்பட்ட உடனேயே, ஒவ்வொரு ஃபயர்வால் மறுதொடக்கத்திற்குப் பிறகும் விதிகள் இயக்கப்படுகின்றன."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "TCP நெரிசல் கட்டுப்பாடு"

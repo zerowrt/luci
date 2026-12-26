@@ -1697,3 +1697,7 @@ msgstr "Yönlendiriciye IPv6 öneki atanmayan internet ortamları için uygundur
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "Özel kurallar, güvenlik duvarı çerçevesi tarafından başka şekilde kapsanmayan keyfi nft komutlarını çalıştırmanıza olanak tanır. Kurallar, her güvenlik duvarı yeniden başlatılmasından sonra, varsayılan kural kümesi yüklendikten hemen sonra çalıştırılır."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "TCP tıkanıklık denetimi"

@@ -1723,3 +1723,7 @@ msgstr "Applicable aux environnements Internet où le routeur ne se voit pas att
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "Les règles personnalisées vous permettent d'exécuter des commandes nft arbitraires qui ne sont pas couvertes par le cadre du pare-feu. Les règles sont exécutées après chaque redémarrage du pare-feu, juste après le chargement de l'ensemble de règles par défaut."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "Contrôle de congestion TCP"

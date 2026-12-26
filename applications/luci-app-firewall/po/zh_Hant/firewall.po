@@ -1624,3 +1624,7 @@ msgstr "適用於路由器未被分配 IPv6 前綴的網際網路環境，例如
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
 msgstr "自訂規則可讓您執行防火牆框架未涵蓋的任意 nft 命令。這些規則會在每次防火牆重新啟動後、預設規則集載入後立即執行。"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
+msgid "TCP congestion control"
+msgstr "TCP 壅塞控制"
