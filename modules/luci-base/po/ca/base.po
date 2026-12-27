@@ -17395,3 +17395,19 @@ msgstr "Calculant..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "No hi ha interfícies de xarxa actives"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "Canvia la contrasenya de l'administrador per accedir al dispositiu"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "Mida del registre del sistema"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: Estableix la mida màxima del fitxer de registre i del buffer de registre, tret que la mida del buffer s'especifiqui per separat"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: Estableix la mida màxima del buffer de registre independentment de la mida màxima del fitxer de registre; per defecte és el mateix màxim que per a la mida del fitxer de registre"

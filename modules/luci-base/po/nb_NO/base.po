@@ -16318,3 +16318,19 @@ msgstr "Beregner..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "Ingen aktive nettverksgrensesnitt"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "Endrer administratorpassordet for tilgang til enheten"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "Størrelse på systemlogg"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: Angir maksimal størrelse på loggfil og loggbuffer, med mindre bufferstørrelsen angis separat"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: Angir maksimal størrelse på loggbufferen uavhengig av loggfilens maksimale størrelse; standard er samme maksimum som for loggfilstørrelsen"

@@ -16565,3 +16565,19 @@ msgstr "計算中..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "沒有作用中的網路介面"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "更改用於存取裝置的管理員密碼"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "系統日誌大小"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB：設定日誌檔案和日誌緩衝區的最大大小，除非另外指定了日誌緩衝區大小"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB：獨立於日誌檔案最大大小設定日誌緩衝區的最大大小；預設與日誌檔案大小的最大值相同"

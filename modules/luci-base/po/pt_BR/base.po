@@ -17361,3 +17361,19 @@ msgstr "Calculando..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "Nenhuma interface de rede ativa"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "Altera a senha do administrador para acessar o dispositivo"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "Tamanho do log do sistema"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: Define o tamanho máximo do arquivo de log e do buffer de log, a menos que o tamanho do buffer seja especificado separadamente"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: Define o tamanho máximo do buffer de log independentemente do tamanho máximo do arquivo de log; o padrão é o mesmo máximo que para o tamanho do arquivo de log"

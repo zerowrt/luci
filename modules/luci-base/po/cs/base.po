@@ -17224,3 +17224,19 @@ msgstr "Počítá se..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "Žádná aktivní síťová rozhraní"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "Změní heslo správce pro přístup k zařízení"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "Velikost systémového protokolu"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: Nastaví maximální velikost souboru protokolu a vyrovnávací paměti protokolu, pokud není velikost vyrovnávací paměti zadána samostatně"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: Nastaví maximální velikost vyrovnávací paměti protokolu nezávisle na maximální velikosti souboru protokolu; výchozí je stejné maximum jako pro velikost souboru protokolu"

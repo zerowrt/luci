@@ -16887,3 +16887,19 @@ msgstr "Đang tính toán..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "Không có giao diện mạng nào đang hoạt động"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "Thay đổi mật khẩu quản trị viên để truy cập thiết bị"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "Kích thước nhật ký hệ thống"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: Đặt kích thước tối đa của tệp nhật ký và bộ đệm nhật ký, trừ khi kích thước bộ đệm được chỉ định riêng"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: Đặt kích thước tối đa của bộ đệm nhật ký độc lập với kích thước tối đa của tệp nhật ký; mặc định là cùng mức tối đa như kích thước tệp nhật ký"

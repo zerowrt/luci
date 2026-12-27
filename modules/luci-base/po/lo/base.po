@@ -16716,3 +16716,19 @@ msgstr "ກຳລັງຄຳນວນ..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "ບໍ່ມີອິນເຕີເຟດເຄືອຂ່າຍທີ່ໃຊ້ງານຢູ່"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "ປ່ຽນລະຫັດຜ່ານຜູ້ດູແລສຳລັບການເຂົ້າເຖິງອຸປະກອນ"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "ຂະໜາດບັນທຶກລະບົບ"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: ຕັ້ງຂະໜາດສູງສຸດຂອງໄຟລ໌ບັນທຶກ ແລະ ບັຟເຟີບັນທຶກ, ເວັ້ນເສຍແຕ່ຂະໜາດບັຟເຟີຖືກລະບຸແຍກຕ່າງຫາກ"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: ຕັ້ງຂະໜາດສູງສຸດຂອງບັຟເຟີບັນທຶກແຍກຈາກຂະໜາດສູງສຸດຂອງໄຟລ໌ບັນທຶກ; ຄ່າເລີ່ມຕົ້ນແມ່ນສູງສຸດດຽວກັນກັບຂະໜາດໄຟລ໌ບັນທຶກ"

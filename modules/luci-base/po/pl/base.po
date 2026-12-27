@@ -17319,3 +17319,19 @@ msgstr "Obliczanie..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "Brak aktywnych interfejsów sieciowych"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "Zmienia hasło administratora do dostępu do urządzenia"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "Rozmiar dziennika systemowego"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: Ustawia maksymalny rozmiar pliku dziennika i bufora dziennika, chyba że rozmiar bufora jest określony osobno"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: Ustawia maksymalny rozmiar bufora dziennika niezależnie od maksymalnego rozmiaru pliku dziennika; domyślnie jest to to samo maksimum co dla rozmiaru pliku dziennika"

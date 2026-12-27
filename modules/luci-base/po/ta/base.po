@@ -16906,3 +16906,19 @@ msgstr "கணக்கிடுகிறது..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "செயலில் உள்ள பிணைய இடைமுகங்கள் இல்லை"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "சாதனத்தை அணுகுவதற்கான நிர்வாகி கடவுச்சொல்லை மாற்றுகிறது"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "கணினி பதிவு அளவு"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: இடையக அளவு தனியாகக் குறிப்பிடப்படாவிட்டால், பதிவுக் கோப்பு மற்றும் பதிவு இடையகத்தின் அதிகபட்ச அளவை அமைக்கிறது"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: பதிவுக் கோப்பின் அதிகபட்ச அளவிலிருந்து சுயாதீனமாக பதிவு இடையகத்தின் அதிகபட்ச அளவை அமைக்கிறது; இயல்புநிலை பதிவுக் கோப்பு அளவிற்கான அதே அதிகபட்சம்"

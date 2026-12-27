@@ -16220,3 +16220,19 @@ msgstr "Aprēķina..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "Nav aktīvu tīkla saskarņu"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "Maina administratora paroli piekļuvei ierīcei"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "Sistēmas žurnāla lielums"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: Iestata maksimālo žurnāla faila un žurnāla bufera lielumu, ja vien bufera lielums nav norādīts atsevišķi"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: Iestata maksimālo žurnāla bufera lielumu neatkarīgi no maksimālā žurnāla faila lieluma; noklusējums ir tas pats maksimums kā žurnāla faila lielumam"

@@ -16184,3 +16184,19 @@ msgstr "गणना करत आहे..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "कोणतेही सक्रिय नेटवर्क इंटरफेस नाहीत"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "डिव्हाइसवर प्रवेश करण्यासाठी प्रशासक पासवर्ड बदलतो"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "सिस्टम लॉगचा आकार"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: बफरचा आकार स्वतंत्रपणे निर्दिष्ट केला नसल्यास लॉग फाइल आणि लॉग बफरचा कमाल आकार सेट करतो"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: लॉग फाइलच्या कमाल आकारापासून स्वतंत्रपणे लॉग बफरचा कमाल आकार सेट करतो; डीफॉल्ट लॉग फाइल आकारासाठीचाच कमाल आहे"

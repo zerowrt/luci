@@ -17504,3 +17504,19 @@ msgstr "Skaičiuojama..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "Nėra aktyvių tinklo sąsajų"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "Keisti administratoriaus slaptažodį prieigai prie įrenginio"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "Sistemos žurnalo dydis"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: Nustato didžiausią žurnalo failo ir žurnalo buferio dydį, nebent buferio dydis nurodytas atskirai"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: Nustato didžiausią žurnalo buferio dydį nepriklausomai nuo didžiausio žurnalo failo dydžio; numatytasis yra tas pats maksimumas kaip žurnalo failo dydžiui"

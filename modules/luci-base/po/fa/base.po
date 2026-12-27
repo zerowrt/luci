@@ -16193,3 +16193,19 @@ msgstr "در حال محاسبه..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "هیچ رابط شبکه فعالی وجود ندارد"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "رمز عبور مدیر برای دسترسی به دستگاه را تغییر می‌دهد"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "اندازهٔ گزارش سیستم"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: حداکثر اندازهٔ فایل گزارش و بافر گزارش را تعیین می‌کند، مگر اینکه اندازهٔ بافر جداگانه مشخص شود"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: حداکثر اندازهٔ بافر گزارش را مستقل از حداکثر اندازهٔ فایل گزارش تعیین می‌کند؛ پیش‌فرض همان حداکثر اندازهٔ فایل گزارش است"

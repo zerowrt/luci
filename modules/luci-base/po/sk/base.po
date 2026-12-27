@@ -16458,3 +16458,19 @@ msgstr "Výpočet..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "Žiadne aktívne sieťové rozhrania"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "Zmení heslo správcu pre prístup k zariadeniu"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "Veľkosť systémového protokolu"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: Nastaví maximálnu veľkosť súboru protokolu a vyrovnávacej pamäte protokolu, pokiaľ veľkosť vyrovnávacej pamäte nie je zadaná samostatne"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: Nastaví maximálnu veľkosť vyrovnávacej pamäte protokolu nezávisle od maximálnej veľkosti súboru protokolu; predvolené je rovnaké maximum ako pre veľkosť súboru protokolu"

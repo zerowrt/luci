@@ -16171,9 +16171,6 @@ msgstr ""
 msgid "… and %d more."
 msgstr ""
 
-#~ msgid "Changes the administrator password for accessing the device"
-#~ msgstr "Променя администраторската парола за достъп до устройството"
-
 #~ msgid "Expecting a valid IPv4 address"
 #~ msgstr "Очакване на валиден IPv4 адрес"
 
@@ -16273,3 +16270,19 @@ msgstr "Изчисляване..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "Няма активни мрежови интерфейси"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "Променя паролата на администратора за достъп до устройството"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "Размер на системния дневник"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: Задава максималния размер на файла на дневника и на буфера на дневника, освен ако размерът на буфера не е зададен отделно"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: Задава максималния размер на буфера на дневника независимо от максималния размер на файла на дневника; по подразбиране е същият максимум като за размера на файла на дневника"

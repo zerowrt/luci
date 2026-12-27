@@ -17186,3 +17186,19 @@ msgstr "Обчислення..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "Немає активних мережевих інтерфейсів"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "Змінює пароль адміністратора для доступу до пристрою"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "Розмір системного журналу"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: Задає максимальний розмір файла журналу та буфера журналу, якщо розмір буфера не задано окремо"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: Задає максимальний розмір буфера журналу незалежно від максимального розміру файла журналу; за замовчуванням той самий максимум, що й для розміру файла журналу"

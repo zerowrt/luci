@@ -17235,3 +17235,19 @@ msgstr "Berechnung läuft..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "Keine aktiven Netzwerkschnittstellen"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "Ändert das Administratorpasswort für den Zugriff auf das Gerät"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "Größe des Systemprotokolls"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: Legt die maximale Größe der Protokolldatei und des Protokollpuffers fest, sofern die Puffergröße nicht separat angegeben wird"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: Legt die maximale Größe des Protokollpuffers unabhängig von der maximalen Größe der Protokolldatei fest; Standard ist dasselbe Maximum wie für die Protokolldateigröße"

@@ -16262,3 +16262,19 @@ msgstr "Kinakalkula..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "Walang aktibong network interface"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "Binabago ang password ng administrator para ma-access ang device"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "Laki ng log ng system"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: Itinatakda ang maximum na laki ng log file at log buffer, maliban kung hiwalay na tinukoy ang laki ng buffer"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: Itinatakda ang maximum na laki ng log buffer nang hiwalay sa maximum na laki ng log file; default ay parehong maximum gaya ng sa laki ng log file"

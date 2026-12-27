@@ -16174,3 +16174,19 @@ msgstr "হিসাব করা হচ্ছে..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "কোনো সক্রিয় নেটওয়ার্ক ইন্টারফেস নেই"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "ডিভাইসে প্রবেশের জন্য প্রশাসকের পাসওয়ার্ড পরিবর্তন করে"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "সিস্টেম লগের আকার"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: লগ বাফারের আকার আলাদাভাবে নির্দিষ্ট না করা হলে লগ ফাইল ও লগ বাফারের সর্বোচ্চ আকার নির্ধারণ করে"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: লগ ফাইলের সর্বোচ্চ আকার থেকে স্বাধীনভাবে লগ বাফারের সর্বোচ্চ আকার নির্ধারণ করে; ডিফল্ট হল লগ ফাইলের আকারের সর্বোচ্চের সমান"

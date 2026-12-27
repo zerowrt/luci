@@ -16180,3 +16180,19 @@ msgstr "حساب لگایا جا رہا ہے..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "کوئی فعال نیٹ ورک انٹرفیس نہیں ہے"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "ڈیوائس تک رسائی کے لیے منتظم کا پاس ورڈ تبدیل کرتا ہے"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "سسٹم لاگ کا سائز"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: لاگ فائل اور لاگ بفر کا زیادہ سے زیادہ سائز مقرر کرتا ہے، جب تک کہ بفر کا سائز الگ سے متعین نہ ہو"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: لاگ فائل کے زیادہ سے زیادہ سائز سے آزادانہ طور پر لاگ بفر کا زیادہ سے زیادہ سائز مقرر کرتا ہے؛ طے شدہ لاگ فائل سائز جتنا ہی زیادہ سے زیادہ ہے"

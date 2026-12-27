@@ -16224,3 +16224,19 @@ msgstr "Calculando..."
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
 msgid "No active network interfaces"
 msgstr "Nun hai interfaces de rede actives"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:26
+msgid "Changes the administrator password for accessing the device"
+msgstr "Camuda la contraseña del alministrador p'acceder al dispositivu"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "System log size"
+msgstr "Tamañu del rexistru del sistema"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:166
+msgid "kiB: Sets maximum log file and maximum log buffer size, unless maximum log buffer size is specified separately"
+msgstr "kiB: Afita'l tamañu máximu del ficheru de rexistru y del búfer de rexistru, sacante que'l tamañu del búfer s'afite por separao"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:170
+msgid "kiB: Sets maximum log buffer size independently of maximum log file size; default is the same maximum as for the log file size"
+msgstr "kiB: Afita'l tamañu máximu del búfer de rexistru de mou independiente del tamañu máximu del ficheru de rexistru; por defeutu ye'l mesmu máximu que pal tamañu del ficheru de rexistru"
