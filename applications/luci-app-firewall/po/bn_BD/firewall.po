@@ -1499,3 +1499,19 @@ msgstr "কাস্টম নিয়মের মাধ্যমে আপন
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "TCP ভিড় নিয়ন্ত্রণ"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "ডিফল্ট অ্যালগরিদম, সাধারণ ব্যবহারের জন্য ভারসাম্যপূর্ণ।"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "উচ্চ থ্রুপুট ও কম লেটেন্সি, দূরপাল্লার সংযোগের জন্য ভালো।"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "5G ও সেলুলার সংযোগের জন্য তৈরি, বাফারব্লোট কমায়।"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "ক্লাসিক অ্যালগরিদম, সহজ ও ব্যাপকভাবে সামঞ্জস্যপূর্ণ।"

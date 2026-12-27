@@ -1711,3 +1711,19 @@ msgstr "Pasirinktinės taisyklės leidžia vykdyti savavališkas nft komandas, k
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "TCP perkrovos valdymas"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "Numatytasis algoritmas, subalansuotas bendram naudojimui."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "Didelis pralaidumas ir maža delsa, tinka tolimojo ryšio linijoms."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "Sukurtas 5G ir mobiliojo ryšio linijoms, mažina bufferbloat."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "Klasikinis algoritmas, paprastas ir plačiai suderinamas."

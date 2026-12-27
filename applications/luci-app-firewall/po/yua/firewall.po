@@ -1498,3 +1498,19 @@ msgstr "Le custom rules ku cha'ik a beetik nft commands ma' táaka'an ti' le fir
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "Kontrol ti congestion TCP"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "Algoritmo predeterminado, equilibrado ti' u meyaj general."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "Ya'ab u throughput yéetel chan latencia, ma'alob ti' enlaces de larga distancia."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "Diseñado ti' enlaces 5G yéetel celulares, ku p'it bufferbloat."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "Algoritmo clásico, sencillo yéetel ampliamente compatible."

@@ -1552,3 +1552,19 @@ msgstr "Vlastné pravidlá vám umožňujú spúšťať ľubovoľné príkazy nf
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "Riadenie zahltenia TCP"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "Predvolený algoritmus, vyvážený na všeobecné použitie."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "Vysoká priepustnosť a nízka latencia, dobrý pre diaľkové spoje."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "Navrhnutý pre 5G a mobilné spoje, znižuje bufferbloat."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "Klasický algoritmus, jednoduchý a široko kompatibilný."

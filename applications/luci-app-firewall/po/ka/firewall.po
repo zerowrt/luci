@@ -1543,3 +1543,19 @@ msgstr "მორგებული წესები გაძლევთ ს
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "TCP გადატვირთვის კონტროლი"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "ნაგულისხმევი ალგორითმი, დაბალანსებული ზოგადი გამოყენებისთვის."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "მაღალი გამტარუნარიანობა და დაბალი დაყოვნება, კარგია შორ მანძილზე კავშირებისთვის."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "შექმნილია 5G და ფიჭური კავშირებისთვის, ამცირებს bufferbloat-ს."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "კლასიკური ალგორითმი, მარტივი და ფართოდ თავსებადი."

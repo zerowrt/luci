@@ -1550,3 +1550,19 @@ msgstr "Aturan kustom memungkinkan Anda menjalankan perintah nft arbitrer yang t
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "Kontrol kemacetan TCP"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "Algoritma default, seimbang untuk penggunaan umum."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "Throughput tinggi dan latensi rendah, baik untuk tautan jarak jauh."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "Dirancang untuk tautan 5G dan seluler, mengurangi bufferbloat."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "Algoritma klasik, sederhana dan kompatibel secara luas."

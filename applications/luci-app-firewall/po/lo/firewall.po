@@ -1630,3 +1630,19 @@ msgstr "ກົດທີ່ກຳນົດເອງອະນຸຍາດໃຫ້
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "ການຄວບຄຸມຄວາມແອອັດ TCP"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "ອັລກໍຣິທຶມເລີ່ມຕົ້ນ, ສົມດຸນສຳລັບການໃຊ້ງານທົ່ວໄປ."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "ປະລິມານສູງ ແລະ ຄວາມໜ່ວງຕ່ຳ, ດີສຳລັບການເຊື່ອມຕໍ່ໄລຍະໄກ."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "ອອກແບບສຳລັບການເຊື່ອມຕໍ່ 5G ແລະ ເຊວລູລາ, ຫຼຸດ bufferbloat."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "ອັລກໍຣິທຶມຄລາສສິກ, ງ່າຍ ແລະ ເຂົ້າກັນໄດ້ຢ່າງກວ້າງຂວາງ."

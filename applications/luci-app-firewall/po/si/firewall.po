@@ -1499,3 +1499,19 @@ msgstr "Custom rules allow you to execute arbitrary nft commands which are not o
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "TCP තදබදය පාලනය"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "පෙරනිමි ඇල්ගොරිතමය, සාමාන්‍ය භාවිතය සඳහා සමබරයි."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "ඉහළ ප්‍රතිදානය සහ අඩු ප්‍රමාදය, දිගු දුර සබැඳි සඳහා හොඳයි."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "5G සහ සෙලියුලර් සබැඳි සඳහා නිර්මාණය කර ඇත, බෆර්බ්ලෝට් අඩු කරයි."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "සම්භාව්‍ය ඇල්ගොරිතමය, සරල සහ පුළුල් ලෙස අනුකූලයි."

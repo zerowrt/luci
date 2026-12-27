@@ -1658,3 +1658,19 @@ msgstr "Mukautetut säännöt antavat sinun suorittaa mielivaltaisia nft-komento
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "TCP-ruuhkanhallinta"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "Oletusalgoritmi, tasapainoinen yleiseen käyttöön."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "Korkea suorituskyky ja pieni viive, hyvä pitkän matkan yhteyksiin."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "Suunniteltu 5G- ja matkapuhelinyhteyksiin, vähentää bufferbloatia."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "Klassinen algoritmi, yksinkertainen ja laajasti yhteensopiva."

@@ -1502,3 +1502,19 @@ msgstr "कस्टम नियम आपको मनमाने nft कम�
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "TCP भीड़ नियंत्रण"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "डिफ़ॉल्ट एल्गोरिदम, सामान्य उपयोग के लिए संतुलित।"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "उच्च थ्रूपुट और कम विलंबता, लंबी दूरी के लिंक के लिए अच्छा।"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "5G और सेलुलर लिंक के लिए बनाया गया, बफ़रब्लोट कम करता है।"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "क्लासिक एल्गोरिदम, सरल और व्यापक रूप से संगत।"

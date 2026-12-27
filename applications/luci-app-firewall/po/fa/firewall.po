@@ -1682,3 +1682,19 @@ msgstr "قوانین سفارشی به شما امکان می‌دهند دست�
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "کنترل ازدحام TCP"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "الگوریتم پیش‌فرض، متعادل برای استفاده عمومی."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "گذردهی بالا و تأخیر کم، مناسب پیوندهای راه دور."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "برای پیوندهای 5G و سلولی طراحی شده و بافربلوت را کاهش می‌دهد."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "الگوریتم کلاسیک، ساده و سازگار با طیف گسترده."

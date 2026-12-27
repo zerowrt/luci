@@ -1637,3 +1637,19 @@ msgstr "تسمح لك القواعد المخصصة بتنفيذ أوامر nft 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "التحكم في ازدحام TCP"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "الخوارزمية الافتراضية، متوازنة للاستخدام العام."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "إنتاجية عالية وزمن انتقال منخفض، جيدة للروابط بعيدة المدى."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "مصممة لروابط 5G والشبكات الخلوية، تقلل من تضخم المخزن المؤقت."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "خوارزمية كلاسيكية، بسيطة ومتوافقة على نطاق واسع."

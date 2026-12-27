@@ -1694,3 +1694,19 @@ msgstr "カスタムルールでは、ファイアウォールフレームワー
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "TCP輻輳制御"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "デフォルトのアルゴリズムで、一般用途にバランスが取れています。"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "高スループットで低遅延、長距離リンクに適しています。"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "5Gおよびセルラーリンク向けに設計され、バッファブロートを軽減します。"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "古典的なアルゴリズムで、シンプルかつ広く互換性があります。"

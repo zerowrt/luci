@@ -4,7 +4,8 @@
 		"read": {
 			"file": {
 				"/etc/firewall.user": [ "read" ],
-				"/etc/firewall4.user": [ "read" ]
+				"/etc/firewall4.user": [ "read" ],
+				"/proc/sys/net/ipv4/tcp_available_congestion_control": [ "read" ]
 			},
 			"ubus": {
 				"file": [ "read" ],

@@ -1666,3 +1666,19 @@ msgstr "தனிப்பயன் விதிகள், ஃபயர்வா
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "TCP நெரிசல் கட்டுப்பாடு"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "இயல்புநிலை வழிமுறை, பொதுப் பயன்பாட்டிற்கு சமநிலையானது."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "அதிக செயல்திறன் மற்றும் குறைந்த தாமதம், நீண்ட தூர இணைப்புகளுக்கு நல்லது."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "5G மற்றும் செல்லுலார் இணைப்புகளுக்காக வடிவமைக்கப்பட்டது, பஃபர்ப்ளோட்டைக் குறைக்கிறது."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "பாரம்பரிய வழிமுறை, எளிமையானது மற்றும் பரவலாக இணக்கமானது."

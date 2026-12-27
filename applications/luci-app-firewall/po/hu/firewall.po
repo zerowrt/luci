@@ -1726,3 +1726,19 @@ msgstr "Az egyéni szabályok lehetővé teszik tetszőleges nft parancsok végr
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "TCP torlódásvezérlés"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "Alapértelmezett algoritmus, kiegyensúlyozott általános használatra."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "Nagy átviteli sebesség és alacsony késleltetés, jó távolsági kapcsolatokhoz."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "5G és mobilkapcsolatokhoz tervezve, csökkenti a bufferbloatot."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "Klasszikus algoritmus, egyszerű és széles körben kompatibilis."

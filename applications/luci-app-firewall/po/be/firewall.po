@@ -1496,3 +1496,19 @@ msgstr "Карыстальніцкія правілы дазваляюць вы�
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "Кантроль перагрузкі TCP"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "Алгарытм па змаўчанні, збалансаваны для агульнага выкарыстання."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "Высокая прапускная здольнасць і нізкая затрымка, добра для далёкіх злучэнняў."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "Распрацаваны для 5G і сотавых злучэнняў, памяншае bufferbloat."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "Класічны алгарытм, просты і шырока сумяшчальны."

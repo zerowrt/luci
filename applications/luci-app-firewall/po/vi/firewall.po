@@ -1680,3 +1680,19 @@ msgstr "Các quy tắc tùy chỉnh cho phép bạn thực thi các lệnh nft t
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "Kiểm soát tắc nghẽn TCP"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "Thuật toán mặc định, cân bằng cho mục đích sử dụng chung."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "Thông lượng cao và độ trễ thấp, tốt cho liên kết đường dài."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "Thiết kế cho liên kết 5G và di động, giảm bufferbloat."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "Thuật toán cổ điển, đơn giản và tương thích rộng rãi."

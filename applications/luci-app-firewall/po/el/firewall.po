@@ -1591,3 +1591,19 @@ msgstr "Οι προσαρμοσμένοι κανόνες σας επιτρέπο
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "Έλεγχος συμφόρησης TCP"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "Προεπιλεγμένος αλγόριθμος, ισορροπημένος για γενική χρήση."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "Υψηλή απόδοση και χαμηλή καθυστέρηση, καλός για συνδέσεις μεγάλων αποστάσεων."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "Σχεδιασμένος για συνδέσεις 5G και κινητής τηλεφωνίας, μειώνει το bufferbloat."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "Κλασικός αλγόριθμος, απλός και ευρέως συμβατός."

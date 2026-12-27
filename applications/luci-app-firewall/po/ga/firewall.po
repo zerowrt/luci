@@ -1716,3 +1716,19 @@ msgstr "Ligeann rialacha saincheaptha duit orduithe nft treallacha a fhorghníom
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "Rialú plódaithe TCP"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "Algartam réamhshocraithe, cothromaithe le haghaidh úsáide ginearálta."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "Tréchur ard agus moill íseal, maith do naisc fad-achair."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "Deartha do naisc 5G agus ceallacha, laghdaíonn sé bufferbloat."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "Algartam clasaiceach, simplí agus comhoiriúnach go forleathan."

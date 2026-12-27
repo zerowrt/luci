@@ -1681,3 +1681,19 @@ msgstr "사용자 지정 규칙을 사용하면 방화벽 프레임워크에서 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "TCP 혼잡 제어"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "기본 알고리즘으로 일반적인 사용에 균형이 잡혀 있습니다."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "높은 처리량과 낮은 지연 시간으로 장거리 링크에 좋습니다."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "5G 및 셀룰러 링크용으로 설계되어 버퍼블로트를 줄입니다."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "고전적인 알고리즘으로 단순하고 널리 호환됩니다."

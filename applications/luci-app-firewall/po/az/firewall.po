@@ -1492,3 +1492,19 @@ msgstr "Xüsusi qaydalar, firewall çərçivəsi tərəfindən əhatə olunmayan
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "TCP tıxac nəzarəti"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "Standart alqoritm, ümumi istifadə üçün balanslıdır."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "Yüksək ötürmə və aşağı gecikmə, uzaq məsafəli bağlantılar üçün yaxşıdır."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "5G və mobil bağlantılar üçün nəzərdə tutulub, bufferbloat-u azaldır."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "Klassik alqoritm, sadə və geniş uyğunluqludur."

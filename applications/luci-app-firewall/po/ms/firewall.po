@@ -1497,3 +1497,19 @@ msgstr "Peraturan tersuai membenarkan anda melaksanakan arahan nft sewenang-wena
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "Kawalan kesesakan TCP"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "Algoritma lalai, seimbang untuk kegunaan umum."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "Daya pemprosesan tinggi dan kependaman rendah, baik untuk pautan jarak jauh."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "Direka untuk pautan 5G dan selular, mengurangkan bufferbloat."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "Algoritma klasik, mudah dan serasi secara meluas."

@@ -1498,3 +1498,19 @@ msgstr "حسب ضرورت قواعد آپ کو صوابدیدی nft کمانڈز
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "TCP بھیڑ کنٹرول"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "ڈیفالٹ الگورتھم، عام استعمال کے لیے متوازن۔"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "اعلی تھرو پٹ اور کم تاخیر، طویل فاصلے کے لنکس کے لیے اچھا۔"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "5G اور سیلولر لنکس کے لیے ڈیزائن کیا گیا، بفر بلوٹ کم کرتا ہے۔"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "کلاسک الگورتھم، سادہ اور وسیع طور پر مطابقت رکھتا ہے۔"

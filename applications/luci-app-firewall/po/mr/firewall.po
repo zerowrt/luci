@@ -1499,3 +1499,19 @@ msgstr "सानुकूल नियम तुम्हाला अनिय
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "TCP गर्दी नियंत्रण"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "डीफॉल्ट अल्गोरिदम, सामान्य वापरासाठी संतुलित."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "उच्च थ्रूपुट आणि कमी विलंब, लांब पल्ल्याच्या लिंक्ससाठी चांगला."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "5G आणि सेल्युलर लिंक्ससाठी डिझाइन केलेला, बफरब्लोट कमी करतो."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "क्लासिक अल्गोरिदम, सोपा आणि मोठ्या प्रमाणावर सुसंगत."
