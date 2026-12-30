@@ -710,28 +710,32 @@ const methods = {
 					break;
 			}
 			if (temperature == null) {
-				for (let zone in glob('/sys/class/thermal/thermal_zone*')) {
-					const type = trim(readfile(zone + '/type') || '');
-					const value = +trim(readfile(zone + '/temp') || '0') / 1000;
-					if (value && match(type, /x86_pkg_temp|cpu-thermal/)) {
-						temperature = value;
-						break;
-					}
-				}
+				const zone0 = +trim(readfile('/sys/class/thermal/thermal_zone0/temp') || '0') / 1000;
+				if (zone0)
+					temperature = zone0;
 			}
 
-			const core_count = length(keys(cores)) || threads;
-			const details = [];
-			if (freq_khz)
-				push(details, sprintf('%.0fMHz', freq_khz / 1000));
+			const wifi_temps = [];
+			for (let input in glob('/sys/class/ieee80211/phy*/hwmon*/temp1_input')) {
+				const value = +trim(readfile(input) || '0') / 1000;
+				if (value)
+					push(wifi_temps, sprintf('%.1f°C', value));
+			}
+			const temp_parts = [];
 			if (temperature != null)
-				push(details, sprintf('%.1f°C', temperature));
+				push(temp_parts, sprintf('CPU: %.1f°C', temperature));
+			if (length(wifi_temps))
+				push(temp_parts, 'WiFi: ' + join(' ', wifi_temps));
+
+			const core_count = length(keys(cores)) || threads;
+			const is_x86 = match(model, /Intel|AMD/) || length(keys(cores));
+			const cores_str = is_x86 ? sprintf('%dC %dT', core_count, threads) : sprintf('%d', threads);
 
 			return {
-				cpuinfo: sprintf('%s x %dC %dT%s', model, core_count, threads,
-					length(details) ? sprintf(' (%s)', join(', ', details)) : ''),
+				cpuinfo: sprintf('%s x %s%s', model, cores_str,
+					freq_khz ? sprintf(' (%.0fMHz)', freq_khz / 1000) : ''),
 				cpufreq: freq_khz ? sprintf('%.0fMHz', freq_khz / 1000) : '',
-				temperature: temperature != null ? sprintf('%.1f°C', temperature) : ''
+				temperature: join(', ', temp_parts)
 			};
 		}
 	},
@@ -745,8 +749,46 @@ const methods = {
 			const output = fd.read('all') || '';
 			fd.close();
 			const m = match(output, /([0-9]+)%\s+idle/);
+			let usage = m ? sprintf('CPU: %d%%', 100 - +m[1]) : '?';
 
-			return { cpuusage: m ? sprintf('%d%%', 100 - +m[1]) : '?' };
+			// HWE: NSS core load, vendor stack first, then nss-wifi-drv.
+			let hwe = null;
+			const ubi = readfile('/sys/kernel/debug/qca-nss-drv/stats/cpu_load_ubi');
+			if (ubi)
+				hwe = trim(split(ubi, '\n')[5] || '');
+			if (!hwe) {
+				for (let path in glob('/sys/kernel/debug/*.nss/load')) {
+					const load = match(readfile(path) || '', /load ([0-9]+)%/);
+					if (load) {
+						hwe = load[1] + '%';
+						break;
+					}
+				}
+			}
+			if (hwe)
+				usage += ' HWE: ' + hwe;
+
+			// ECM: accelerated connection counts by protocol.
+			let ecm = trim(readfile('/sys/kernel/debug/ecm/ecm_db/connection_count_simple') || '');
+			if (!ecm) {
+				let tcp = 0, udp = 0, other = 0;
+				for (let line in split(readfile('/proc/net/nf_conntrack') || '', '\n')) {
+					if (!match(line, /\[OFFLOAD\]/))
+						continue;
+					if (match(line, /\btcp\b/))
+						tcp++;
+					else if (match(line, /\budp\b/))
+						udp++;
+					else
+						other++;
+				}
+				if (tcp + udp + other)
+					ecm = sprintf('tcp %d udp %d other %d total %d', tcp, udp, other, tcp + udp + other);
+			}
+			if (ecm)
+				usage += ' ECM: ' + ecm;
+
+			return { cpuusage: usage };
 		}
 	},
 
