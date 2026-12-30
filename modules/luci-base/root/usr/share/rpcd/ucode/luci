@@ -774,19 +774,23 @@ const methods = {
 			if (hwe)
 				usage += ' HWE: ' + hwe;
 
-			// ECM: accelerated connection counts by protocol.
+			// ECM counts NSS-accelerated connections, so they only
+			// exist where the NSS driver exposes its flow table.
 			let ecm = trim(readfile('/sys/kernel/debug/ecm/ecm_db/connection_count_simple') || '');
 			if (!ecm) {
 				let tcp = 0, udp = 0, other = 0;
-				for (let line in split(readfile('/proc/net/nf_conntrack') || '', '\n')) {
-					if (!match(line, /\[OFFLOAD\]/))
-						continue;
-					if (match(line, /\btcp\b/))
-						tcp++;
-					else if (match(line, /\budp\b/))
-						udp++;
-					else
-						other++;
+				for (let path in glob('/sys/kernel/debug/*.nss/flows')) {
+					for (let line in split(readfile(path) || '', '\n')) {
+						const flow = match(line, /^proto ([0-9]+) .* installed 1 /);
+						if (!flow)
+							continue;
+						if (flow[1] == '6')
+							tcp++;
+						else if (flow[1] == '17')
+							udp++;
+						else
+							other++;
+					}
 				}
 				if (tcp + udp + other)
 					ecm = sprintf('tcp %d udp %d other %d total %d', tcp, udp, other, tcp + udp + other);
