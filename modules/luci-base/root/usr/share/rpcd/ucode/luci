@@ -763,7 +763,7 @@ const methods = {
 			const output = fd.read('all') || '';
 			fd.close();
 			const m = match(output, /([0-9]+)%\s+idle/);
-			let usage = m ? sprintf('CPU: %d%%', 100 - +m[1]) : '?';
+			let usage = m ? sprintf('CPU:%d%%', 100 - +m[1]) : '?';
 
 			// HWE: NSS core load, vendor stack first, then nss-wifi-drv.
 			let hwe = null;
@@ -780,7 +780,7 @@ const methods = {
 				}
 			}
 			if (hwe)
-				usage += ' HWE: ' + hwe;
+				usage += ' HWE:' + hwe;
 
 			// ECM counts NSS-accelerated connections, so they only
 			// exist where the NSS driver exposes its flow table.
