@@ -727,7 +727,10 @@ const methods = {
 			const temp_parts = [];
 			if (temperature != null)
 				push(temp_parts, sprintf('CPU: %.1f°C', temperature));
-			for (let input in glob('/sys/class/ieee80211/phy*/hwmon*/temp1_input')) {
+			// Radio hwmon devices sit under the phy (ath11k, mt76) or
+			// under its bus device (ath10k), never directly on the phy.
+			for (let input in [ ...glob('/sys/class/ieee80211/phy*/hwmon/hwmon*/temp1_input'),
+			                    ...glob('/sys/class/ieee80211/phy*/device/hwmon/hwmon*/temp1_input') ]) {
 				const value = +trim(readfile(input) || '0') / 1000;
 				if (value)
 					push(temp_parts, sprintf('WiFi: %.1f°C', value));
