@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:59
+msgid "%d - bulk band"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:58
+msgid "%d - priority band"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:175
+msgid "A rule marks the download direction of the flows it matches. The switch matches addresses and ports only, not domain names."
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:236
+msgid "A rule needs an address or a port, or it would mark all traffic"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:148
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:182
+msgid "Advanced Settings"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:172
+msgid "Also installs each rule on every client-facing port. This costs a classifier entry per port, and small upload packets are prioritized without it."
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:213
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:219
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:244
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:250
+msgctxt "empty address or port of a marking rule"
+msgid "any"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:98
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:106
+msgctxt "marking rule match without an address"
+msgid "any host"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:10
+msgid "Best effort"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:20
+msgid "Broadcast video"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:194
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:222
+msgctxt "DSCP class a marking rule sets"
+msgid "Class"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:210
+msgid "Destination address"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:216
+msgid "Destination port"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:259
+msgid "DSCP"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:253
+msgid "DSCP Map"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:198
+msgid "Enable"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:150
+msgid "Enable marking rules"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:230
+msgid "Expecting a class name or a DSCP value from 0 to 63"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:96
+msgctxt "source of a marking rule match"
+msgid "From"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:147
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:181
+msgid "General Settings"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:13
+msgid "High-throughput data"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:118
+msgid "Invalid class"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:211
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:242
+msgid "IPv4 and IPv6 addresses or subnets."
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:17
+msgid "Low-latency data"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:11
+msgid "Lower effort"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:171
+msgid "Mark upload"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:174
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:183
+msgid "Marking Rules"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:190
+msgctxt "what a marking rule matches"
+msgid "Match"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:25
+msgid "Multimedia conferencing, calls"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:21
+msgid "Multimedia streaming"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:186
+msgid "Name"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:31
+msgid "Network control"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:16
+msgid "Operations, administration"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:156
+msgid "Packets up to this IP length take the small packet priority whatever their marking: ACKs, DNS, VoIP and game traffic. Keep it below a full-size segment. 0 disables."
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:100
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:108
+msgctxt "TCP or UDP port in a marking rule match"
+msgid "port"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:217
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:248
+msgid "Ports or port ranges, such as 5000-5500."
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:143
+msgid "PPE Hardware QoS"
+msgstr ""
+
+msgid "PPE QoS"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:270
+msgctxt "switch queue priority of a DSCP"
+msgid "Priority"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:124
+msgid "Priority %s"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:203
+msgid "Protocol"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:24
+msgid "Real-time interactive, games"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:32
+msgid "Reserved"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:12
+msgid "Scavenger, bulk"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:28
+msgid "Signalling, DNS"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:155
+msgid "Small packet length"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:160
+msgid "Small packet priority"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:144
+msgid "Sorts traffic into the egress queues of the switch. Marking rules put a DSCP on a flow, the DSCP map turns a DSCP into a priority, and priorities 4 to 7 are served ahead of the bulk band of a shaped port. The switch does all of this itself, so it covers flows the PPE has offloaded. Shaper rates belong to SQM."
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:241
+msgid "Source address"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:247
+msgid "Source port"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:30
+msgid "Telephony, voice"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:151
+msgid "The DSCP map and the small packet priority stay in effect either way."
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:223
+msgid "The DSCP to mark with, as a class name or a number from 0 to 63. It picks the switch queue through the DSCP map below and the Wi-Fi access category directly."
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:165
+msgid "The switch port the download half of each rule is installed on. Left empty, it is taken from the WAN interface."
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:267
+msgid "This DSCP is already mapped"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:104
+msgctxt "destination of a marking rule match"
+msgid "To"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:124
+msgid "Unmapped - bulk band"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:183
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:184
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:187
+msgid "Unnamed rule"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:164
+msgid "Uplink switch port"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:29
+msgid "Voice admit"
+msgstr ""
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:254
+msgid "What a DSCP is worth once the switch reads it, for traffic these rules mark and traffic that arrives marked alike. Unlisted values stay in the bulk band."
+msgstr ""

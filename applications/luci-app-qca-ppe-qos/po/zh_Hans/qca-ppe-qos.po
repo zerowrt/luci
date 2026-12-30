@@ -1,0 +1,270 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: zh_Hans\n"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:59
+msgid "%d - bulk band"
+msgstr "%d - 批量队列带"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:58
+msgid "%d - priority band"
+msgstr "%d - 优先队列带"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:175
+msgid "A rule marks the download direction of the flows it matches. The switch matches addresses and ports only, not domain names."
+msgstr "规则标记其所匹配流量的下载方向。交换机只能匹配地址和端口，不能匹配域名。"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:236
+msgid "A rule needs an address or a port, or it would mark all traffic"
+msgstr "规则需要地址或端口，否则会标记所有流量"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:148
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:182
+msgid "Advanced Settings"
+msgstr "高级设置"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:172
+msgid "Also installs each rule on every client-facing port. This costs a classifier entry per port, and small upload packets are prioritized without it."
+msgstr "同时将每条规则安装到每个面向客户端的端口。这会占用每个端口一条分类器条目，且不开启时小上传包也已获得优先。"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:213
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:219
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:244
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:250
+msgctxt "empty address or port of a marking rule"
+msgid "any"
+msgstr "任意"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:98
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:106
+msgctxt "marking rule match without an address"
+msgid "any host"
+msgstr "任意主机"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:10
+msgid "Best effort"
+msgstr "尽力而为"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:20
+msgid "Broadcast video"
+msgstr "广播视频"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:194
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:222
+msgctxt "DSCP class a marking rule sets"
+msgid "Class"
+msgstr "类别"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:210
+msgid "Destination address"
+msgstr "目标地址"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:216
+msgid "Destination port"
+msgstr "目标端口"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:259
+msgid "DSCP"
+msgstr "DSCP"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:253
+msgid "DSCP Map"
+msgstr "DSCP 映射"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:198
+msgid "Enable"
+msgstr "启用"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:150
+msgid "Enable marking rules"
+msgstr "启用标记规则"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:230
+msgid "Expecting a class name or a DSCP value from 0 to 63"
+msgstr "请输入类别名称或 0 到 63 的 DSCP 值"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:96
+msgctxt "source of a marking rule match"
+msgid "From"
+msgstr "源自"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:147
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:181
+msgid "General Settings"
+msgstr "基本设置"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:13
+msgid "High-throughput data"
+msgstr "高吞吐数据"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:118
+msgid "Invalid class"
+msgstr "无效的类别"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:211
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:242
+msgid "IPv4 and IPv6 addresses or subnets."
+msgstr "IPv4 和 IPv6 地址或子网。"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:17
+msgid "Low-latency data"
+msgstr "低延迟数据"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:11
+msgid "Lower effort"
+msgstr "低优先级"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:171
+msgid "Mark upload"
+msgstr "标记上传"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:174
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:183
+msgid "Marking Rules"
+msgstr "标记规则"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:190
+msgctxt "what a marking rule matches"
+msgid "Match"
+msgstr "匹配"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:25
+msgid "Multimedia conferencing, calls"
+msgstr "多媒体会议，通话"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:21
+msgid "Multimedia streaming"
+msgstr "多媒体流"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:186
+msgid "Name"
+msgstr "名称"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:31
+msgid "Network control"
+msgstr "网络控制"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:16
+msgid "Operations, administration"
+msgstr "运维管理"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:156
+msgid "Packets up to this IP length take the small packet priority whatever their marking: ACKs, DNS, VoIP and game traffic. Keep it below a full-size segment. 0 disables."
+msgstr "不超过此 IP 长度的数据包无论标记如何都获得小包优先级：ACK、DNS、VoIP 和游戏流量。应保持小于一个完整报文段。0 表示禁用。"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:100
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:108
+msgctxt "TCP or UDP port in a marking rule match"
+msgid "port"
+msgstr "端口"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:217
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:248
+msgid "Ports or port ranges, such as 5000-5500."
+msgstr "端口或端口范围，例如 5000-5500。"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:143
+msgid "PPE Hardware QoS"
+msgstr "PPE 硬件 QoS"
+
+msgid "PPE QoS"
+msgstr "PPE QoS"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:270
+msgctxt "switch queue priority of a DSCP"
+msgid "Priority"
+msgstr "优先级"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:124
+msgid "Priority %s"
+msgstr "优先级 %s"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:203
+msgid "Protocol"
+msgstr "协议"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:24
+msgid "Real-time interactive, games"
+msgstr "实时交互，游戏"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:32
+msgid "Reserved"
+msgstr "保留"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:12
+msgid "Scavenger, bulk"
+msgstr "清道夫，批量传输"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:28
+msgid "Signalling, DNS"
+msgstr "信令，DNS"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:155
+msgid "Small packet length"
+msgstr "小包长度"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:160
+msgid "Small packet priority"
+msgstr "小包优先级"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:144
+msgid "Sorts traffic into the egress queues of the switch. Marking rules put a DSCP on a flow, the DSCP map turns a DSCP into a priority, and priorities 4 to 7 are served ahead of the bulk band of a shaped port. The switch does all of this itself, so it covers flows the PPE has offloaded. Shaper rates belong to SQM."
+msgstr "将流量分入交换机的出口队列。标记规则为流量打上 DSCP，DSCP 映射将 DSCP 转为优先级，优先级 4 到 7 在限速端口的批量队列带之前得到服务。这一切都由交换机自身完成，因此覆盖 PPE 已卸载的流量。限速速率由 SQM 管理。"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:241
+msgid "Source address"
+msgstr "源地址"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:247
+msgid "Source port"
+msgstr "源端口"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:30
+msgid "Telephony, voice"
+msgstr "电话，语音"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:151
+msgid "The DSCP map and the small packet priority stay in effect either way."
+msgstr "无论是否启用，DSCP 映射和小包优先级都会生效。"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:223
+msgid "The DSCP to mark with, as a class name or a number from 0 to 63. It picks the switch queue through the DSCP map below and the Wi-Fi access category directly."
+msgstr "要标记的 DSCP，可用类别名称或 0 到 63 的数字。它通过下方的 DSCP 映射决定交换机队列，并直接决定 Wi-Fi 接入类别。"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:165
+msgid "The switch port the download half of each rule is installed on. Left empty, it is taken from the WAN interface."
+msgstr "每条规则的下载方向所安装到的交换机端口。留空则从 WAN 接口获取。"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:267
+msgid "This DSCP is already mapped"
+msgstr "此 DSCP 已被映射"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:104
+msgctxt "destination of a marking rule match"
+msgid "To"
+msgstr "发往"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:124
+msgid "Unmapped - bulk band"
+msgstr "未映射 - 批量队列带"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:183
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:184
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:187
+msgid "Unnamed rule"
+msgstr "未命名规则"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:164
+msgid "Uplink switch port"
+msgstr "上行交换机端口"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:29
+msgid "Voice admit"
+msgstr "语音准入"
+
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:254
+msgid "What a DSCP is worth once the switch reads it, for traffic these rules mark and traffic that arrives marked alike. Unlisted values stay in the bulk band."
+msgstr "交换机读取 DSCP 后其对应的优先级，适用于这些规则标记的流量和到达时已带标记的流量。未列出的值留在批量队列带。"
