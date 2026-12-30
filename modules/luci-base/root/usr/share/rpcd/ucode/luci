@@ -678,11 +678,20 @@ const methods = {
 					cores[package_id + ':' + trim(split(line, ':')[1])] = true;
 			}
 
+			// The architecture line names the part, so it carries the
+			// rated frequency, not the idle-scaled current one.
 			let freq_khz = 0;
-			for (let path in glob('/sys/devices/system/cpu/cpufreq/policy*/scaling_cur_freq')) {
+			for (let path in glob('/sys/devices/system/cpu/cpufreq/policy*/cpuinfo_max_freq')) {
 				const freq = +trim(readfile(path) || '0');
 				if (freq > freq_khz)
 					freq_khz = freq;
+			}
+			if (!freq_khz) {
+				for (let path in glob('/sys/devices/system/cpu/cpufreq/policy*/scaling_cur_freq')) {
+					const freq = +trim(readfile(path) || '0');
+					if (freq > freq_khz)
+						freq_khz = freq;
+				}
 			}
 			if (!freq_khz) {
 				const mhz = +match(cpuinfo, /cpu MHz\s*:\s*([0-9.]+)/)?.[1];
@@ -715,17 +724,14 @@ const methods = {
 					temperature = zone0;
 			}
 
-			const wifi_temps = [];
-			for (let input in glob('/sys/class/ieee80211/phy*/hwmon*/temp1_input')) {
-				const value = +trim(readfile(input) || '0') / 1000;
-				if (value)
-					push(wifi_temps, sprintf('%.1f°C', value));
-			}
 			const temp_parts = [];
 			if (temperature != null)
 				push(temp_parts, sprintf('CPU: %.1f°C', temperature));
-			if (length(wifi_temps))
-				push(temp_parts, 'WiFi: ' + join(' ', wifi_temps));
+			for (let input in glob('/sys/class/ieee80211/phy*/hwmon*/temp1_input')) {
+				const value = +trim(readfile(input) || '0') / 1000;
+				if (value)
+					push(temp_parts, sprintf('WiFi: %.1f°C', value));
+			}
 
 			const core_count = length(keys(cores)) || threads;
 			const is_x86 = match(model, /Intel|AMD/) || length(keys(cores));
