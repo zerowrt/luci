@@ -156,7 +156,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:27
 msgid "BuildKit is an improved backend to replace the legacy builder."
-msgstr ""
+msgstr "BuildKit என்பது பழைய கட்டமைப்பாளரை மாற்றும் மேம்படுத்தப்பட்ட பின்புலம் ஆகும்."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/images.js:72
 msgid ""
@@ -533,7 +533,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/root/usr/share/luci/menu.d/luci-app-dockerman.json:3
 msgid "Docker"
-msgstr ""
+msgstr "Docker"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:16
 msgid "Docker - Configuration"
@@ -589,7 +589,7 @@ msgstr "கப்பல்துறை பதிப்பு"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:120
 msgid "Docker daemon is not running."
-msgstr ""
+msgstr "Docker டீமன் இயங்கவில்லை."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:17
 msgid "DockerMan is a simple docker manager client for LuCI"
@@ -636,11 +636,11 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:26
 msgid "Enable BuildKit"
-msgstr ""
+msgstr "BuildKit-ஐ இயக்கவும்"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:33
 msgid "Enable Docker experimental features."
-msgstr ""
+msgstr "Docker சோதனை அம்சங்களை இயக்கவும்."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/network_new.js:122
 msgid "Enable IPv6"
@@ -702,15 +702,15 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:89
 msgid "Example: *.test.example.com,.example.org,127.0.0.0/8"
-msgstr ""
+msgstr "எடுத்துக்காட்டு: *.test.example.com,.example.org,127.0.0.0/8"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:77
 msgid "Example: `http://proxy.example.com:3128`"
-msgstr ""
+msgstr "எடுத்துக்காட்டு: `http://proxy.example.com:3128`"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:83
 msgid "Example: `https://proxy.example.com:3128`"
-msgstr ""
+msgstr "எடுத்துக்காட்டு: `https://proxy.example.com:3128`"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:114
 msgid "Example: tcp://0.0.0.0:2375"
@@ -722,7 +722,7 @@ msgstr "ஐ.பி.எச்"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:32
 msgid "Experimental Features"
-msgstr ""
+msgstr "சோதனை அம்சங்கள்"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:411
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/images.js:386
@@ -846,11 +846,11 @@ msgstr "லூசி-ஆப்-டோக்கர்மேன் யுசிஐ
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:75
 msgid "HTTP Proxy"
-msgstr ""
+msgstr "HTTP ப்ராக்ஸி"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:81
 msgid "HTTPS Proxy"
-msgstr ""
+msgstr "HTTPS ப்ராக்ஸி"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:470
 msgid "Health Status"
@@ -879,7 +879,7 @@ msgstr "ID"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:1903
 msgid "IP Address (optional):"
-msgstr ""
+msgstr "IP முகவரி (விருப்பத்தேர்வு):"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/network_new.js:45
 msgid "IP VLAN"
@@ -1286,7 +1286,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:87
 msgid "No Proxy (no_proxy)"
-msgstr ""
+msgstr "ப்ராக்ஸி இல்லை (no_proxy)"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:1869
 msgid "No additional networks available to connect"
@@ -1637,7 +1637,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:180
 msgid "Restarting daemon..."
-msgstr ""
+msgstr "டீமனை மீண்டும் தொடங்குகிறது..."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/network_new.js:88
 msgid "Restrict external access to the network"
@@ -1698,7 +1698,7 @@ msgstr ""
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:88
 msgid ""
 "Set addresses that bypass the proxy for Docker (optional, comma separated)"
-msgstr ""
+msgstr "Docker-க்கு ப்ராக்ஸியைத் தவிர்க்கும் முகவரிகளை அமைக்கவும் (விருப்பத்தேர்வு, காற்புள்ளியால் பிரிக்கப்பட்டவை)"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container_new.js:274
 msgid "Set custom DNS servers"
@@ -1710,11 +1710,11 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:76
 msgid "Set the HTTP proxy for Docker (optional)"
-msgstr ""
+msgstr "Docker-க்கு HTTP ப்ராக்ஸியை அமைக்கவும் (விருப்பத்தேர்வு)"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:82
 msgid "Set the HTTPS proxy for Docker (optional)"
-msgstr ""
+msgstr "Docker-க்கு HTTPS ப்ராக்ஸியை அமைக்கவும் (விருப்பத்தேர்வு)"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:102
 msgid "Set the logging level"
@@ -1754,7 +1754,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:131
 msgid "Starting daemon..."
-msgstr ""
+msgstr "டீமனைத் தொடங்குகிறது..."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/containers.js:163
 msgid "State"
@@ -1805,7 +1805,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:186
 msgid "Stopping daemon..."
-msgstr ""
+msgstr "டீமனை நிறுத்துகிறது..."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:1090
 msgid "Streams:"
@@ -1880,12 +1880,12 @@ msgstr "இந்த கொள்கலனுக்கான பதிவு உ
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:181
 msgid "The page will be reloaded in 10 seconds."
-msgstr ""
+msgstr "பக்கம் 10 வினாடிகளில் மீண்டும் ஏற்றப்படும்."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:132
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:187
 msgid "The page will be reloaded in 5 seconds."
-msgstr ""
+msgstr "பக்கம் 5 வினாடிகளில் மீண்டும் ஏற்றப்படும்."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container_new.js:279
 msgid ""

@@ -160,7 +160,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:27
 msgid "BuildKit is an improved backend to replace the legacy builder."
-msgstr ""
+msgstr "BuildKit is een verbeterde backend ter vervanging van de oude builder."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/images.js:72
 msgid ""
@@ -537,7 +537,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/root/usr/share/luci/menu.d/luci-app-dockerman.json:3
 msgid "Docker"
-msgstr ""
+msgstr "Docker"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:16
 msgid "Docker - Configuration"
@@ -593,7 +593,7 @@ msgstr "Docker-versie"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:120
 msgid "Docker daemon is not running."
-msgstr ""
+msgstr "Docker-daemon draait niet."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:17
 msgid "DockerMan is a simple docker manager client for LuCI"
@@ -640,11 +640,11 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:26
 msgid "Enable BuildKit"
-msgstr ""
+msgstr "BuildKit inschakelen"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:33
 msgid "Enable Docker experimental features."
-msgstr ""
+msgstr "Experimentele Docker-functies inschakelen."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/network_new.js:122
 msgid "Enable IPv6"
@@ -706,15 +706,15 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:89
 msgid "Example: *.test.example.com,.example.org,127.0.0.0/8"
-msgstr ""
+msgstr "Voorbeeld: *.test.example.com,.example.org,127.0.0.0/8"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:77
 msgid "Example: `http://proxy.example.com:3128`"
-msgstr ""
+msgstr "Voorbeeld: `http://proxy.example.com:3128`"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:83
 msgid "Example: `https://proxy.example.com:3128`"
-msgstr ""
+msgstr "Voorbeeld: `https://proxy.example.com:3128`"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:114
 msgid "Example: tcp://0.0.0.0:2375"
@@ -726,7 +726,7 @@ msgstr "IP's uitsluiten"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:32
 msgid "Experimental Features"
-msgstr ""
+msgstr "Experimentele functies"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:411
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/images.js:386
@@ -850,11 +850,11 @@ msgstr "Verleen UCI-toegang voor luci-app-dockerman"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:75
 msgid "HTTP Proxy"
-msgstr ""
+msgstr "HTTP-proxy"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:81
 msgid "HTTPS Proxy"
-msgstr ""
+msgstr "HTTPS-proxy"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:470
 msgid "Health Status"
@@ -883,7 +883,7 @@ msgstr "ID"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:1903
 msgid "IP Address (optional):"
-msgstr ""
+msgstr "IP-adres (optioneel):"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/network_new.js:45
 msgid "IP VLAN"
@@ -1294,7 +1294,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:87
 msgid "No Proxy (no_proxy)"
-msgstr ""
+msgstr "Geen proxy (no_proxy)"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:1869
 msgid "No additional networks available to connect"
@@ -1645,7 +1645,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:180
 msgid "Restarting daemon..."
-msgstr ""
+msgstr "Daemon opnieuw starten..."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/network_new.js:88
 msgid "Restrict external access to the network"
@@ -1706,7 +1706,7 @@ msgstr ""
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:88
 msgid ""
 "Set addresses that bypass the proxy for Docker (optional, comma separated)"
-msgstr ""
+msgstr "Stel adressen in die de proxy voor Docker omzeilen (optioneel, gescheiden door komma's)"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container_new.js:274
 msgid "Set custom DNS servers"
@@ -1718,11 +1718,11 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:76
 msgid "Set the HTTP proxy for Docker (optional)"
-msgstr ""
+msgstr "Stel de HTTP-proxy voor Docker in (optioneel)"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:82
 msgid "Set the HTTPS proxy for Docker (optional)"
-msgstr ""
+msgstr "Stel de HTTPS-proxy voor Docker in (optioneel)"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:102
 msgid "Set the logging level"
@@ -1762,7 +1762,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:131
 msgid "Starting daemon..."
-msgstr ""
+msgstr "Daemon starten..."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/containers.js:163
 msgid "State"
@@ -1813,7 +1813,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:186
 msgid "Stopping daemon..."
-msgstr ""
+msgstr "Daemon stoppen..."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:1090
 msgid "Streams:"
@@ -1888,12 +1888,12 @@ msgstr "De logboekconfiguratie voor deze container"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:181
 msgid "The page will be reloaded in 10 seconds."
-msgstr ""
+msgstr "De pagina wordt over 10 seconden herladen."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:132
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:187
 msgid "The page will be reloaded in 5 seconds."
-msgstr ""
+msgstr "De pagina wordt over 5 seconden herladen."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container_new.js:279
 msgid ""

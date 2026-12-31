@@ -56,7 +56,7 @@ msgstr "Auto (espejos incorporados)"
 msgid ""
 "Auto detects and uses the fastest mirror; a manual choice always uses that "
 "mirror"
-msgstr ""
+msgstr "Detecta y usa automáticamente el mirror más rápido; una elección manual siempre usa ese mirror"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:579
 msgid "Auto update gfwlist and restart AdGuardHome"
@@ -129,7 +129,7 @@ msgstr "Tarea crontab"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:276
 msgid "Culculate"
-msgstr ""
+msgstr "Calcular"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:464
 msgid "Current core version:"
@@ -177,7 +177,7 @@ msgstr "Servidor DNS ascendente de Gfwlist"
 
 #: applications/luci-app-adguardhome/root/usr/share/rpcd/acl.d/luci-app-adguardhome.json:3
 msgid "Grant file, exec and UCI access for luci-app-adguardhome"
-msgstr ""
+msgstr "Conceder acceso a archivos, ejecución y UCI para luci-app-adguardhome"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:587
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:594
@@ -367,7 +367,7 @@ msgstr "error central"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:118
 msgid "dellog"
-msgstr ""
+msgstr "eliminar registro"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:128
 msgid "download log"
@@ -406,7 +406,7 @@ msgstr "ninguno"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:545
 msgid "querylog.json"
-msgstr ""
+msgstr "querylog.json"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:155
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:96

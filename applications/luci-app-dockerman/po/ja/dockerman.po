@@ -153,7 +153,7 @@ msgstr "イメージをビルドします。"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:27
 msgid "BuildKit is an improved backend to replace the legacy builder."
-msgstr ""
+msgstr "BuildKit は従来のビルダーを置き換える改良されたバックエンドです。"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/images.js:72
 msgid ""
@@ -534,7 +534,7 @@ msgstr "タグ \"%s\" を削除しますか？"
 
 #: applications/luci-app-dockerman/root/usr/share/luci/menu.d/luci-app-dockerman.json:3
 msgid "Docker"
-msgstr ""
+msgstr "Docker"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:16
 msgid "Docker - Configuration"
@@ -590,7 +590,7 @@ msgstr "Docker バージョン"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:120
 msgid "Docker daemon is not running."
-msgstr ""
+msgstr "Docker デーモンが実行されていません。"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:17
 msgid "DockerMan is a simple docker manager client for LuCI"
@@ -637,11 +637,11 @@ msgstr "このコンテナを編集"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:26
 msgid "Enable BuildKit"
-msgstr ""
+msgstr "BuildKit を有効化"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:33
 msgid "Enable Docker experimental features."
-msgstr ""
+msgstr "Docker の実験的機能を有効化します。"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/network_new.js:122
 msgid "Enable IPv6"
@@ -703,15 +703,15 @@ msgstr "例:"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:89
 msgid "Example: *.test.example.com,.example.org,127.0.0.0/8"
-msgstr ""
+msgstr "例: *.test.example.com,.example.org,127.0.0.0/8"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:77
 msgid "Example: `http://proxy.example.com:3128`"
-msgstr ""
+msgstr "例: `http://proxy.example.com:3128`"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:83
 msgid "Example: `https://proxy.example.com:3128`"
-msgstr ""
+msgstr "例: `https://proxy.example.com:3128`"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:114
 msgid "Example: tcp://0.0.0.0:2375"
@@ -723,7 +723,7 @@ msgstr "IP を除外"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:32
 msgid "Experimental Features"
-msgstr ""
+msgstr "実験的機能"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:411
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/images.js:386
@@ -849,11 +849,11 @@ msgstr "luci-app-dockermanにUCIアクセスを許可"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:75
 msgid "HTTP Proxy"
-msgstr ""
+msgstr "HTTP プロキシ"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:81
 msgid "HTTPS Proxy"
-msgstr ""
+msgstr "HTTPS プロキシ"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:470
 msgid "Health Status"
@@ -882,7 +882,7 @@ msgstr "ID"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:1903
 msgid "IP Address (optional):"
-msgstr ""
+msgstr "IP アドレス（任意）:"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/network_new.js:45
 msgid "IP VLAN"
@@ -1292,7 +1292,7 @@ msgstr "いいえ"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:87
 msgid "No Proxy (no_proxy)"
-msgstr ""
+msgstr "プロキシなし (no_proxy)"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:1869
 msgid "No additional networks available to connect"
@@ -1647,7 +1647,7 @@ msgstr "このコンテナを再起動"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:180
 msgid "Restarting daemon..."
-msgstr ""
+msgstr "デーモンを再起動中..."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/network_new.js:88
 msgid "Restrict external access to the network"
@@ -1708,7 +1708,7 @@ msgstr "送信"
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:88
 msgid ""
 "Set addresses that bypass the proxy for Docker (optional, comma separated)"
-msgstr ""
+msgstr "Docker でプロキシをバイパスするアドレスを設定（任意、カンマ区切り）"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container_new.js:274
 msgid "Set custom DNS servers"
@@ -1720,11 +1720,11 @@ msgstr "コンテナ内の環境変数を設定"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:76
 msgid "Set the HTTP proxy for Docker (optional)"
-msgstr ""
+msgstr "Docker の HTTP プロキシを設定（任意）"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:82
 msgid "Set the HTTPS proxy for Docker (optional)"
-msgstr ""
+msgstr "Docker の HTTPS プロキシを設定（任意）"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:102
 msgid "Set the logging level"
@@ -1767,7 +1767,7 @@ msgstr "このコンテナを開始"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:131
 msgid "Starting daemon..."
-msgstr ""
+msgstr "デーモンを起動中..."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/containers.js:163
 msgid "State"
@@ -1818,7 +1818,7 @@ msgstr "停止中"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:186
 msgid "Stopping daemon..."
-msgstr ""
+msgstr "デーモンを停止中..."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:1090
 msgid "Streams:"
@@ -1893,12 +1893,12 @@ msgstr "このコンテナーのロギング構成"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:181
 msgid "The page will be reloaded in 10 seconds."
-msgstr ""
+msgstr "ページは10秒後に再読み込みされます。"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:132
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:187
 msgid "The page will be reloaded in 5 seconds."
-msgstr ""
+msgstr "ページは5秒後に再読み込みされます。"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container_new.js:279
 msgid ""

@@ -146,7 +146,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:27
 msgid "BuildKit is an improved backend to replace the legacy builder."
-msgstr ""
+msgstr "BuildKit हे जुन्या बिल्डरची जागा घेणारे सुधारित बॅकएंड आहे."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/images.js:72
 msgid ""
@@ -519,7 +519,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/root/usr/share/luci/menu.d/luci-app-dockerman.json:3
 msgid "Docker"
-msgstr ""
+msgstr "Docker"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:16
 msgid "Docker - Configuration"
@@ -575,7 +575,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:120
 msgid "Docker daemon is not running."
-msgstr ""
+msgstr "Docker डेमन चालू नाही."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:17
 msgid "DockerMan is a simple docker manager client for LuCI"
@@ -622,11 +622,11 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:26
 msgid "Enable BuildKit"
-msgstr ""
+msgstr "BuildKit सक्षम करा"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:33
 msgid "Enable Docker experimental features."
-msgstr ""
+msgstr "Docker ची प्रायोगिक वैशिष्ट्ये सक्षम करा."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/network_new.js:122
 msgid "Enable IPv6"
@@ -688,15 +688,15 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:89
 msgid "Example: *.test.example.com,.example.org,127.0.0.0/8"
-msgstr ""
+msgstr "उदाहरण: *.test.example.com,.example.org,127.0.0.0/8"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:77
 msgid "Example: `http://proxy.example.com:3128`"
-msgstr ""
+msgstr "उदाहरण: `http://proxy.example.com:3128`"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:83
 msgid "Example: `https://proxy.example.com:3128`"
-msgstr ""
+msgstr "उदाहरण: `https://proxy.example.com:3128`"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:114
 msgid "Example: tcp://0.0.0.0:2375"
@@ -708,7 +708,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:32
 msgid "Experimental Features"
-msgstr ""
+msgstr "प्रायोगिक वैशिष्ट्ये"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:411
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/images.js:386
@@ -832,11 +832,11 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:75
 msgid "HTTP Proxy"
-msgstr ""
+msgstr "HTTP प्रॉक्सी"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:81
 msgid "HTTPS Proxy"
-msgstr ""
+msgstr "HTTPS प्रॉक्सी"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:470
 msgid "Health Status"
@@ -865,7 +865,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:1903
 msgid "IP Address (optional):"
-msgstr ""
+msgstr "IP पत्ता (पर्यायी):"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/network_new.js:45
 msgid "IP VLAN"
@@ -1269,7 +1269,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:87
 msgid "No Proxy (no_proxy)"
-msgstr ""
+msgstr "प्रॉक्सी नाही (no_proxy)"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:1869
 msgid "No additional networks available to connect"
@@ -1618,7 +1618,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:180
 msgid "Restarting daemon..."
-msgstr ""
+msgstr "डेमन पुन्हा सुरू करत आहे..."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/network_new.js:88
 msgid "Restrict external access to the network"
@@ -1679,7 +1679,7 @@ msgstr ""
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:88
 msgid ""
 "Set addresses that bypass the proxy for Docker (optional, comma separated)"
-msgstr ""
+msgstr "Docker साठी प्रॉक्सी वगळणारे पत्ते सेट करा (पर्यायी, स्वल्पविरामाने वेगळे केलेले)"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container_new.js:274
 msgid "Set custom DNS servers"
@@ -1691,11 +1691,11 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:76
 msgid "Set the HTTP proxy for Docker (optional)"
-msgstr ""
+msgstr "Docker साठी HTTP प्रॉक्सी सेट करा (पर्यायी)"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:82
 msgid "Set the HTTPS proxy for Docker (optional)"
-msgstr ""
+msgstr "Docker साठी HTTPS प्रॉक्सी सेट करा (पर्यायी)"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:102
 msgid "Set the logging level"
@@ -1735,7 +1735,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:131
 msgid "Starting daemon..."
-msgstr ""
+msgstr "डेमन सुरू करत आहे..."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/containers.js:163
 msgid "State"
@@ -1786,7 +1786,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:186
 msgid "Stopping daemon..."
-msgstr ""
+msgstr "डेमन थांबवत आहे..."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:1090
 msgid "Streams:"
@@ -1861,12 +1861,12 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:181
 msgid "The page will be reloaded in 10 seconds."
-msgstr ""
+msgstr "पृष्ठ 10 सेकंदांत पुन्हा लोड केले जाईल."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:132
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:187
 msgid "The page will be reloaded in 5 seconds."
-msgstr ""
+msgstr "पृष्ठ 5 सेकंदांत पुन्हा लोड केले जाईल."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container_new.js:279
 msgid ""

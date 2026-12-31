@@ -49,7 +49,7 @@ msgstr "Tự động (gương tích hợp)"
 msgid ""
 "Auto detects and uses the fastest mirror; a manual choice always uses that "
 "mirror"
-msgstr ""
+msgstr "Tự động phát hiện và sử dụng máy chủ nhân bản nhanh nhất; lựa chọn thủ công luôn sử dụng máy chủ nhân bản đó"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:579
 msgid "Auto update gfwlist and restart AdGuardHome"
@@ -122,7 +122,7 @@ msgstr "Tác vụ crontab"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:276
 msgid "Culculate"
-msgstr ""
+msgstr "Tính toán"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:464
 msgid "Current core version:"
@@ -170,7 +170,7 @@ msgstr "Máy chủ dns ngược dòng của Gfwlist"
 
 #: applications/luci-app-adguardhome/root/usr/share/rpcd/acl.d/luci-app-adguardhome.json:3
 msgid "Grant file, exec and UCI access for luci-app-adguardhome"
-msgstr ""
+msgstr "Cấp quyền truy cập tập tin, thực thi và UCI cho luci-app-adguardhome"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:587
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:594
@@ -357,7 +357,7 @@ msgstr "lỗi cốt lõi"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:118
 msgid "dellog"
-msgstr ""
+msgstr "xóa nhật ký"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:128
 msgid "download log"
@@ -396,7 +396,7 @@ msgstr "không có"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:545
 msgid "querylog.json"
-msgstr ""
+msgstr "querylog.json"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:155
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:96

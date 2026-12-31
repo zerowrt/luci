@@ -1520,7 +1520,7 @@ msgstr "அநாமதேய இடமாற்று"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:62
 msgid "Another update is running. Please try again."
-msgstr ""
+msgstr "மற்றொரு புதுப்பிப்பு இயங்கிக்கொண்டிருக்கிறது. மீண்டும் முயற்சிக்கவும்."
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:33
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:61
@@ -1719,7 +1719,7 @@ msgstr ""
 msgid ""
 "Automatic installation is unavailable. Download the package to update "
 "manually."
-msgstr ""
+msgstr "தானியங்கி நிறுவல் கிடைக்கவில்லை. கைமுறையாகப் புதுப்பிக்க தொகுப்பைப் பதிவிறக்கவும்."
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:97
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:97
@@ -2058,7 +2058,7 @@ msgstr "ஒளிபரப்பு"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
 msgid "Browser icon"
-msgstr ""
+msgstr "உலாவி சின்னம்"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3442
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4966
@@ -2296,7 +2296,7 @@ msgstr "மாற்றங்கள்"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:107
 msgid "Changes apply immediately. Reload open pages to update their icons."
-msgstr ""
+msgstr "மாற்றங்கள் உடனடியாகப் பயன்படுத்தப்படும். திறந்த பக்கங்களின் சின்னங்களைப் புதுப்பிக்க அவற்றை மீண்டும் ஏற்றவும்."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5476
 msgid ""
@@ -2342,7 +2342,7 @@ msgstr "மவுண்டிற்கு முன் கோப்பு மு
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:77
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
 msgid "Check for updates"
-msgstr ""
+msgstr "புதுப்பிப்புகளைச் சரிபார்க்கவும்"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2522
 msgid "Check this option to delete the existing networks from this radio."
@@ -2356,7 +2356,7 @@ msgstr "காப்பகத்தை சரிபார்க்கிறத�
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:162
 msgid "Checking for updates..."
-msgstr ""
+msgstr "புதுப்பிப்புகளைச் சரிபார்க்கிறது..."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:195
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:197
@@ -2842,7 +2842,7 @@ msgstr "தற்போதைய நேரம்"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:90
 msgid "Current version"
-msgstr ""
+msgstr "தற்போதைய பதிப்பு"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:29
 msgctxt "nft meta day"
@@ -2860,7 +2860,7 @@ msgstr "தனிப்பயன் இடைமுகம்"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:113
 msgid "Custom branding"
-msgstr ""
+msgstr "தனிப்பயன் அடையாளம்"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:408
 msgid ""
@@ -3082,7 +3082,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
 msgid "Dark mode"
-msgstr ""
+msgstr "இருண்ட பயன்முறை"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/50_dsl.js:29
 msgid "Data Rate"
@@ -3680,7 +3680,7 @@ msgstr "காப்புப்பிரதியைப் பதிவிற�
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:184
 msgid "Download failed. Check the router's connection to GitHub and try again."
-msgstr ""
+msgstr "பதிவிறக்கம் தோல்வியடைந்தது. ரவுட்டரின் GitHub இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3603
 msgid "Download failed: %s"
@@ -3692,7 +3692,7 @@ msgstr "MTDBlock ஐ பதிவிறக்கவும்"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:76
 msgid "Download package"
-msgstr ""
+msgstr "தொகுப்பைப் பதிவிறக்கவும்"
 
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:830
 msgid "Download peer configuration file"
@@ -3700,7 +3700,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:178
 msgid "Downloading the update..."
-msgstr ""
+msgstr "புதுப்பிப்பைப் பதிவிறக்குகிறது..."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1920
 msgid "Downstream SNR offset"
@@ -4809,7 +4809,7 @@ msgstr "பின்தொடர்"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
 msgid "Follow system"
-msgstr ""
+msgstr "கணினியைப் பின்பற்றவும்"
 
 #: themes/luci-theme-footstrap/root/usr/share/luci/menu.d/luci-theme-footstrap.json:3
 msgid "Footstrap"
@@ -5222,7 +5222,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/root/usr/share/rpcd/acl.d/luci-theme-argon.json:3
 msgid "Grant UCI access for luci-theme-argon"
-msgstr ""
+msgstr "luci-theme-argon-க்கு UCI அணுகலை வழங்கவும்"
 
 #: modules/luci-mod-network/root/usr/share/rpcd/acl.d/luci-mod-network.json:51
 msgid "Grant access to DHCP configuration"
@@ -5306,7 +5306,7 @@ msgstr "பிணையம் கண்டறியும் கருவிக�
 
 #: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
 msgid "Grant access to network speed display"
-msgstr ""
+msgstr "பிணைய வேகக் காட்சிக்கு அணுகலை வழங்கவும்"
 
 #: modules/luci-base/root/usr/share/rpcd/acl.d/luci-base.json:37
 msgid "Grant access to network status information"
@@ -6314,15 +6314,15 @@ msgstr "நெறிமுறை நீட்டிப்புகளை நி�
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:190
 msgid "Installation failed. See the installation log for details."
-msgstr ""
+msgstr "நிறுவல் தோல்வியடைந்தது. விவரங்களுக்கு நிறுவல் பதிவைப் பார்க்கவும்."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:85
 msgid "Installation log"
-msgstr ""
+msgstr "நிறுவல் பதிவு"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:180
 msgid "Installing the update. Please wait..."
-msgstr ""
+msgstr "புதுப்பிப்பை நிறுவுகிறது. காத்திருக்கவும்..."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:612
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1101
@@ -6509,7 +6509,7 @@ msgstr "தவறான IPv6 முகவரி"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:60
 msgid "Invalid PNG image or dimensions."
-msgstr ""
+msgstr "தவறான PNG படம் அல்லது அளவுகள்."
 
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gre.js:78
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gretap.js:83
@@ -6830,7 +6830,7 @@ msgstr "கடைசி பிழை"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:153
 msgid "Last checked: %s"
-msgstr ""
+msgstr "கடைசியாகச் சரிபார்த்தது: %s"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1085
 msgid "Last member interval"
@@ -6847,7 +6847,7 @@ msgstr "அண்மைக் கால ஏண்ட்சேக்"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:91
 msgid "Latest stable version"
-msgstr ""
+msgstr "சமீபத்திய நிலையான பதிப்பு"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:678
 msgid "Layer 2"
@@ -6948,7 +6948,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
 msgid "Light mode"
-msgstr ""
+msgstr "வெளிர் பயன்முறை"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:799
 msgid "Limit"
@@ -7376,7 +7376,7 @@ msgstr "சுரங்கப்பாதை சேர்க்கப்பட�
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
 msgid "Login logo"
-msgstr ""
+msgstr "உள்நுழைவு இலச்சினை"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1166
 msgid "Loose filtering"
@@ -8049,7 +8049,7 @@ msgstr "%s வடிவத்தில் இருக்க வேண்டு�
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:77
 msgid "Mute background video"
-msgstr ""
+msgstr "பின்னணி வீடியோவின் ஒலியை அணைக்கவும்"
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:197
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:197
@@ -8490,7 +8490,7 @@ msgstr "பொது விசைகள் இதுவரை இல்லை."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:156
 msgid "No release notes were published."
-msgstr ""
+msgstr "வெளியீட்டுக் குறிப்புகள் எதுவும் வெளியிடப்படவில்லை."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:736
 msgctxt "nft chain is empty"
@@ -8592,7 +8592,7 @@ msgstr "தொடர்புபடுத்தப்படவில்லை"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:138
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:166
 msgid "Not checked yet."
-msgstr ""
+msgstr "இன்னும் சரிபார்க்கப்படவில்லை."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:60
 msgid "Not connected"
@@ -8600,7 +8600,7 @@ msgstr "இணைக்கப்படவில்லை"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:186
 msgid "Not enough free space to install the update."
-msgstr ""
+msgstr "புதுப்பிப்பை நிறுவப் போதுமான இலவச இடம் இல்லை."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:54
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:92
@@ -9302,7 +9302,7 @@ msgstr "PMK R1 புச்"
 msgid ""
 "PNG images, 16–1024 pixels per side, up to 1 MiB. Browser icons must be "
 "square."
-msgstr ""
+msgstr "PNG படங்கள், ஒரு பக்கத்திற்கு 16–1024 பிக்சல்கள், 1 MiB வரை. உலாவி சின்னங்கள் சதுரமாக இருக்க வேண்டும்."
 
 #: modules/luci-compat/luasrc/model/network/proto_ppp.lua:13
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/ppp.js:43
@@ -9360,7 +9360,7 @@ msgstr "Pxe/tftp"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:185
 msgid "Package verification failed. Check for updates and try again."
-msgstr ""
+msgstr "தொகுப்புச் சரிபார்ப்பு தோல்வியடைந்தது. புதுப்பிப்புகளைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்."
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/view/modemmanager/status.js:103
 msgid "Packet Service State"
@@ -9525,7 +9525,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
 msgid "Pause background video"
-msgstr ""
+msgstr "பின்னணி வீடியோவை இடைநிறுத்தவும்"
 
 #: modules/luci-base/htdocs/luci-static/resources/luci.js:2746
 msgid "Paused"
@@ -9658,7 +9658,7 @@ msgstr "பி.கே.டி.எச்."
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
 msgid "Play background video"
-msgstr ""
+msgstr "பின்னணி வீடியோவை இயக்கவும்"
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-assets.js:15
 msgctxt "footstrap"
@@ -9808,7 +9808,7 @@ msgstr "முன்னொட்டு அடக்கி"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:177
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:193
 msgid "Preparing the update..."
-msgstr ""
+msgstr "புதுப்பிப்பைத் தயார் செய்கிறது..."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:113
 msgid "Present"
@@ -10412,11 +10412,11 @@ msgstr "முகவரிக்கு ரிலே"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:188
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:251
 msgid "Release information has changed or expired. Check for updates again."
-msgstr ""
+msgstr "வெளியீட்டுத் தகவல் மாறிவிட்டது அல்லது காலாவதியாகிவிட்டது. புதுப்பிப்புகளை மீண்டும் சரிபார்க்கவும்."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:73
 msgid "Release notes"
-msgstr ""
+msgstr "வெளியீட்டுக் குறிப்புகள்"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:100
 msgctxt "daemon reload action"
@@ -10425,7 +10425,7 @@ msgstr "ஏற்றவும்"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:80
 msgid "Reload page"
-msgstr ""
+msgstr "பக்கத்தை மீண்டும் ஏற்றவும்"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:61
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:82
@@ -10794,7 +10794,7 @@ msgstr "காப்புப்பிரதியை மீட்டமைக�
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:98
 msgid "Restore default"
-msgstr ""
+msgstr "இயல்புநிலையை மீட்டமைக்கவும்"
 
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:369
 msgid ""
@@ -11169,7 +11169,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:140
 msgid "Saving theme mode…"
-msgstr ""
+msgstr "தீம் பயன்முறையைச் சேமிக்கிறது…"
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/view/footstrap/appearance.js:403
 msgctxt "footstrap"
@@ -12701,11 +12701,11 @@ msgstr "துவக்க சேவையகத்தின் ஓச்ட்�
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:187
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:252
 msgid "The installed version has changed. Check for updates again."
-msgstr ""
+msgstr "நிறுவப்பட்ட பதிப்பு மாறிவிட்டது. புதுப்பிப்புகளை மீண்டும் சரிபார்க்கவும்."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
 msgid "The installed version is newer than the latest stable release."
-msgstr ""
+msgstr "நிறுவப்பட்ட பதிப்பு சமீபத்திய நிலையான வெளியீட்டை விடப் புதியது."
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:28
 msgid "The interface could not be found"
@@ -12941,12 +12941,12 @@ msgstr ""
 msgid ""
 "The theme will be updated using the system package manager. Your Argon "
 "settings will be preserved."
-msgstr ""
+msgstr "கணினித் தொகுப்பு மேலாளரைப் பயன்படுத்தி தீம் புதுப்பிக்கப்படும். உங்கள் Argon அமைப்புகள் பாதுகாக்கப்படும்."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:189
 msgid ""
 "The update was interrupted. Check the installed version before trying again."
-msgstr ""
+msgstr "புதுப்பிப்பு தடைபட்டது. மீண்டும் முயற்சிக்கும் முன் நிறுவப்பட்ட பதிப்பைச் சரிபார்க்கவும்."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:120
 msgid ""
@@ -12997,15 +12997,15 @@ msgstr ""
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:61
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:114
 msgid "Theme mode"
-msgstr ""
+msgstr "தீம் பயன்முறை"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:166
 msgid "Theme mode saved."
-msgstr ""
+msgstr "தீம் பயன்முறை சேமிக்கப்பட்டது."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:330
 msgid "Theme updates"
-msgstr ""
+msgstr "தீம் புதுப்பிப்புகள்"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:300
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:338
@@ -13322,7 +13322,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:55
 msgid "Toggle navigation"
-msgstr ""
+msgstr "வழிசெலுத்தலை மாற்றவும்"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1902
 msgid "Tone"
@@ -13455,7 +13455,7 @@ msgstr "தூண்டுதல் பயன்முறை"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:111
 msgid "Try again after %s."
-msgstr ""
+msgstr "%s-க்குப் பிறகு மீண்டும் முயற்சிக்கவும்."
 
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/6in4.js:69
 msgid "Tunnel ID"
@@ -13569,11 +13569,11 @@ msgstr "Uuid"
 msgid ""
 "Unable to check for updates. Check the router's network connection and try "
 "again."
-msgstr ""
+msgstr "புதுப்பிப்புகளைச் சரிபார்க்க முடியவில்லை. ரவுட்டரின் பிணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:168
 msgid "Unable to compare this version. View the release for details."
-msgstr ""
+msgstr "இந்தப் பதிப்பை ஒப்பிட முடியவில்லை. விவரங்களுக்கு வெளியீட்டைப் பார்க்கவும்."
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:16
 #: modules/luci-base/htdocs/luci-static/resources/network.js:17
@@ -13599,7 +13599,7 @@ msgstr "அனுப்ப முடியவில்லை"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:110
 msgid ""
 "Unable to load custom branding. Reload this page or reinstall the theme."
-msgstr ""
+msgstr "தனிப்பயன் அடையாளத்தை ஏற்ற முடியவில்லை. இந்தப் பக்கத்தை மீண்டும் ஏற்றவும் அல்லது தீமை மீண்டும் நிறுவவும்."
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:130
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:159
@@ -13619,7 +13619,7 @@ msgstr "மவுண்ட் தகவல்களைப் பெற முட
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:228
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:271
 msgid "Unable to read update progress. Reconnecting..."
-msgstr ""
+msgstr "புதுப்பிப்பு முன்னேற்றத்தைப் படிக்க முடியவில்லை. மீண்டும் இணைக்கிறது..."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:310
 msgid "Unable to reset ip6tables counters: %s"
@@ -13651,11 +13651,11 @@ msgstr "உள்ளடக்கங்களை சேமிக்க முட�
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:64
 msgid "Unable to save custom branding."
-msgstr ""
+msgstr "தனிப்பயன் அடையாளத்தைச் சேமிக்க முடியவில்லை."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:155
 msgid "Unable to save theme mode. Please try again."
-msgstr ""
+msgstr "தீம் பயன்முறையைச் சேமிக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்."
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:14
 msgid "Unable to set allowed mode list."
@@ -13667,7 +13667,7 @@ msgstr "விருப்பமான பயன்முறையை அமை�
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:253
 msgid "Unable to start the update. Check for updates and try again."
-msgstr ""
+msgstr "புதுப்பிப்பைத் தொடங்க முடியவில்லை. புதுப்பிப்புகளைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்."
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:29
 msgid "Unable to verify PIN"
@@ -13737,7 +13737,7 @@ msgstr "அறியப்படாத பிழைக் குறியீட�
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:137
 msgid "Unknown version"
-msgstr ""
+msgstr "அறியப்படாத பதிப்பு"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:2097
 #: modules/luci-base/htdocs/luci-static/resources/protocol/none.js:6
@@ -13802,20 +13802,20 @@ msgstr "பெயரிடப்படாத பியர்"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:281
 msgid "Update Argon to %s?"
-msgstr ""
+msgstr "Argon-ஐ %s-க்குப் புதுப்பிக்கவா?"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:170
 msgid "Update available."
-msgstr ""
+msgstr "புதுப்பிப்பு கிடைக்கிறது."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:181
 msgid "Update installed. Reload the page to use the new version."
-msgstr ""
+msgstr "புதுப்பிப்பு நிறுவப்பட்டது. புதிய பதிப்பைப் பயன்படுத்த பக்கத்தை மீண்டும் ஏற்றவும்."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:78
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:294
 msgid "Update now"
-msgstr ""
+msgstr "இப்போது புதுப்பிக்கவும்"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5027
 msgid "Upload"
@@ -13823,7 +13823,7 @@ msgstr "பதிவேற்றும்"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:97
 msgid "Upload PNG..."
-msgstr ""
+msgstr "PNG-ஐப் பதிவேற்றவும்..."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:33
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
@@ -13856,7 +13856,7 @@ msgstr "கோப்பைப் பதிவேற்றவும்…"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:106
 msgid "Upload for both..."
-msgstr ""
+msgstr "இரண்டிற்கும் பதிவேற்றவும்..."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4973
 msgid "Upload has been cancelled"
@@ -14271,7 +14271,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:179
 msgid "Verifying the package..."
-msgstr ""
+msgstr "தொகுப்பைச் சரிபார்க்கிறது..."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:198
 msgid "Verifying the uploaded image file."
@@ -14293,7 +14293,7 @@ msgstr "%s ஒரு மல்டிகாச்ட் முகவரியா�
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:75
 msgid "View release"
-msgstr ""
+msgstr "வெளியீட்டைப் பார்க்கவும்"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:457
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1707
@@ -14642,7 +14642,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
 msgid "Your theme is up to date."
-msgstr ""
+msgstr "உங்கள் தீம் புதுப்பித்த நிலையில் உள்ளது."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:215
 msgid "ZRam Compression Algorithm"

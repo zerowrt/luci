@@ -50,7 +50,7 @@ msgstr "Авто (вбудовані дзеркала)"
 msgid ""
 "Auto detects and uses the fastest mirror; a manual choice always uses that "
 "mirror"
-msgstr ""
+msgstr "Автоматично визначає й використовує найшвидше дзеркало; ручний вибір завжди використовує саме це дзеркало"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:579
 msgid "Auto update gfwlist and restart AdGuardHome"
@@ -123,7 +123,7 @@ msgstr "Завдання Crontab"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:276
 msgid "Culculate"
-msgstr ""
+msgstr "Обчислити"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:464
 msgid "Current core version:"
@@ -171,12 +171,12 @@ msgstr "Вихідний DNS-сервер Gfwlist"
 
 #: applications/luci-app-adguardhome/root/usr/share/rpcd/acl.d/luci-app-adguardhome.json:3
 msgid "Grant file, exec and UCI access for luci-app-adguardhome"
-msgstr ""
+msgstr "Надати доступ до файлів, виконання та UCI для luci-app-adguardhome"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:587
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:594
 msgid "IPSET split"
-msgstr ""
+msgstr "Розділення IPSET"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:539
 msgid "Keep files when system upgrade"
@@ -361,7 +361,7 @@ msgstr "основна помилка"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:118
 msgid "dellog"
-msgstr ""
+msgstr "видалити журнал"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:128
 msgid "download log"
@@ -400,7 +400,7 @@ msgstr "немає"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:545
 msgid "querylog.json"
-msgstr ""
+msgstr "querylog.json"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:155
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:96
@@ -414,11 +414,11 @@ msgstr "правил"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:543
 msgid "sessions.db"
-msgstr ""
+msgstr "sessions.db"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:544
 msgid "stats.db"
-msgstr ""
+msgstr "stats.db"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:495
 msgid "try all available compression methods & filters [slow]"

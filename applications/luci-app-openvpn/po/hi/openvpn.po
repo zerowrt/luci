@@ -431,7 +431,7 @@ msgstr ""
 
 #: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:25
 msgid "Permission denied"
-msgstr ""
+msgstr "अनुमति अस्वीकृत"
 
 #: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-advanced.lua:651
 msgid "Persist replay-protection state"

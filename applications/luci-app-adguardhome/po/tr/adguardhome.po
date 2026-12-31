@@ -49,7 +49,7 @@ msgstr "Otomatik (dahili aynalar)"
 msgid ""
 "Auto detects and uses the fastest mirror; a manual choice always uses that "
 "mirror"
-msgstr ""
+msgstr "En hızlı yansıyı otomatik algılar ve kullanır; elle yapılan seçim her zaman o yansıyı kullanır"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:579
 msgid "Auto update gfwlist and restart AdGuardHome"
@@ -125,7 +125,7 @@ msgstr "Crontab görevi"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:276
 msgid "Culculate"
-msgstr ""
+msgstr "Hesapla"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:464
 msgid "Current core version:"
@@ -173,7 +173,7 @@ msgstr "Gfwlist yukarı akış DNS sunucusu"
 
 #: applications/luci-app-adguardhome/root/usr/share/rpcd/acl.d/luci-app-adguardhome.json:3
 msgid "Grant file, exec and UCI access for luci-app-adguardhome"
-msgstr ""
+msgstr "luci-app-adguardhome için dosya, çalıştırma ve UCI erişimi ver"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:587
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:594
@@ -361,7 +361,7 @@ msgstr "çekirdek hatası"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:118
 msgid "dellog"
-msgstr ""
+msgstr "günlüğü sil"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:128
 msgid "download log"
@@ -400,7 +400,7 @@ msgstr "hiçbiri"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:545
 msgid "querylog.json"
-msgstr ""
+msgstr "querylog.json"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:155
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:96

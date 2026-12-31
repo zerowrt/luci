@@ -50,7 +50,7 @@ msgstr ""
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:121
 msgid ""
 "BW-limited three-tier prioritisation scheme with your qdisc on each queue."
-msgstr ""
+msgstr "Esquema de priorización de tres niveles con ancho de banda limitado y tu qdisc en cada cola."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:63
 msgid "Basic Settings"
@@ -152,7 +152,7 @@ msgstr "Nombre de la interfaz"
 msgid ""
 "It just does not come any simpler than this, in other words it truely is a "
 "\"piece of cake\"."
-msgstr ""
+msgstr "Simplemente no puede ser más sencillo, en otras palabras es realmente pan comido."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:184
 msgid "Latency target (egress)"
@@ -275,18 +275,18 @@ msgstr "QoS inteligente"
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:116
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:120
 msgid "See:"
-msgstr ""
+msgstr "Ver:"
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:123
 msgid ""
 "Simplest possible configuration (TBF): TBF rate limiter with your qdisc "
 "attached."
-msgstr ""
+msgstr "Configuración más sencilla posible (TBF): limitador de velocidad TBF con tu qdisc adjunto."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:122
 msgid ""
 "Simplest possible configuration: HTB rate limiter with your qdisc attached."
-msgstr ""
+msgstr "Configuración más sencilla posible: limitador de velocidad HTB con tu qdisc adjunto."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:55
 msgid "Smart Queue Management"
@@ -304,7 +304,7 @@ msgstr "Aplastar las marcas DSCP en los paquetes entrantes"
 msgid ""
 "TBF may give better performance than HTB on some architectures. This script "
 "forces fq_codel usage if cake is selected as qdisc."
-msgstr ""
+msgstr "TBF puede ofrecer un mejor rendimiento que HTB en algunas arquitecturas. Este script fuerza el uso de fq_codel si se selecciona cake como qdisc."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:74
 msgid ""
@@ -328,25 +328,25 @@ msgstr ""
 msgid ""
 "This exercises cake's diffserv profile(s) as different \"layers\" of "
 "priority."
-msgstr ""
+msgstr "Esto aprovecha el/los perfil(es) diffserv de cake como diferentes «capas» de prioridad."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:117
 msgid ""
 "This just uses the cake qdisc as a replacement for both htb as shaper and "
 "fq_codel as leaf qdisc."
-msgstr ""
+msgstr "Esto simplemente usa el qdisc cake como sustituto tanto de htb como moldeador como de fq_codel como qdisc hoja."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:115
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:119
 msgid ""
 "This script requires that cake is selected as qdisc, and forces its usage."
-msgstr ""
+msgstr "Este script requiere que cake esté seleccionado como qdisc y fuerza su uso."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:113
 msgid ""
 "This uses the cake qdisc as a replacement for both htb as shaper and "
 "fq_codel as leaf qdisc."
-msgstr ""
+msgstr "Esto usa el qdisc cake como sustituto tanto de htb como moldeador como de fq_codel como qdisc hoja."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:87
 msgid "Upload speed (egress)"
@@ -392,4 +392,4 @@ msgstr "predeterminado"
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:116
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:120
 msgid "for more information"
-msgstr ""
+msgstr "para más información"

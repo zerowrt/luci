@@ -50,7 +50,7 @@ msgstr "Auto (wbudowane lusterka)"
 msgid ""
 "Auto detects and uses the fastest mirror; a manual choice always uses that "
 "mirror"
-msgstr ""
+msgstr "Automatycznie wykrywa i używa najszybszego mirrora; ręczny wybór zawsze używa tego mirrora"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:579
 msgid "Auto update gfwlist and restart AdGuardHome"
@@ -123,7 +123,7 @@ msgstr "Zadanie Crontaba"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:276
 msgid "Culculate"
-msgstr ""
+msgstr "Oblicz"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:464
 msgid "Current core version:"
@@ -171,7 +171,7 @@ msgstr "Gfwlist nadrzędny serwer DNS"
 
 #: applications/luci-app-adguardhome/root/usr/share/rpcd/acl.d/luci-app-adguardhome.json:3
 msgid "Grant file, exec and UCI access for luci-app-adguardhome"
-msgstr ""
+msgstr "Przyznaj dostęp do plików, exec i UCI dla luci-app-adguardhome"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:587
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:594

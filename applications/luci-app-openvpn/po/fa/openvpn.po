@@ -439,7 +439,7 @@ msgstr "متغیرهای محیطی را به اسکریپت منتقل کنید
 
 #: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:25
 msgid "Permission denied"
-msgstr ""
+msgstr "دسترسی رد شد"
 
 #: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-advanced.lua:651
 msgid "Persist replay-protection state"

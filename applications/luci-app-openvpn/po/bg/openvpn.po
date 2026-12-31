@@ -432,7 +432,7 @@ msgstr ""
 
 #: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:25
 msgid "Permission denied"
-msgstr ""
+msgstr "Достъпът е отказан"
 
 #: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-advanced.lua:651
 msgid "Persist replay-protection state"

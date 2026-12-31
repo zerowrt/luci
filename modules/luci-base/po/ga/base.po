@@ -1566,7 +1566,7 @@ msgstr "Malartú Anaithnid"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:62
 msgid "Another update is running. Please try again."
-msgstr ""
+msgstr "Tá nuashonrú eile ar siúl. Bain triail eile as."
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:33
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:61
@@ -1765,7 +1765,7 @@ msgstr ""
 msgid ""
 "Automatic installation is unavailable. Download the package to update "
 "manually."
-msgstr ""
+msgstr "Níl suiteáil uathoibríoch ar fáil. Íoslódáil an pacáiste chun nuashonrú de láimh."
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:97
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:97
@@ -2109,7 +2109,7 @@ msgstr "Craoladh"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
 msgid "Browser icon"
-msgstr ""
+msgstr "Deilbhín brabhsálaí"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3442
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4966
@@ -2348,7 +2348,7 @@ msgstr "Athruithe"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:107
 msgid "Changes apply immediately. Reload open pages to update their icons."
-msgstr ""
+msgstr "Cuirtear athruithe i bhfeidhm láithreach. Athlódáil leathanaigh oscailte chun a ndeilbhíní a nuashonrú."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5476
 msgid ""
@@ -2395,7 +2395,7 @@ msgstr "Seiceáil córais chomhaid sula gcuirtear isteach"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:77
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
 msgid "Check for updates"
-msgstr ""
+msgstr "Seiceáil le haghaidh nuashonruithe"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2522
 msgid "Check this option to delete the existing networks from this radio."
@@ -2410,7 +2410,7 @@ msgstr "Cartlann a sheiceáil…"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:162
 msgid "Checking for updates..."
-msgstr ""
+msgstr "Ag seiceáil le haghaidh nuashonruithe..."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:195
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:197
@@ -2915,7 +2915,7 @@ msgstr "Am reatha"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:90
 msgid "Current version"
-msgstr ""
+msgstr "Leagan reatha"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:29
 msgctxt "nft meta day"
@@ -2933,7 +2933,7 @@ msgstr "Comhéadan Saincheaptha"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:113
 msgid "Custom branding"
-msgstr ""
+msgstr "Brandáil shaincheaptha"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:408
 msgid ""
@@ -3155,7 +3155,7 @@ msgstr "Dorcha"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
 msgid "Dark mode"
-msgstr ""
+msgstr "Mód dorcha"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/50_dsl.js:29
 msgid "Data Rate"
@@ -3767,7 +3767,7 @@ msgstr "Íoslódáil cúltaca"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:184
 msgid "Download failed. Check the router's connection to GitHub and try again."
-msgstr ""
+msgstr "Theip ar an íoslódáil. Seiceáil nasc an ródaire le GitHub agus bain triail eile as."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3603
 msgid "Download failed: %s"
@@ -3779,7 +3779,7 @@ msgstr "Íoslódáil mtdblock"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:76
 msgid "Download package"
-msgstr ""
+msgstr "Íoslódáil pacáiste"
 
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:830
 msgid "Download peer configuration file"
@@ -3787,7 +3787,7 @@ msgstr "Íoslódáil comhad cumraíochta piaraí"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:178
 msgid "Downloading the update..."
-msgstr ""
+msgstr "Ag íoslódáil an nuashonraithe..."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1920
 msgid "Downstream SNR offset"
@@ -4913,7 +4913,7 @@ msgstr "Lean"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
 msgid "Follow system"
-msgstr ""
+msgstr "Lean an córas"
 
 #: themes/luci-theme-footstrap/root/usr/share/luci/menu.d/luci-theme-footstrap.json:3
 msgid "Footstrap"
@@ -5337,7 +5337,7 @@ msgstr "Téigh go slabhra <strong><a href=\"#%q.%q\">%h</a></strong>"
 
 #: themes/luci-theme-argon/root/usr/share/rpcd/acl.d/luci-theme-argon.json:3
 msgid "Grant UCI access for luci-theme-argon"
-msgstr ""
+msgstr "Deonaigh rochtain UCI do luci-theme-argon"
 
 #: modules/luci-mod-network/root/usr/share/rpcd/acl.d/luci-mod-network.json:51
 msgid "Grant access to DHCP configuration"
@@ -5421,7 +5421,7 @@ msgstr "Rochtain a dheonú ar uirlisí diagnóiseacha"
 
 #: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
 msgid "Grant access to network speed display"
-msgstr ""
+msgstr "Deonaigh rochtain ar thaispeáint luas an líonra"
 
 #: modules/luci-base/root/usr/share/rpcd/acl.d/luci-base.json:37
 msgid "Grant access to network status information"
@@ -6443,15 +6443,15 @@ msgstr "Suiteáil síntí prótacal..."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:190
 msgid "Installation failed. See the installation log for details."
-msgstr ""
+msgstr "Theip ar an tsuiteáil. Féach log na suiteála le haghaidh sonraí."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:85
 msgid "Installation log"
-msgstr ""
+msgstr "Log suiteála"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:180
 msgid "Installing the update. Please wait..."
-msgstr ""
+msgstr "Ag suiteáil an nuashonraithe. Fan le do thoil..."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:612
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1101
@@ -6639,7 +6639,7 @@ msgstr "Seoladh IPv6 neamhbhailí"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:60
 msgid "Invalid PNG image or dimensions."
-msgstr ""
+msgstr "Íomhá PNG nó toisí neamhbhailí."
 
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gre.js:78
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gretap.js:83
@@ -6958,7 +6958,7 @@ msgstr "Earráid Deiridh"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:153
 msgid "Last checked: %s"
-msgstr ""
+msgstr "Seiceáladh go deireanach: %s"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1085
 msgid "Last member interval"
@@ -6975,7 +6975,7 @@ msgstr "Láimhe is déanaí"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:91
 msgid "Latest stable version"
-msgstr ""
+msgstr "An leagan cobhsaí is déanaí"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:678
 msgid "Layer 2"
@@ -7076,7 +7076,7 @@ msgstr "Solas"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
 msgid "Light mode"
-msgstr ""
+msgstr "Mód éadrom"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:799
 msgid "Limit"
@@ -7510,7 +7510,7 @@ msgstr "Líonra loighciúil lena gcuirfear an tollán leis (droichid) (roghnach)
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
 msgid "Login logo"
-msgstr ""
+msgstr "Lógó logála isteach"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1166
 msgid "Loose filtering"
@@ -8192,7 +8192,7 @@ msgstr "Caithfidh sé a bheith i bhformáid %s."
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:77
 msgid "Mute background video"
-msgstr ""
+msgstr "Cuir físeán cúlra ina thost"
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:197
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:197
@@ -8634,7 +8634,7 @@ msgstr "Níl eochracha poiblí ar fáil fós."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:156
 msgid "No release notes were published."
-msgstr ""
+msgstr "Níor foilsíodh nótaí eisiúna."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:736
 msgctxt "nft chain is empty"
@@ -8736,7 +8736,7 @@ msgstr "Níl gaolmhar"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:138
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:166
 msgid "Not checked yet."
-msgstr ""
+msgstr "Níor seiceáladh fós."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:60
 msgid "Not connected"
@@ -8744,7 +8744,7 @@ msgstr "Gan ceangal"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:186
 msgid "Not enough free space to install the update."
-msgstr ""
+msgstr "Níl go leor spáis shaor ann chun an nuashonrú a shuiteáil."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:54
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:92
@@ -9457,7 +9457,7 @@ msgstr "Brúigh PMK R1"
 msgid ""
 "PNG images, 16–1024 pixels per side, up to 1 MiB. Browser icons must be "
 "square."
-msgstr ""
+msgstr "Íomhánna PNG, 16–1024 picteilín ar gach taobh, suas le 1 MiB. Caithfidh deilbhíní brabhsálaí a bheith cearnach."
 
 #: modules/luci-compat/luasrc/model/network/proto_ppp.lua:13
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/ppp.js:43
@@ -9515,7 +9515,7 @@ msgstr "PXE/TFTP"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:185
 msgid "Package verification failed. Check for updates and try again."
-msgstr ""
+msgstr "Theip ar fhíorú an phacáiste. Seiceáil le haghaidh nuashonruithe agus bain triail eile as."
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/view/modemmanager/status.js:103
 msgid "Packet Service State"
@@ -9685,7 +9685,7 @@ msgstr "Patrún"
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
 msgid "Pause background video"
-msgstr ""
+msgstr "Cuir físeán cúlra ar sos"
 
 #: modules/luci-base/htdocs/luci-static/resources/luci.js:2746
 msgid "Paused"
@@ -9818,7 +9818,7 @@ msgstr "Pkts."
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
 msgid "Play background video"
-msgstr ""
+msgstr "Seinn físeán cúlra"
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-assets.js:15
 msgctxt "footstrap"
@@ -9972,7 +9972,7 @@ msgstr "Réimír coisctheoir"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:177
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:193
 msgid "Preparing the update..."
-msgstr ""
+msgstr "Ag ullmhú an nuashonraithe..."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:113
 msgid "Present"
@@ -10579,11 +10579,11 @@ msgstr "Seoladh chuig seoladh"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:188
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:251
 msgid "Release information has changed or expired. Check for updates again."
-msgstr ""
+msgstr "Tá faisnéis na heisiúna athraithe nó imithe in éag. Seiceáil le haghaidh nuashonruithe arís."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:73
 msgid "Release notes"
-msgstr ""
+msgstr "Nótaí eisiúna"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:100
 msgctxt "daemon reload action"
@@ -10592,7 +10592,7 @@ msgstr "Athlódáil"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:80
 msgid "Reload page"
-msgstr ""
+msgstr "Athlódáil leathanach"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:61
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:82
@@ -10964,7 +10964,7 @@ msgstr "Cuir cúltaca ar ais"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:98
 msgid "Restore default"
-msgstr ""
+msgstr "Athchóirigh an réamhshocrú"
 
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:369
 msgid ""
@@ -11340,7 +11340,7 @@ msgstr "Ag sábháil"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:140
 msgid "Saving theme mode…"
-msgstr ""
+msgstr "Ag sábháil mód an téama…"
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/view/footstrap/appearance.js:403
 msgctxt "footstrap"
@@ -12942,11 +12942,11 @@ msgstr "Ainm óstach an fhreastalaí tosaithe"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:187
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:252
 msgid "The installed version has changed. Check for updates again."
-msgstr ""
+msgstr "Tá an leagan suiteáilte athraithe. Seiceáil le haghaidh nuashonruithe arís."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
 msgid "The installed version is newer than the latest stable release."
-msgstr ""
+msgstr "Tá an leagan suiteáilte níos nuaí ná an eisiúint chobhsaí is déanaí."
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:28
 msgid "The interface could not be found"
@@ -13213,12 +13213,12 @@ msgstr ""
 msgid ""
 "The theme will be updated using the system package manager. Your Argon "
 "settings will be preserved."
-msgstr ""
+msgstr "Nuashonrófar an téama ag úsáid bhainisteoir pacáistí an chórais. Coinneofar do shocruithe Argon."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:189
 msgid ""
 "The update was interrupted. Check the installed version before trying again."
-msgstr ""
+msgstr "Cuireadh isteach ar an nuashonrú. Seiceáil an leagan suiteáilte sula mbainfidh tú triail eile as."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:120
 msgid ""
@@ -13269,15 +13269,15 @@ msgstr "Téama"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:61
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:114
 msgid "Theme mode"
-msgstr ""
+msgstr "Mód téama"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:166
 msgid "Theme mode saved."
-msgstr ""
+msgstr "Sábháladh mód an téama."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:330
 msgid "Theme updates"
-msgstr ""
+msgstr "Nuashonruithe téama"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:300
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:338
@@ -13613,7 +13613,7 @@ msgstr "Athraigh IPv6 PD trí DHCPv6."
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:55
 msgid "Toggle navigation"
-msgstr ""
+msgstr "Scoránaigh nascleanúint"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1902
 msgid "Tone"
@@ -13746,7 +13746,7 @@ msgstr "Mód Triogaire"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:111
 msgid "Try again after %s."
-msgstr ""
+msgstr "Bain triail eile as tar éis %s."
 
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/6in4.js:69
 msgid "Tunnel ID"
@@ -13860,11 +13860,11 @@ msgstr "UUID"
 msgid ""
 "Unable to check for updates. Check the router's network connection and try "
 "again."
-msgstr ""
+msgstr "Ní féidir seiceáil le haghaidh nuashonruithe. Seiceáil nasc líonra an ródaire agus bain triail eile as."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:168
 msgid "Unable to compare this version. View the release for details."
-msgstr ""
+msgstr "Ní féidir an leagan seo a chur i gcomparáid. Féach an eisiúint le haghaidh sonraí."
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:16
 #: modules/luci-base/htdocs/luci-static/resources/network.js:17
@@ -13890,7 +13890,7 @@ msgstr "Ní féidir a sheoladh"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:110
 msgid ""
 "Unable to load custom branding. Reload this page or reinstall the theme."
-msgstr ""
+msgstr "Ní féidir brandáil shaincheaptha a lódáil. Athlódáil an leathanach seo nó athshuiteáil an téama."
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:130
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:159
@@ -13910,7 +13910,7 @@ msgstr "Ní féidir faisnéis gléasta a fháil"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:228
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:271
 msgid "Unable to read update progress. Reconnecting..."
-msgstr ""
+msgstr "Ní féidir dul chun cinn an nuashonraithe a léamh. Ag athcheangal..."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:310
 msgid "Unable to reset ip6tables counters: %s"
@@ -13942,11 +13942,11 @@ msgstr "Ní féidir an t-ábhar a shábháil: %s"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:64
 msgid "Unable to save custom branding."
-msgstr ""
+msgstr "Ní féidir brandáil shaincheaptha a shábháil."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:155
 msgid "Unable to save theme mode. Please try again."
-msgstr ""
+msgstr "Ní féidir mód an téama a shábháil. Bain triail eile as."
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:14
 msgid "Unable to set allowed mode list."
@@ -13958,7 +13958,7 @@ msgstr "Ní féidir an modh roghnaithe a shocrú."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:253
 msgid "Unable to start the update. Check for updates and try again."
-msgstr ""
+msgstr "Ní féidir an nuashonrú a thosú. Seiceáil le haghaidh nuashonruithe agus bain triail eile as."
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:29
 msgid "Unable to verify PIN"
@@ -14032,7 +14032,7 @@ msgstr "Cód earráide anaithnid"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:137
 msgid "Unknown version"
-msgstr ""
+msgstr "Leagan anaithnid"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:2097
 #: modules/luci-base/htdocs/luci-static/resources/protocol/none.js:6
@@ -14097,20 +14097,20 @@ msgstr "Piaraí gan theideal"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:281
 msgid "Update Argon to %s?"
-msgstr ""
+msgstr "Nuashonraigh Argon go %s?"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:170
 msgid "Update available."
-msgstr ""
+msgstr "Nuashonrú ar fáil."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:181
 msgid "Update installed. Reload the page to use the new version."
-msgstr ""
+msgstr "Suiteáladh an nuashonrú. Athlódáil an leathanach chun an leagan nua a úsáid."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:78
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:294
 msgid "Update now"
-msgstr ""
+msgstr "Nuashonraigh anois"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5027
 msgid "Upload"
@@ -14118,7 +14118,7 @@ msgstr "Uaslódáil"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:97
 msgid "Upload PNG..."
-msgstr ""
+msgstr "Uaslódáil PNG..."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:33
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
@@ -14153,7 +14153,7 @@ msgstr "Uaslódáil comhad…"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:106
 msgid "Upload for both..."
-msgstr ""
+msgstr "Uaslódáil don dá cheann..."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4973
 msgid "Upload has been cancelled"
@@ -14571,7 +14571,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:179
 msgid "Verifying the package..."
-msgstr ""
+msgstr "Ag fíorú an phacáiste..."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:198
 msgid "Verifying the uploaded image file."
@@ -14593,7 +14593,7 @@ msgstr "Sonrófar Via nuair is seoladh ilchraolacháin é %s"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:75
 msgid "View release"
-msgstr ""
+msgstr "Féach an eisiúint"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:457
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1707
@@ -14956,7 +14956,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
 msgid "Your theme is up to date."
-msgstr ""
+msgstr "Tá do théama cothrom le dáta."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:215
 msgid "ZRam Compression Algorithm"

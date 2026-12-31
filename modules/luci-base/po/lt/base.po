@@ -1602,7 +1602,7 @@ msgstr "Anoniminis apsikeitimas"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:62
 msgid "Another update is running. Please try again."
-msgstr ""
+msgstr "Vyksta kitas atnaujinimas. Bandykite dar kartą."
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:33
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:61
@@ -1804,7 +1804,7 @@ msgstr ""
 msgid ""
 "Automatic installation is unavailable. Download the package to update "
 "manually."
-msgstr ""
+msgstr "Automatinis diegimas nepasiekiamas. Atsisiųskite paketą ir atnaujinkite rankiniu būdu."
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:97
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:97
@@ -2152,7 +2152,7 @@ msgstr "Transliacija/-vimas/-iuoti"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
 msgid "Browser icon"
-msgstr ""
+msgstr "Naršyklės piktograma"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3442
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4966
@@ -2392,7 +2392,7 @@ msgstr "Pakeitimai"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:107
 msgid "Changes apply immediately. Reload open pages to update their icons."
-msgstr ""
+msgstr "Pakeitimai įsigalioja iš karto. Perkraukite atidarytus puslapius, kad atnaujintumėte jų piktogramas."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5476
 msgid ""
@@ -2438,7 +2438,7 @@ msgstr "Patikrinti failų sistemą prieš įrengiant"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:77
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
 msgid "Check for updates"
-msgstr ""
+msgstr "Tikrinti, ar yra atnaujinimų"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2522
 msgid "Check this option to delete the existing networks from this radio."
@@ -2452,7 +2452,7 @@ msgstr "Tikrinamas archyvas…"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:162
 msgid "Checking for updates..."
-msgstr ""
+msgstr "Tikrinama, ar yra atnaujinimų..."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:195
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:197
@@ -2957,7 +2957,7 @@ msgstr "Dabartinis laikas"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:90
 msgid "Current version"
-msgstr ""
+msgstr "Dabartinė versija"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:29
 msgctxt "nft meta day"
@@ -2975,7 +2975,7 @@ msgstr "Pasirinktinė/-is sąsają ir/arba sietuvas"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:113
 msgid "Custom branding"
-msgstr ""
+msgstr "Pasirinktinis prekės ženklas"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:408
 msgid ""
@@ -3199,7 +3199,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
 msgid "Dark mode"
-msgstr ""
+msgstr "Tamsus režimas"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/50_dsl.js:29
 msgid "Data Rate"
@@ -3818,7 +3818,7 @@ msgstr "Atsisiųsti atsarginę kopiją"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:184
 msgid "Download failed. Check the router's connection to GitHub and try again."
-msgstr ""
+msgstr "Atsisiųsti nepavyko. Patikrinkite maršrutizatoriaus ryšį su GitHub ir bandykite dar kartą."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3603
 msgid "Download failed: %s"
@@ -3830,7 +3830,7 @@ msgstr "Atsisiųsti „mtdblock“"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:76
 msgid "Download package"
-msgstr ""
+msgstr "Atsisiųsti paketą"
 
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:830
 msgid "Download peer configuration file"
@@ -3838,7 +3838,7 @@ msgstr "Atsisiųsti lygiarangio konfigūracijos failą"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:178
 msgid "Downloading the update..."
-msgstr ""
+msgstr "Atsisiunčiamas atnaujinimas..."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1920
 msgid "Downstream SNR offset"
@@ -4994,7 +4994,7 @@ msgstr "Sekti"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
 msgid "Follow system"
-msgstr ""
+msgstr "Laikytis sistemos"
 
 #: themes/luci-theme-footstrap/root/usr/share/luci/menu.d/luci-theme-footstrap.json:3
 msgid "Footstrap"
@@ -5430,7 +5430,7 @@ msgstr "Eiti į grandinę <strong><a href=\"#%q.%q\">„%h“</a></strong>"
 
 #: themes/luci-theme-argon/root/usr/share/rpcd/acl.d/luci-theme-argon.json:3
 msgid "Grant UCI access for luci-theme-argon"
-msgstr ""
+msgstr "Suteikti UCI prieigą luci-theme-argon"
 
 #: modules/luci-mod-network/root/usr/share/rpcd/acl.d/luci-mod-network.json:51
 msgid "Grant access to DHCP configuration"
@@ -5515,7 +5515,7 @@ msgstr "Duoti prieigą prie tinklo diagnostinių įrankių"
 
 #: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
 msgid "Grant access to network speed display"
-msgstr ""
+msgstr "Suteikti prieigą prie tinklo greičio rodymo"
 
 #: modules/luci-base/root/usr/share/rpcd/acl.d/luci-base.json:37
 msgid "Grant access to network status information"
@@ -6555,15 +6555,15 @@ msgstr "Įdiegti protokolo plėtinius..."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:190
 msgid "Installation failed. See the installation log for details."
-msgstr ""
+msgstr "Diegimas nepavyko. Išsamią informaciją rasite diegimo žurnale."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:85
 msgid "Installation log"
-msgstr ""
+msgstr "Diegimo žurnalas"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:180
 msgid "Installing the update. Please wait..."
-msgstr ""
+msgstr "Diegiamas atnaujinimas. Palaukite..."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:612
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1101
@@ -6751,7 +6751,7 @@ msgstr "Negalimas IPv6 adresas"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:60
 msgid "Invalid PNG image or dimensions."
-msgstr ""
+msgstr "Neteisingas PNG vaizdas arba matmenys."
 
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gre.js:78
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gretap.js:83
@@ -7072,7 +7072,7 @@ msgstr "Paskutinė klaida"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:153
 msgid "Last checked: %s"
-msgstr ""
+msgstr "Paskutinį kartą tikrinta: %s"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1085
 msgid "Last member interval"
@@ -7089,7 +7089,7 @@ msgstr "Naujausias išankstinis suderinimas"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:91
 msgid "Latest stable version"
-msgstr ""
+msgstr "Naujausia stabili versija"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:678
 msgid "Layer 2"
@@ -7190,7 +7190,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
 msgid "Light mode"
-msgstr ""
+msgstr "Šviesus režimas"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:799
 msgid "Limit"
@@ -7633,7 +7633,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
 msgid "Login logo"
-msgstr ""
+msgstr "Prisijungimo logotipas"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1166
 msgid "Loose filtering"
@@ -8327,7 +8327,7 @@ msgstr "Turi būti „%s“ formatu."
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:77
 msgid "Mute background video"
-msgstr ""
+msgstr "Nutildyti fono vaizdo įrašą"
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:197
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:197
@@ -8777,7 +8777,7 @@ msgstr "Dar nėra viešųjų raktų."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:156
 msgid "No release notes were published."
-msgstr ""
+msgstr "Išleidimo pastabų nepaskelbta."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:736
 msgctxt "nft chain is empty"
@@ -8879,7 +8879,7 @@ msgstr "Nėra susietas"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:138
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:166
 msgid "Not checked yet."
-msgstr ""
+msgstr "Dar netikrinta."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:60
 msgid "Not connected"
@@ -8887,7 +8887,7 @@ msgstr "Neprisijungta"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:186
 msgid "Not enough free space to install the update."
-msgstr ""
+msgstr "Nepakanka laisvos vietos atnaujinimui įdiegti."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:54
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:92
@@ -9616,7 +9616,7 @@ msgstr "„PMK R1 Push“"
 msgid ""
 "PNG images, 16–1024 pixels per side, up to 1 MiB. Browser icons must be "
 "square."
-msgstr ""
+msgstr "PNG vaizdai, 16–1024 pikseliai kiekvienoje pusėje, iki 1 MiB. Naršyklės piktogramos turi būti kvadratinės."
 
 #: modules/luci-compat/luasrc/model/network/proto_ppp.lua:13
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/ppp.js:43
@@ -9674,7 +9674,7 @@ msgstr "„PXE/TFTP“"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:185
 msgid "Package verification failed. Check for updates and try again."
-msgstr ""
+msgstr "Paketo patikra nepavyko. Patikrinkite, ar yra atnaujinimų, ir bandykite dar kartą."
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/view/modemmanager/status.js:103
 msgid "Packet Service State"
@@ -9847,7 +9847,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
 msgid "Pause background video"
-msgstr ""
+msgstr "Pristabdyti fono vaizdo įrašą"
 
 #: modules/luci-base/htdocs/luci-static/resources/luci.js:2746
 msgid "Paused"
@@ -9982,7 +9982,7 @@ msgstr "Pkt."
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
 msgid "Play background video"
-msgstr ""
+msgstr "Leisti fono vaizdo įrašą"
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-assets.js:15
 msgctxt "footstrap"
@@ -10140,7 +10140,7 @@ msgstr "Priešdėlio slopintuvas"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:177
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:193
 msgid "Preparing the update..."
-msgstr ""
+msgstr "Ruošiamas atnaujinimas..."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:113
 msgid "Present"
@@ -10755,11 +10755,11 @@ msgstr "Retransliuoti į adresą"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:188
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:251
 msgid "Release information has changed or expired. Check for updates again."
-msgstr ""
+msgstr "Išleidimo informacija pasikeitė arba baigėsi jos galiojimas. Dar kartą patikrinkite, ar yra atnaujinimų."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:73
 msgid "Release notes"
-msgstr ""
+msgstr "Išleidimo pastabos"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:100
 msgctxt "daemon reload action"
@@ -10768,7 +10768,7 @@ msgstr "Perleisti"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:80
 msgid "Reload page"
-msgstr ""
+msgstr "Perkrauti puslapį"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:61
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:82
@@ -11136,7 +11136,7 @@ msgstr "Atkurti/Atstatyti atsarginę kopiją"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:98
 msgid "Restore default"
-msgstr ""
+msgstr "Atkurti numatytąjį"
 
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:369
 msgid ""
@@ -11517,7 +11517,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:140
 msgid "Saving theme mode…"
-msgstr ""
+msgstr "Išsaugomas temos režimas…"
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/view/footstrap/appearance.js:403
 msgctxt "footstrap"
@@ -13134,11 +13134,11 @@ msgstr "Įkrovos serverio įrenginio (t.y skleidėjo/vedėjo) pavadinimas"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:187
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:252
 msgid "The installed version has changed. Check for updates again."
-msgstr ""
+msgstr "Įdiegta versija pasikeitė. Dar kartą patikrinkite, ar yra atnaujinimų."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
 msgid "The installed version is newer than the latest stable release."
-msgstr ""
+msgstr "Įdiegta versija naujesnė už naujausią stabilų leidimą."
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:28
 msgid "The interface could not be found"
@@ -13397,12 +13397,12 @@ msgstr ""
 msgid ""
 "The theme will be updated using the system package manager. Your Argon "
 "settings will be preserved."
-msgstr ""
+msgstr "Tema bus atnaujinta naudojant sistemos paketų tvarkytuvę. Jūsų Argon nustatymai bus išsaugoti."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:189
 msgid ""
 "The update was interrupted. Check the installed version before trying again."
-msgstr ""
+msgstr "Atnaujinimas buvo nutrauktas. Prieš bandydami dar kartą patikrinkite įdiegtą versiją."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:120
 msgid ""
@@ -13454,15 +13454,15 @@ msgstr ""
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:61
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:114
 msgid "Theme mode"
-msgstr ""
+msgstr "Temos režimas"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:166
 msgid "Theme mode saved."
-msgstr ""
+msgstr "Temos režimas išsaugotas."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:330
 msgid "Theme updates"
-msgstr ""
+msgstr "Temos atnaujinimai"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:300
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:338
@@ -13801,7 +13801,7 @@ msgstr "Įjungti/Įgalinti┃Išjungti/Išgalinti IPv6 „PD“ per – „DHCPv
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:55
 msgid "Toggle navigation"
-msgstr ""
+msgstr "Perjungti navigaciją"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1902
 msgid "Tone"
@@ -13934,7 +13934,7 @@ msgstr "Įjungimo/Aktyvinimo veiksena"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:111
 msgid "Try again after %s."
-msgstr ""
+msgstr "Bandykite dar kartą po %s."
 
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/6in4.js:69
 msgid "Tunnel ID"
@@ -14053,11 +14053,11 @@ msgstr "„UUID“"
 msgid ""
 "Unable to check for updates. Check the router's network connection and try "
 "again."
-msgstr ""
+msgstr "Nepavyko patikrinti, ar yra atnaujinimų. Patikrinkite maršrutizatoriaus tinklo ryšį ir bandykite dar kartą."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:168
 msgid "Unable to compare this version. View the release for details."
-msgstr ""
+msgstr "Nepavyko palyginti šios versijos. Išsamią informaciją rasite leidime."
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:16
 #: modules/luci-base/htdocs/luci-static/resources/network.js:17
@@ -14083,7 +14083,7 @@ msgstr "Nepavyksta išsiųsti"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:110
 msgid ""
 "Unable to load custom branding. Reload this page or reinstall the theme."
-msgstr ""
+msgstr "Nepavyko įkelti pasirinktinio prekės ženklo. Perkraukite šį puslapį arba iš naujo įdiekite temą."
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:130
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:159
@@ -14103,7 +14103,7 @@ msgstr "Nepavyko gauti įrengimo informacijos"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:228
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:271
 msgid "Unable to read update progress. Reconnecting..."
-msgstr ""
+msgstr "Nepavyko perskaityti atnaujinimo eigos. Jungiamasi iš naujo..."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:310
 msgid "Unable to reset ip6tables counters: %s"
@@ -14135,11 +14135,11 @@ msgstr "Nepavyko išsaugoti turinių: %s"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:64
 msgid "Unable to save custom branding."
-msgstr ""
+msgstr "Nepavyko išsaugoti pasirinktinio prekės ženklo."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:155
 msgid "Unable to save theme mode. Please try again."
-msgstr ""
+msgstr "Nepavyko išsaugoti temos režimo. Bandykite dar kartą."
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:14
 msgid "Unable to set allowed mode list."
@@ -14151,7 +14151,7 @@ msgstr "Nepavyko nustatyti pageidaujamą veikseną."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:253
 msgid "Unable to start the update. Check for updates and try again."
-msgstr ""
+msgstr "Nepavyko pradėti atnaujinimo. Patikrinkite, ar yra atnaujinimų, ir bandykite dar kartą."
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:29
 msgid "Unable to verify PIN"
@@ -14222,7 +14222,7 @@ msgstr "Nežinomos klaidos kodas"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:137
 msgid "Unknown version"
-msgstr ""
+msgstr "Nežinoma versija"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:2097
 #: modules/luci-base/htdocs/luci-static/resources/protocol/none.js:6
@@ -14287,20 +14287,20 @@ msgstr "Lygiarangis be pavadinimo"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:281
 msgid "Update Argon to %s?"
-msgstr ""
+msgstr "Atnaujinti Argon į %s?"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:170
 msgid "Update available."
-msgstr ""
+msgstr "Yra atnaujinimas."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:181
 msgid "Update installed. Reload the page to use the new version."
-msgstr ""
+msgstr "Atnaujinimas įdiegtas. Perkraukite puslapį, kad naudotumėte naują versiją."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:78
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:294
 msgid "Update now"
-msgstr ""
+msgstr "Atnaujinti dabar"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5027
 msgid "Upload"
@@ -14308,7 +14308,7 @@ msgstr "Įkelti"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:97
 msgid "Upload PNG..."
-msgstr ""
+msgstr "Įkelti PNG..."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:33
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
@@ -14343,7 +14343,7 @@ msgstr "Įkelti failą…"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:106
 msgid "Upload for both..."
-msgstr ""
+msgstr "Įkelti abiem..."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4973
 msgid "Upload has been cancelled"
@@ -14771,7 +14771,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:179
 msgid "Verifying the package..."
-msgstr ""
+msgstr "Tikrinamas paketas..."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:198
 msgid "Verifying the uploaded image file."
@@ -14793,7 +14793,7 @@ msgstr "Būtina nurodyti, kai %s yra daugiaadresis transliavimo adresas"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:75
 msgid "View release"
-msgstr ""
+msgstr "Peržiūrėti leidimą"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:457
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1707
@@ -15149,7 +15149,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
 msgid "Your theme is up to date."
-msgstr ""
+msgstr "Jūsų tema yra naujausios versijos."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:215
 msgid "ZRam Compression Algorithm"

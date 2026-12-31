@@ -447,7 +447,7 @@ msgstr "Ipasa ang mga environment variable sa script"
 
 #: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:25
 msgid "Permission denied"
-msgstr ""
+msgstr "Tinanggihan ang pahintulot"
 
 #: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-advanced.lua:651
 msgid "Persist replay-protection state"

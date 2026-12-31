@@ -5255,7 +5255,7 @@ msgstr "ネットワーク診断ツールへのアクセスを許可"
 
 #: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
 msgid "Grant access to network speed display"
-msgstr ""
+msgstr "ネットワーク速度表示へのアクセスを許可"
 
 #: modules/luci-base/root/usr/share/rpcd/acl.d/luci-base.json:37
 msgid "Grant access to network status information"
@@ -10055,7 +10055,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:70
 msgid "Read-only"
-msgstr ""
+msgstr "読み取り専用"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:70
 msgid "Really delete the following software repository public key?"

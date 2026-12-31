@@ -1477,7 +1477,7 @@ msgstr "Anonyymi vaihto"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:62
 msgid "Another update is running. Please try again."
-msgstr ""
+msgstr "Toinen päivitys on käynnissä. Yritä uudelleen."
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:33
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:61
@@ -1672,7 +1672,7 @@ msgstr ""
 msgid ""
 "Automatic installation is unavailable. Download the package to update "
 "manually."
-msgstr ""
+msgstr "Automaattinen asennus ei ole käytettävissä. Lataa paketti päivittääksesi manuaalisesti."
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:97
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:97
@@ -1998,7 +1998,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
 msgid "Browser icon"
-msgstr ""
+msgstr "Selaimen kuvake"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3442
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4966
@@ -2231,7 +2231,7 @@ msgstr "Muutokset"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:107
 msgid "Changes apply immediately. Reload open pages to update their icons."
-msgstr ""
+msgstr "Muutokset tulevat voimaan heti. Lataa avoimet sivut uudelleen päivittääksesi niiden kuvakkeet."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5476
 msgid ""
@@ -2274,7 +2274,7 @@ msgstr "Tarkista tiedostojärjestelmät ennen liittämistä"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:77
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
 msgid "Check for updates"
-msgstr ""
+msgstr "Tarkista päivitykset"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2522
 msgid "Check this option to delete the existing networks from this radio."
@@ -2288,7 +2288,7 @@ msgstr "Tarkistetaan arkistoa…"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:162
 msgid "Checking for updates..."
-msgstr ""
+msgstr "Tarkistetaan päivityksiä..."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:195
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:197
@@ -2762,7 +2762,7 @@ msgstr "Nykyinen aika"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:90
 msgid "Current version"
-msgstr ""
+msgstr "Nykyinen versio"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:29
 msgctxt "nft meta day"
@@ -2780,7 +2780,7 @@ msgstr "Mukautettu sovitin"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:113
 msgid "Custom branding"
-msgstr ""
+msgstr "Mukautettu brändäys"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:408
 msgid ""
@@ -3003,7 +3003,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
 msgid "Dark mode"
-msgstr ""
+msgstr "Tumma tila"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/50_dsl.js:29
 msgid "Data Rate"
@@ -3584,7 +3584,7 @@ msgstr "Lataa varmuuskopio"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:184
 msgid "Download failed. Check the router's connection to GitHub and try again."
-msgstr ""
+msgstr "Lataus epäonnistui. Tarkista reitittimen yhteys GitHubiin ja yritä uudelleen."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3603
 msgid "Download failed: %s"
@@ -3596,7 +3596,7 @@ msgstr "Lataa mtd-osio"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:76
 msgid "Download package"
-msgstr ""
+msgstr "Lataa paketti"
 
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:830
 msgid "Download peer configuration file"
@@ -3604,7 +3604,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:178
 msgid "Downloading the update..."
-msgstr ""
+msgstr "Ladataan päivitystä..."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1920
 msgid "Downstream SNR offset"
@@ -4689,7 +4689,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
 msgid "Follow system"
-msgstr ""
+msgstr "Noudata järjestelmää"
 
 #: themes/luci-theme-footstrap/root/usr/share/luci/menu.d/luci-theme-footstrap.json:3
 msgid "Footstrap"
@@ -5094,7 +5094,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/root/usr/share/rpcd/acl.d/luci-theme-argon.json:3
 msgid "Grant UCI access for luci-theme-argon"
-msgstr ""
+msgstr "Myönnä UCI-käyttöoikeus teemalle luci-theme-argon"
 
 #: modules/luci-mod-network/root/usr/share/rpcd/acl.d/luci-mod-network.json:51
 msgid "Grant access to DHCP configuration"
@@ -5178,7 +5178,7 @@ msgstr "Anna pääsy verkon diagnostiikkatyökaluihin"
 
 #: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
 msgid "Grant access to network speed display"
-msgstr ""
+msgstr "Myönnä käyttöoikeus verkon nopeuden näyttöön"
 
 #: modules/luci-base/root/usr/share/rpcd/acl.d/luci-base.json:37
 msgid "Grant access to network status information"
@@ -6162,15 +6162,15 @@ msgstr "Asenna protokollalaajennukset..."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:190
 msgid "Installation failed. See the installation log for details."
-msgstr ""
+msgstr "Asennus epäonnistui. Katso lisätietoja asennuslokista."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:85
 msgid "Installation log"
-msgstr ""
+msgstr "Asennusloki"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:180
 msgid "Installing the update. Please wait..."
-msgstr ""
+msgstr "Asennetaan päivitystä. Odota..."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:612
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1101
@@ -6352,7 +6352,7 @@ msgstr "Virheellinen IPv6-osoite"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:60
 msgid "Invalid PNG image or dimensions."
-msgstr ""
+msgstr "Virheellinen PNG-kuva tai mitat."
 
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gre.js:78
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gretap.js:83
@@ -6666,7 +6666,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:153
 msgid "Last checked: %s"
-msgstr ""
+msgstr "Viimeksi tarkistettu: %s"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1085
 msgid "Last member interval"
@@ -6683,7 +6683,7 @@ msgstr "Viimeisin kättely"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:91
 msgid "Latest stable version"
-msgstr ""
+msgstr "Uusin vakaa versio"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:678
 msgid "Layer 2"
@@ -6783,7 +6783,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
 msgid "Light mode"
-msgstr ""
+msgstr "Vaalea tila"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:799
 msgid "Limit"
@@ -7199,7 +7199,7 @@ msgstr "Looginen verkko, johon tunneli lisätään (sillataan) (valinnainen)."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
 msgid "Login logo"
-msgstr ""
+msgstr "Kirjautumislogo"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1166
 msgid "Loose filtering"
@@ -7869,7 +7869,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:77
 msgid "Mute background video"
-msgstr ""
+msgstr "Mykistä taustavideo"
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:197
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:197
@@ -8296,7 +8296,7 @@ msgstr "Julkisia avaimia ei ole vielä."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:156
 msgid "No release notes were published."
-msgstr ""
+msgstr "Julkaisutietoja ei julkaistu."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:736
 msgctxt "nft chain is empty"
@@ -8398,7 +8398,7 @@ msgstr "Liittymättä"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:138
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:166
 msgid "Not checked yet."
-msgstr ""
+msgstr "Ei vielä tarkistettu."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:60
 msgid "Not connected"
@@ -8406,7 +8406,7 @@ msgstr "Ei yhdistetty"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:186
 msgid "Not enough free space to install the update."
-msgstr ""
+msgstr "Vapaata tilaa ei ole tarpeeksi päivityksen asentamiseen."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:54
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:92
@@ -9068,7 +9068,7 @@ msgstr "PMK R1 Push"
 msgid ""
 "PNG images, 16–1024 pixels per side, up to 1 MiB. Browser icons must be "
 "square."
-msgstr ""
+msgstr "PNG-kuvat, 16–1024 pikseliä sivua kohden, enintään 1 MiB. Selaimen kuvakkeiden on oltava neliönmuotoisia."
 
 #: modules/luci-compat/luasrc/model/network/proto_ppp.lua:13
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/ppp.js:43
@@ -9126,7 +9126,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:185
 msgid "Package verification failed. Check for updates and try again."
-msgstr ""
+msgstr "Paketin vahvistus epäonnistui. Tarkista päivitykset ja yritä uudelleen."
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/view/modemmanager/status.js:103
 msgid "Packet Service State"
@@ -9288,7 +9288,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
 msgid "Pause background video"
-msgstr ""
+msgstr "Keskeytä taustavideo"
 
 #: modules/luci-base/htdocs/luci-static/resources/luci.js:2746
 msgid "Paused"
@@ -9421,7 +9421,7 @@ msgstr "Paket."
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
 msgid "Play background video"
-msgstr ""
+msgstr "Toista taustavideo"
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-assets.js:15
 msgctxt "footstrap"
@@ -9571,7 +9571,7 @@ msgstr ""
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:177
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:193
 msgid "Preparing the update..."
-msgstr ""
+msgstr "Valmistellaan päivitystä..."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:113
 msgid "Present"
@@ -10150,11 +10150,11 @@ msgstr ""
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:188
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:251
 msgid "Release information has changed or expired. Check for updates again."
-msgstr ""
+msgstr "Julkaisutiedot ovat muuttuneet tai vanhentuneet. Tarkista päivitykset uudelleen."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:73
 msgid "Release notes"
-msgstr ""
+msgstr "Julkaisutiedot"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:100
 msgctxt "daemon reload action"
@@ -10163,7 +10163,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:80
 msgid "Reload page"
-msgstr ""
+msgstr "Lataa sivu uudelleen"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:61
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:82
@@ -10523,7 +10523,7 @@ msgstr "Palauta varmuuskopio"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:98
 msgid "Restore default"
-msgstr ""
+msgstr "Palauta oletus"
 
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:369
 msgid ""
@@ -10880,7 +10880,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:140
 msgid "Saving theme mode…"
-msgstr ""
+msgstr "Tallennetaan teematilaa…"
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/view/footstrap/appearance.js:403
 msgctxt "footstrap"
@@ -12358,11 +12358,11 @@ msgstr ""
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:187
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:252
 msgid "The installed version has changed. Check for updates again."
-msgstr ""
+msgstr "Asennettu versio on muuttunut. Tarkista päivitykset uudelleen."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
 msgid "The installed version is newer than the latest stable release."
-msgstr ""
+msgstr "Asennettu versio on uudempi kuin uusin vakaa julkaisu."
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:28
 msgid "The interface could not be found"
@@ -12580,12 +12580,12 @@ msgstr ""
 msgid ""
 "The theme will be updated using the system package manager. Your Argon "
 "settings will be preserved."
-msgstr ""
+msgstr "Teema päivitetään järjestelmän paketinhallinnan avulla. Argon-asetuksesi säilytetään."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:189
 msgid ""
 "The update was interrupted. Check the installed version before trying again."
-msgstr ""
+msgstr "Päivitys keskeytyi. Tarkista asennettu versio ennen uutta yritystä."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:120
 msgid ""
@@ -12633,15 +12633,15 @@ msgstr ""
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:61
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:114
 msgid "Theme mode"
-msgstr ""
+msgstr "Teematila"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:166
 msgid "Theme mode saved."
-msgstr ""
+msgstr "Teematila tallennettu."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:330
 msgid "Theme updates"
-msgstr ""
+msgstr "Teeman päivitykset"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:300
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:338
@@ -12940,7 +12940,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:55
 msgid "Toggle navigation"
-msgstr ""
+msgstr "Vaihda navigoinnin näkyvyys"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1902
 msgid "Tone"
@@ -13072,7 +13072,7 @@ msgstr "Herätintila"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:111
 msgid "Try again after %s."
-msgstr ""
+msgstr "Yritä uudelleen %s:n jälkeen."
 
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/6in4.js:69
 msgid "Tunnel ID"
@@ -13184,11 +13184,11 @@ msgstr "UUID"
 msgid ""
 "Unable to check for updates. Check the router's network connection and try "
 "again."
-msgstr ""
+msgstr "Päivityksiä ei voitu tarkistaa. Tarkista reitittimen verkkoyhteys ja yritä uudelleen."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:168
 msgid "Unable to compare this version. View the release for details."
-msgstr ""
+msgstr "Tätä versiota ei voitu verrata. Katso lisätietoja julkaisusta."
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:16
 #: modules/luci-base/htdocs/luci-static/resources/network.js:17
@@ -13214,7 +13214,7 @@ msgstr "Ei voida lähettää"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:110
 msgid ""
 "Unable to load custom branding. Reload this page or reinstall the theme."
-msgstr ""
+msgstr "Mukautettua brändäystä ei voitu ladata. Lataa tämä sivu uudelleen tai asenna teema uudelleen."
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:130
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:159
@@ -13234,7 +13234,7 @@ msgstr "Liitoskohtia ei voitu selvittää"
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:228
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:271
 msgid "Unable to read update progress. Reconnecting..."
-msgstr ""
+msgstr "Päivityksen edistymistä ei voitu lukea. Yhdistetään uudelleen..."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:310
 msgid "Unable to reset ip6tables counters: %s"
@@ -13266,11 +13266,11 @@ msgstr "Sisältöä ei voi tallentaa: %s"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:64
 msgid "Unable to save custom branding."
-msgstr ""
+msgstr "Mukautettua brändäystä ei voitu tallentaa."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:155
 msgid "Unable to save theme mode. Please try again."
-msgstr ""
+msgstr "Teematilaa ei voitu tallentaa. Yritä uudelleen."
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:14
 msgid "Unable to set allowed mode list."
@@ -13282,7 +13282,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:253
 msgid "Unable to start the update. Check for updates and try again."
-msgstr ""
+msgstr "Päivitystä ei voitu aloittaa. Tarkista päivitykset ja yritä uudelleen."
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:29
 msgid "Unable to verify PIN"
@@ -13350,7 +13350,7 @@ msgstr "Tuntematon virhekoodi"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:137
 msgid "Unknown version"
-msgstr ""
+msgstr "Tuntematon versio"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:2097
 #: modules/luci-base/htdocs/luci-static/resources/protocol/none.js:6
@@ -13415,20 +13415,20 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:281
 msgid "Update Argon to %s?"
-msgstr ""
+msgstr "Päivitetäänkö Argon versioon %s?"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:170
 msgid "Update available."
-msgstr ""
+msgstr "Päivitys saatavilla."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:181
 msgid "Update installed. Reload the page to use the new version."
-msgstr ""
+msgstr "Päivitys asennettu. Lataa sivu uudelleen käyttääksesi uutta versiota."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:78
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:294
 msgid "Update now"
-msgstr ""
+msgstr "Päivitä nyt"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5027
 msgid "Upload"
@@ -13436,7 +13436,7 @@ msgstr "Lähetys"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:97
 msgid "Upload PNG..."
-msgstr ""
+msgstr "Lähetä PNG..."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:33
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
@@ -13471,7 +13471,7 @@ msgstr "Lähetä tiedosto…"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:106
 msgid "Upload for both..."
-msgstr ""
+msgstr "Lähetä molemmille..."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4973
 msgid "Upload has been cancelled"
@@ -13879,7 +13879,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:179
 msgid "Verifying the package..."
-msgstr ""
+msgstr "Vahvistetaan pakettia..."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:198
 msgid "Verifying the uploaded image file."
@@ -13901,7 +13901,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:75
 msgid "View release"
-msgstr ""
+msgstr "Näytä julkaisu"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:457
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1707
@@ -14238,7 +14238,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
 msgid "Your theme is up to date."
-msgstr ""
+msgstr "Teemasi on ajan tasalla."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:215
 msgid "ZRam Compression Algorithm"

@@ -5361,7 +5361,7 @@ msgstr "네트워크 분석 도구들에 관한 접근 권한 부여"
 
 #: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
 msgid "Grant access to network speed display"
-msgstr ""
+msgstr "네트워크 속도 표시에 대한 액세스 권한 부여"
 
 #: modules/luci-base/root/usr/share/rpcd/acl.d/luci-base.json:37
 msgid "Grant access to network status information"

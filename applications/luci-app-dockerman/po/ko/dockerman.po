@@ -152,7 +152,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:27
 msgid "BuildKit is an improved backend to replace the legacy builder."
-msgstr ""
+msgstr "BuildKit은 기존 빌더를 대체하는 개선된 백엔드입니다."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/images.js:72
 msgid ""
@@ -528,7 +528,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/root/usr/share/luci/menu.d/luci-app-dockerman.json:3
 msgid "Docker"
-msgstr ""
+msgstr "Docker"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:16
 msgid "Docker - Configuration"
@@ -584,7 +584,7 @@ msgstr "Docker 버전"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:120
 msgid "Docker daemon is not running."
-msgstr ""
+msgstr "Docker 데몬이 실행 중이 아닙니다."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:17
 msgid "DockerMan is a simple docker manager client for LuCI"
@@ -631,11 +631,11 @@ msgstr "컨테이너 편집"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:26
 msgid "Enable BuildKit"
-msgstr ""
+msgstr "BuildKit 활성화"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:33
 msgid "Enable Docker experimental features."
-msgstr ""
+msgstr "Docker 실험 기능을 활성화합니다."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/network_new.js:122
 msgid "Enable IPv6"
@@ -697,15 +697,15 @@ msgstr "예:"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:89
 msgid "Example: *.test.example.com,.example.org,127.0.0.0/8"
-msgstr ""
+msgstr "예: *.test.example.com,.example.org,127.0.0.0/8"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:77
 msgid "Example: `http://proxy.example.com:3128`"
-msgstr ""
+msgstr "예: `http://proxy.example.com:3128`"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:83
 msgid "Example: `https://proxy.example.com:3128`"
-msgstr ""
+msgstr "예: `https://proxy.example.com:3128`"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:114
 msgid "Example: tcp://0.0.0.0:2375"
@@ -717,7 +717,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:32
 msgid "Experimental Features"
-msgstr ""
+msgstr "실험 기능"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:411
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/images.js:386
@@ -841,11 +841,11 @@ msgstr "luci-app-dockerman에 UCI 접근 권한 부여"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:75
 msgid "HTTP Proxy"
-msgstr ""
+msgstr "HTTP 프록시"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:81
 msgid "HTTPS Proxy"
-msgstr ""
+msgstr "HTTPS 프록시"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:470
 msgid "Health Status"
@@ -874,7 +874,7 @@ msgstr "ID"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:1903
 msgid "IP Address (optional):"
-msgstr ""
+msgstr "IP 주소 (선택 사항):"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/network_new.js:45
 msgid "IP VLAN"
@@ -1278,7 +1278,7 @@ msgstr "아니요"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:87
 msgid "No Proxy (no_proxy)"
-msgstr ""
+msgstr "프록시 없음 (no_proxy)"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:1869
 msgid "No additional networks available to connect"
@@ -1629,7 +1629,7 @@ msgstr "컨테이너 재시작"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:180
 msgid "Restarting daemon..."
-msgstr ""
+msgstr "데몬 재시작 중..."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/network_new.js:88
 msgid "Restrict external access to the network"
@@ -1690,7 +1690,7 @@ msgstr "전송"
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:88
 msgid ""
 "Set addresses that bypass the proxy for Docker (optional, comma separated)"
-msgstr ""
+msgstr "Docker용 프록시를 우회할 주소를 설정하세요 (선택 사항, 쉼표로 구분)"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container_new.js:274
 msgid "Set custom DNS servers"
@@ -1702,11 +1702,11 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:76
 msgid "Set the HTTP proxy for Docker (optional)"
-msgstr ""
+msgstr "Docker용 HTTP 프록시를 설정하세요 (선택 사항)"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:82
 msgid "Set the HTTPS proxy for Docker (optional)"
-msgstr ""
+msgstr "Docker용 HTTPS 프록시를 설정하세요 (선택 사항)"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:102
 msgid "Set the logging level"
@@ -1746,7 +1746,7 @@ msgstr "컨테이너 시작"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:131
 msgid "Starting daemon..."
-msgstr ""
+msgstr "데몬 시작 중..."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/containers.js:163
 msgid "State"
@@ -1797,7 +1797,7 @@ msgstr "중지됨"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:186
 msgid "Stopping daemon..."
-msgstr ""
+msgstr "데몬 중지 중..."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:1090
 msgid "Streams:"
@@ -1872,12 +1872,12 @@ msgstr "이 컨테이너의 로그 기록 설정입니다"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:181
 msgid "The page will be reloaded in 10 seconds."
-msgstr ""
+msgstr "10초 후에 페이지가 새로고침됩니다."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:132
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:187
 msgid "The page will be reloaded in 5 seconds."
-msgstr ""
+msgstr "5초 후에 페이지가 새로고침됩니다."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container_new.js:279
 msgid ""

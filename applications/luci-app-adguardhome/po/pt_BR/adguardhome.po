@@ -50,7 +50,7 @@ msgstr "Auto (espelhos embutidos)"
 msgid ""
 "Auto detects and uses the fastest mirror; a manual choice always uses that "
 "mirror"
-msgstr ""
+msgstr "Detecta automaticamente e usa o espelho mais rápido; uma escolha manual sempre usa esse espelho"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:579
 msgid "Auto update gfwlist and restart AdGuardHome"
@@ -123,7 +123,7 @@ msgstr "Tarefa Crontab"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:276
 msgid "Culculate"
-msgstr ""
+msgstr "Calcular"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:464
 msgid "Current core version:"
@@ -171,7 +171,7 @@ msgstr "Servidor DNS upstream Gfwlist"
 
 #: applications/luci-app-adguardhome/root/usr/share/rpcd/acl.d/luci-app-adguardhome.json:3
 msgid "Grant file, exec and UCI access for luci-app-adguardhome"
-msgstr ""
+msgstr "Conceder acesso a arquivos, execução e UCI para luci-app-adguardhome"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:587
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:594
@@ -397,7 +397,7 @@ msgstr "nenhum"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:545
 msgid "querylog.json"
-msgstr ""
+msgstr "querylog.json"
 
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:155
 #: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:96

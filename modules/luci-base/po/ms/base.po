@@ -1466,7 +1466,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:62
 msgid "Another update is running. Please try again."
-msgstr ""
+msgstr "Kemas kini lain sedang berjalan. Sila cuba lagi."
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:33
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:61
@@ -1657,7 +1657,7 @@ msgstr ""
 msgid ""
 "Automatic installation is unavailable. Download the package to update "
 "manually."
-msgstr ""
+msgstr "Pemasangan automatik tidak tersedia. Muat turun pakej untuk mengemas kini secara manual."
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:97
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:97
@@ -1978,7 +1978,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
 msgid "Browser icon"
-msgstr ""
+msgstr "Ikon pelayar"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3442
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4966
@@ -2203,7 +2203,7 @@ msgstr "Laman"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:107
 msgid "Changes apply immediately. Reload open pages to update their icons."
-msgstr ""
+msgstr "Perubahan berkuat kuasa serta-merta. Muat semula halaman yang terbuka untuk mengemas kini ikonnya."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5476
 msgid ""
@@ -2246,7 +2246,7 @@ msgstr ""
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:77
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
 msgid "Check for updates"
-msgstr ""
+msgstr "Semak kemas kini"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2522
 msgid "Check this option to delete the existing networks from this radio."
@@ -2259,7 +2259,7 @@ msgstr ""
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:162
 msgid "Checking for updates..."
-msgstr ""
+msgstr "Memeriksa kemas kini..."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:195
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:197
@@ -2714,7 +2714,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:90
 msgid "Current version"
-msgstr ""
+msgstr "Versi semasa"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:29
 msgctxt "nft meta day"
@@ -2732,7 +2732,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:113
 msgid "Custom branding"
-msgstr ""
+msgstr "Penjenamaan tersuai"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:408
 msgid ""
@@ -2950,7 +2950,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
 msgid "Dark mode"
-msgstr ""
+msgstr "Mod gelap"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/50_dsl.js:29
 msgid "Data Rate"
@@ -3529,7 +3529,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:184
 msgid "Download failed. Check the router's connection to GitHub and try again."
-msgstr ""
+msgstr "Muat turun gagal. Semak sambungan penghala ke GitHub dan cuba lagi."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3603
 msgid "Download failed: %s"
@@ -3541,7 +3541,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:76
 msgid "Download package"
-msgstr ""
+msgstr "Muat turun pakej"
 
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:830
 msgid "Download peer configuration file"
@@ -3549,7 +3549,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:178
 msgid "Downloading the update..."
-msgstr ""
+msgstr "Memuat turun kemas kini..."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1920
 msgid "Downstream SNR offset"
@@ -4611,7 +4611,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
 msgid "Follow system"
-msgstr ""
+msgstr "Ikut sistem"
 
 #: themes/luci-theme-footstrap/root/usr/share/luci/menu.d/luci-theme-footstrap.json:3
 msgid "Footstrap"
@@ -5016,7 +5016,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/root/usr/share/rpcd/acl.d/luci-theme-argon.json:3
 msgid "Grant UCI access for luci-theme-argon"
-msgstr ""
+msgstr "Berikan akses UCI untuk luci-theme-argon"
 
 #: modules/luci-mod-network/root/usr/share/rpcd/acl.d/luci-mod-network.json:51
 msgid "Grant access to DHCP configuration"
@@ -5100,7 +5100,7 @@ msgstr ""
 
 #: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
 msgid "Grant access to network speed display"
-msgstr ""
+msgstr "Berikan akses kepada paparan kelajuan rangkaian"
 
 #: modules/luci-base/root/usr/share/rpcd/acl.d/luci-base.json:37
 msgid "Grant access to network status information"
@@ -6079,15 +6079,15 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:190
 msgid "Installation failed. See the installation log for details."
-msgstr ""
+msgstr "Pemasangan gagal. Lihat log pemasangan untuk butiran."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:85
 msgid "Installation log"
-msgstr ""
+msgstr "Log pemasangan"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:180
 msgid "Installing the update. Please wait..."
-msgstr ""
+msgstr "Memasang kemas kini. Sila tunggu..."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:612
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1101
@@ -6267,7 +6267,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:60
 msgid "Invalid PNG image or dimensions."
-msgstr ""
+msgstr "Imej PNG atau dimensi tidak sah."
 
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gre.js:78
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gretap.js:83
@@ -6576,7 +6576,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:153
 msgid "Last checked: %s"
-msgstr ""
+msgstr "Terakhir disemak: %s"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1085
 msgid "Last member interval"
@@ -6593,7 +6593,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:91
 msgid "Latest stable version"
-msgstr ""
+msgstr "Versi stabil terkini"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:678
 msgid "Layer 2"
@@ -6690,7 +6690,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
 msgid "Light mode"
-msgstr ""
+msgstr "Mod cerah"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:799
 msgid "Limit"
@@ -7095,7 +7095,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
 msgid "Login logo"
-msgstr ""
+msgstr "Logo log masuk"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1166
 msgid "Loose filtering"
@@ -7757,7 +7757,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:77
 msgid "Mute background video"
-msgstr ""
+msgstr "Bisukan video latar belakang"
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:197
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:197
@@ -8183,7 +8183,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:156
 msgid "No release notes were published."
-msgstr ""
+msgstr "Tiada nota keluaran diterbitkan."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:736
 msgctxt "nft chain is empty"
@@ -8285,7 +8285,7 @@ msgstr ""
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:138
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:166
 msgid "Not checked yet."
-msgstr ""
+msgstr "Belum disemak lagi."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:60
 msgid "Not connected"
@@ -8293,7 +8293,7 @@ msgstr "Tak bersambung"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:186
 msgid "Not enough free space to install the update."
-msgstr ""
+msgstr "Ruang kosong tidak mencukupi untuk memasang kemas kini."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:54
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:92
@@ -8940,7 +8940,7 @@ msgstr ""
 msgid ""
 "PNG images, 16–1024 pixels per side, up to 1 MiB. Browser icons must be "
 "square."
-msgstr ""
+msgstr "Imej PNG, 16–1024 piksel setiap sisi, sehingga 1 MiB. Ikon pelayar mestilah berbentuk segi empat sama."
 
 #: modules/luci-compat/luasrc/model/network/proto_ppp.lua:13
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/ppp.js:43
@@ -8998,7 +8998,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:185
 msgid "Package verification failed. Check for updates and try again."
-msgstr ""
+msgstr "Pengesahan pakej gagal. Semak kemas kini dan cuba lagi."
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/view/modemmanager/status.js:103
 msgid "Packet Service State"
@@ -9159,7 +9159,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
 msgid "Pause background video"
-msgstr ""
+msgstr "Jeda video latar belakang"
 
 #: modules/luci-base/htdocs/luci-static/resources/luci.js:2746
 msgid "Paused"
@@ -9292,7 +9292,7 @@ msgstr "Pkts."
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
 msgid "Play background video"
-msgstr ""
+msgstr "Mainkan video latar belakang"
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-assets.js:15
 msgctxt "footstrap"
@@ -9442,7 +9442,7 @@ msgstr ""
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:177
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:193
 msgid "Preparing the update..."
-msgstr ""
+msgstr "Menyediakan kemas kini..."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:113
 msgid "Present"
@@ -9823,7 +9823,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:70
 msgid "Read-only"
-msgstr ""
+msgstr "Baca sahaja"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:70
 msgid "Really delete the following software repository public key?"
@@ -10013,11 +10013,11 @@ msgstr ""
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:188
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:251
 msgid "Release information has changed or expired. Check for updates again."
-msgstr ""
+msgstr "Maklumat keluaran telah berubah atau tamat tempoh. Semak kemas kini sekali lagi."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:73
 msgid "Release notes"
-msgstr ""
+msgstr "Nota keluaran"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:100
 msgctxt "daemon reload action"
@@ -10026,7 +10026,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:80
 msgid "Reload page"
-msgstr ""
+msgstr "Muat semula halaman"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:61
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:82
@@ -10385,7 +10385,7 @@ msgstr "Kembalikan sandaran"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:98
 msgid "Restore default"
-msgstr ""
+msgstr "Pulihkan lalai"
 
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:369
 msgid ""
@@ -10742,7 +10742,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:140
 msgid "Saving theme mode…"
-msgstr ""
+msgstr "Menyimpan mod tema…"
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/view/footstrap/appearance.js:403
 msgctxt "footstrap"
@@ -12164,11 +12164,11 @@ msgstr ""
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:187
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:252
 msgid "The installed version has changed. Check for updates again."
-msgstr ""
+msgstr "Versi yang dipasang telah berubah. Semak kemas kini sekali lagi."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
 msgid "The installed version is newer than the latest stable release."
-msgstr ""
+msgstr "Versi yang dipasang lebih baharu daripada keluaran stabil terkini."
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:28
 msgid "The interface could not be found"
@@ -12380,12 +12380,12 @@ msgstr ""
 msgid ""
 "The theme will be updated using the system package manager. Your Argon "
 "settings will be preserved."
-msgstr ""
+msgstr "Tema akan dikemas kini menggunakan pengurus pakej sistem. Tetapan Argon anda akan dikekalkan."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:189
 msgid ""
 "The update was interrupted. Check the installed version before trying again."
-msgstr ""
+msgstr "Kemas kini telah terganggu. Semak versi yang dipasang sebelum mencuba lagi."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:120
 msgid ""
@@ -12430,15 +12430,15 @@ msgstr ""
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:61
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:114
 msgid "Theme mode"
-msgstr ""
+msgstr "Mod tema"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:166
 msgid "Theme mode saved."
-msgstr ""
+msgstr "Mod tema disimpan."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:330
 msgid "Theme updates"
-msgstr ""
+msgstr "Kemas kini tema"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:300
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:338
@@ -12721,7 +12721,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:55
 msgid "Toggle navigation"
-msgstr ""
+msgstr "Togol navigasi"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1902
 msgid "Tone"
@@ -12852,7 +12852,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:111
 msgid "Try again after %s."
-msgstr ""
+msgstr "Cuba lagi selepas %s."
 
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/6in4.js:69
 msgid "Tunnel ID"
@@ -12964,11 +12964,11 @@ msgstr ""
 msgid ""
 "Unable to check for updates. Check the router's network connection and try "
 "again."
-msgstr ""
+msgstr "Tidak dapat menyemak kemas kini. Semak sambungan rangkaian penghala dan cuba lagi."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:168
 msgid "Unable to compare this version. View the release for details."
-msgstr ""
+msgstr "Tidak dapat membandingkan versi ini. Lihat keluaran untuk butiran."
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:16
 #: modules/luci-base/htdocs/luci-static/resources/network.js:17
@@ -12994,7 +12994,7 @@ msgstr ""
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:110
 msgid ""
 "Unable to load custom branding. Reload this page or reinstall the theme."
-msgstr ""
+msgstr "Tidak dapat memuatkan penjenamaan tersuai. Muat semula halaman ini atau pasang semula tema."
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:130
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:159
@@ -13014,7 +13014,7 @@ msgstr ""
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:228
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:271
 msgid "Unable to read update progress. Reconnecting..."
-msgstr ""
+msgstr "Tidak dapat membaca kemajuan kemas kini. Menyambung semula..."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:310
 msgid "Unable to reset ip6tables counters: %s"
@@ -13046,11 +13046,11 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:64
 msgid "Unable to save custom branding."
-msgstr ""
+msgstr "Tidak dapat menyimpan penjenamaan tersuai."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:155
 msgid "Unable to save theme mode. Please try again."
-msgstr ""
+msgstr "Tidak dapat menyimpan mod tema. Sila cuba lagi."
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:14
 msgid "Unable to set allowed mode list."
@@ -13062,7 +13062,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:253
 msgid "Unable to start the update. Check for updates and try again."
-msgstr ""
+msgstr "Tidak dapat memulakan kemas kini. Semak kemas kini dan cuba lagi."
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:29
 msgid "Unable to verify PIN"
@@ -13130,7 +13130,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:137
 msgid "Unknown version"
-msgstr ""
+msgstr "Versi tidak diketahui"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:2097
 #: modules/luci-base/htdocs/luci-static/resources/protocol/none.js:6
@@ -13195,20 +13195,20 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:281
 msgid "Update Argon to %s?"
-msgstr ""
+msgstr "Kemas kini Argon kepada %s?"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:170
 msgid "Update available."
-msgstr ""
+msgstr "Kemas kini tersedia."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:181
 msgid "Update installed. Reload the page to use the new version."
-msgstr ""
+msgstr "Kemas kini dipasang. Muat semula halaman untuk menggunakan versi baharu."
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:78
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:294
 msgid "Update now"
-msgstr ""
+msgstr "Kemas kini sekarang"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5027
 msgid "Upload"
@@ -13216,7 +13216,7 @@ msgstr "Muat naik"
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:97
 msgid "Upload PNG..."
-msgstr ""
+msgstr "Muat naik PNG..."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:33
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
@@ -13249,7 +13249,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:106
 msgid "Upload for both..."
-msgstr ""
+msgstr "Muat naik untuk kedua-duanya..."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4973
 msgid "Upload has been cancelled"
@@ -13642,7 +13642,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:179
 msgid "Verifying the package..."
-msgstr ""
+msgstr "Mengesahkan pakej..."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:198
 msgid "Verifying the uploaded image file."
@@ -13664,7 +13664,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:75
 msgid "View release"
-msgstr ""
+msgstr "Lihat keluaran"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:457
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1707
@@ -13984,7 +13984,7 @@ msgstr ""
 
 #: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
 msgid "Your theme is up to date."
-msgstr ""
+msgstr "Tema anda adalah terkini."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:215
 msgid "ZRam Compression Algorithm"

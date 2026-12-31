@@ -5400,7 +5400,7 @@ msgstr "Ağ teşhis araçlarına erişim izni verin"
 
 #: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
 msgid "Grant access to network speed display"
-msgstr ""
+msgstr "Ağ hızı gösterimine erişim ver"
 
 #: modules/luci-base/root/usr/share/rpcd/acl.d/luci-base.json:37
 msgid "Grant access to network status information"

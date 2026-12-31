@@ -49,7 +49,7 @@ msgstr "고급 옵션은 이 항목을 선택해야만 적용됩니다."
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:121
 msgid ""
 "BW-limited three-tier prioritisation scheme with your qdisc on each queue."
-msgstr ""
+msgstr "각 큐에 사용자의 qdisc를 적용한 대역폭 제한 3단계 우선순위 지정 방식입니다."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:63
 msgid "Basic Settings"
@@ -149,7 +149,7 @@ msgstr "인터페이스 이름"
 msgid ""
 "It just does not come any simpler than this, in other words it truely is a "
 "\"piece of cake\"."
-msgstr ""
+msgstr "이보다 더 간단할 수는 없습니다. 말 그대로 식은 죽 먹기입니다."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:184
 msgid "Latency target (egress)"
@@ -268,18 +268,18 @@ msgstr "SQM QoS"
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:116
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:120
 msgid "See:"
-msgstr ""
+msgstr "참조:"
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:123
 msgid ""
 "Simplest possible configuration (TBF): TBF rate limiter with your qdisc "
 "attached."
-msgstr ""
+msgstr "가능한 가장 간단한 구성 (TBF): 사용자의 qdisc가 연결된 TBF 속도 제한기입니다."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:122
 msgid ""
 "Simplest possible configuration: HTB rate limiter with your qdisc attached."
-msgstr ""
+msgstr "가능한 가장 간단한 구성: 사용자의 qdisc가 연결된 HTB 속도 제한기입니다."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:55
 msgid "Smart Queue Management"
@@ -297,7 +297,7 @@ msgstr "인바운드 패킷의 DSCP 마크 초기화"
 msgid ""
 "TBF may give better performance than HTB on some architectures. This script "
 "forces fq_codel usage if cake is selected as qdisc."
-msgstr ""
+msgstr "일부 아키텍처에서는 TBF가 HTB보다 더 나은 성능을 제공할 수 있습니다. 이 스크립트는 qdisc로 cake가 선택된 경우 fq_codel 사용을 강제합니다."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:74
 msgid ""
@@ -321,25 +321,25 @@ msgstr ""
 msgid ""
 "This exercises cake's diffserv profile(s) as different \"layers\" of "
 "priority."
-msgstr ""
+msgstr "이는 cake의 diffserv 프로필을 서로 다른 우선순위 \"계층\"으로 활용합니다."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:117
 msgid ""
 "This just uses the cake qdisc as a replacement for both htb as shaper and "
 "fq_codel as leaf qdisc."
-msgstr ""
+msgstr "이는 cake qdisc를 셰이퍼인 htb와 리프 qdisc인 fq_codel 모두의 대체재로 사용합니다."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:115
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:119
 msgid ""
 "This script requires that cake is selected as qdisc, and forces its usage."
-msgstr ""
+msgstr "이 스크립트는 qdisc로 cake가 선택되어야 하며, 그 사용을 강제합니다."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:113
 msgid ""
 "This uses the cake qdisc as a replacement for both htb as shaper and "
 "fq_codel as leaf qdisc."
-msgstr ""
+msgstr "이는 cake qdisc를 셰이퍼인 htb와 리프 qdisc인 fq_codel 모두의 대체재로 사용합니다."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:87
 msgid "Upload speed (egress)"
@@ -385,4 +385,4 @@ msgstr "기본값"
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:116
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:120
 msgid "for more information"
-msgstr ""
+msgstr "자세한 정보는"

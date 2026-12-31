@@ -49,7 +49,7 @@ msgstr "இந்த பெட்டி சரிபார்க்கப்ப�
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:121
 msgid ""
 "BW-limited three-tier prioritisation scheme with your qdisc on each queue."
-msgstr ""
+msgstr "ஒவ்வொரு வரிசையிலும் உங்கள் qdisc உடன், அலைவரிசை வரம்புடைய மூன்று அடுக்கு முன்னுரிமைத் திட்டம்."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:63
 msgid "Basic Settings"
@@ -145,7 +145,7 @@ msgstr "இடைமுக பெயர்"
 msgid ""
 "It just does not come any simpler than this, in other words it truely is a "
 "\"piece of cake\"."
-msgstr ""
+msgstr "இதைவிட எளிதாக இருக்க முடியாது, வேறு வார்த்தைகளில் கூறினால் இது உண்மையிலேயே மிக எளிது."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:184
 msgid "Latency target (egress)"
@@ -266,18 +266,18 @@ msgstr "சதுர மீட்டர் சேவையின் தரம்
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:116
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:120
 msgid "See:"
-msgstr ""
+msgstr "பார்க்கவும்:"
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:123
 msgid ""
 "Simplest possible configuration (TBF): TBF rate limiter with your qdisc "
 "attached."
-msgstr ""
+msgstr "மிக எளிய சாத்தியமான கட்டமைப்பு (TBF): உங்கள் qdisc இணைக்கப்பட்ட TBF வீத வரம்பி."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:122
 msgid ""
 "Simplest possible configuration: HTB rate limiter with your qdisc attached."
-msgstr ""
+msgstr "மிக எளிய சாத்தியமான கட்டமைப்பு: உங்கள் qdisc இணைக்கப்பட்ட HTB வீத வரம்பி."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:55
 msgid "Smart Queue Management"
@@ -295,7 +295,7 @@ msgstr "உள்வரும் பாக்கெட்டுகளில் �
 msgid ""
 "TBF may give better performance than HTB on some architectures. This script "
 "forces fq_codel usage if cake is selected as qdisc."
-msgstr ""
+msgstr "சில கட்டமைப்புகளில் TBF, HTB-ஐ விட சிறந்த செயல்திறனை வழங்கக்கூடும். cake qdisc ஆகத் தேர்ந்தெடுக்கப்பட்டால் இந்த ஸ்கிரிப்ட் fq_codel பயன்பாட்டைக் கட்டாயப்படுத்துகிறது."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:74
 msgid ""
@@ -318,25 +318,25 @@ msgstr ""
 msgid ""
 "This exercises cake's diffserv profile(s) as different \"layers\" of "
 "priority."
-msgstr ""
+msgstr "இது cake-இன் diffserv சுயவிவரத்தை(களை) முன்னுரிமையின் வெவ்வேறு \"அடுக்குகளாக\" பயன்படுத்துகிறது."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:117
 msgid ""
 "This just uses the cake qdisc as a replacement for both htb as shaper and "
 "fq_codel as leaf qdisc."
-msgstr ""
+msgstr "இது வடிவமைப்பாளராக htb-க்கும் இலை qdisc ஆக fq_codel-க்கும் மாற்றாக cake qdisc-ஐ மட்டுமே பயன்படுத்துகிறது."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:115
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:119
 msgid ""
 "This script requires that cake is selected as qdisc, and forces its usage."
-msgstr ""
+msgstr "இந்த ஸ்கிரிப்டுக்கு cake qdisc ஆகத் தேர்ந்தெடுக்கப்பட வேண்டும், மேலும் அதன் பயன்பாட்டைக் கட்டாயப்படுத்துகிறது."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:113
 msgid ""
 "This uses the cake qdisc as a replacement for both htb as shaper and "
 "fq_codel as leaf qdisc."
-msgstr ""
+msgstr "இது வடிவமைப்பாளராக htb-க்கும் இலை qdisc ஆக fq_codel-க்கும் மாற்றாக cake qdisc-ஐப் பயன்படுத்துகிறது."
 
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:87
 msgid "Upload speed (egress)"
@@ -382,4 +382,4 @@ msgstr "இயல்புநிலை"
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:116
 #: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:120
 msgid "for more information"
-msgstr ""
+msgstr "கூடுதல் தகவலுக்கு"
