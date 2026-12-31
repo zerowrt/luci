@@ -1428,3 +1428,33 @@ msgstr ""
 #: applications/luci-app-firewall/htdocs/luci-static/resources/tools/firewall.js:338
 msgid "valid firewall mark"
 msgstr ""
+
+msgid "Applicable to internet environments where the router is not assigned an IPv6 prefix, such as when using an upstream optical modem for dial-up."
+msgstr ""
+
+msgid "Broadcom Fullcone nat"
+msgstr ""
+
+msgid "Broadcom based fullcone nat scheme."
+msgstr ""
+
+msgid "Custom rules allow you to execute arbitrary nft commands which are not otherwise covered by the firewall framework. The rules are executed after each firewall restart, right after the default ruleset has been loaded."
+msgstr ""
+
+msgid "Disable"
+msgstr ""
+
+msgid "Full Cone NAT"
+msgstr ""
+
+msgid "Full Cone NAT6"
+msgstr ""
+
+msgid "IPv6 NAT"
+msgstr ""
+
+msgid "Nftables Fullcone nat"
+msgstr ""
+
+msgid "Nftables based fullcone nat scheme."
+msgstr ""
