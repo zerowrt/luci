@@ -13,12 +13,14 @@ var callMountPoints = rpc.declare({
 	expect: { result: [] }
 });
 
-var MountSkipList = [
+var MountSkipPath = [
 	"/rom",
 	"/tmp",
 	"/dev",
 	"/overlay",
 	"/",
+	"/boot",
+	"/root",
 ]
 
 function progressbar(value, max, byte) {
@@ -62,7 +64,7 @@ return baseclass.extend({
 		for (var i = 0; i < mounts.length; i++) {
 			var entry = mounts[i];
 
-			if (MountSkipList.includes(entry.mount))
+			if (!entry.device.includes("/dev/") || MountSkipPath.includes(entry.mount))
 				continue;
 
 			var name = entry.device + ' (' + entry.mount +')',

@@ -143,19 +143,35 @@ const action_translations = {
 };
 
 return view.extend({
+
+	resolveCounter(data, spec, counter) {
+		if (typeof(counter) == 'object')
+			return counter;
+
+		for (let d of data)
+			if (typeof(d.counter) == 'object' &&
+				d.counter.family == spec.family &&
+				d.counter.table == spec.table &&
+				d.counter.name == counter)
+				return d.counter;
+
+		return null;
+	},
+
 	load() {
+		// iptables-save gets '-c' only so that the permissions can name the complete command
 		return Promise.all([
-			L.resolveDefault(fs.exec_direct('/usr/sbin/nft', [ '--terse', '--json', 'list', 'ruleset' ], 'json'), {}),
+			L.resolveDefault(fs.exec_direct('/usr/sbin/nft', ['--terse', '--json', 'list', 'ruleset'], 'json'), {}),
 			fs.stat('/usr/sbin/iptables-legacy-save').then(function() {
-                return L.resolveDefault(fs.exec_direct('/usr/sbin/iptables-legacy-save'), '');
-            }).catch(function() {
-                return L.resolveDefault(fs.exec_direct('/usr/sbin/iptables-save'), '');
-            }),
-            fs.stat('/usr/sbin/ip6tables-legacy-save').then(function() {
-                return L.resolveDefault(fs.exec_direct('/usr/sbin/ip6tables-legacy-save'), '');
-            }).catch(function() {
-                return L.resolveDefault(fs.exec_direct('/usr/sbin/ip6tables-save'), '');
-            })
+				return L.resolveDefault(fs.exec_direct('/usr/sbin/iptables-legacy-save', [ '-c' ]), '');
+			}).catch(function() {
+				return L.resolveDefault(fs.exec_direct('/usr/sbin/iptables-save', [ '-c' ]), '');
+			}),
+			fs.stat('/usr/sbin/ip6tables-legacy-save').then(function() {
+				return L.resolveDefault(fs.exec_direct('/usr/sbin/ip6tables-legacy-save', [ '-c' ]), '');
+			}).catch(function() {
+				return L.resolveDefault(fs.exec_direct('/usr/sbin/ip6tables-save', [ '-c' ]), '');
+			})
 		]);
 	},
 
@@ -582,8 +598,11 @@ return view.extend({
 					empty = false;
 
 					if (typeof(se) == 'object' && se.counter) {
-						row.childNodes[0].appendChild(
-							this.renderCounter(se.counter));
+						const ctr = this.resolveCounter(data, spec, se.counter);
+
+						if (ctr)
+							row.childNodes[0].appendChild(
+								this.renderCounter(ctr));
 					}
 
 					// append each mapped action to the actions column
@@ -595,9 +614,12 @@ return view.extend({
 				const res = this.renderExpr(se, spec.table);
 
 				if (typeof(se) == 'object' && se.counter) {
-					row.childNodes[0].insertBefore(
-						this.renderCounter(se.counter),
-						row.childNodes[0].firstChild);
+					const ctr = this.resolveCounter(data, spec, se.counter);
+
+					if (ctr)
+						row.childNodes[0].insertBefore(
+							this.renderCounter(ctr),
+							row.childNodes[0].firstChild);
 				}
 				else if (this.isActionExpression(se)) {
 					dom.append(row.childNodes[1], [ res ]);
@@ -774,22 +796,9 @@ return view.extend({
 		return node;
 	},
 
-	checkLegacyRules(ipt4save, ipt6save) {
-		if (ipt4save.match(/\n-A /) || ipt6save.match(/\n-A /)) {
-			ui.addNotification(_('Legacy rules detected'), [
-				E('p', _('There are legacy iptables rules present on the system. Mixing iptables and nftables rules is discouraged and may lead to incomplete traffic filtering.')),
-				E('button', {
-					'class': 'btn cbi-button',
-					'click': function() { location.href = 'nftables/iptables' }
-				}, _('Open iptables rules overview…'))
-			], 'warning');
-		}
-	},
 
 	render([nft, ipt, ipt6]) {
 		const view = E('div');
-
-		this.checkLegacyRules(ipt, ipt6);
 
 		if (!Array.isArray(nft.nftables))
 			return E('em', _('No nftables ruleset loaded.'));

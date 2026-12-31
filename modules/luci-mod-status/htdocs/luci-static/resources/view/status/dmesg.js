@@ -39,6 +39,7 @@ return view.extend({
 		return fs.exec_direct('/bin/dmesg', [ '-r' ]).then(logdata => {
 			let loglines = [];
 			let lastSeverity = null;
+			let lastTime = null;
 
 			logdata.trim().split(/\n/).forEach(line => {
 				const priorityMatch = line.match(/^<(\w+)>/);
@@ -49,6 +50,8 @@ return view.extend({
 				const cleanLine = line.replace(/^<\w+>/, '');
 				const timeMatch = cleanLine.match(/^\[\s*(\d+(?:\.\d+)?)\]/);
 				const time = timeMatch ? parseFloat(timeMatch[1]) : null;
+				if (time != null)
+					lastTime = time;
 
 				if (!isCont) {
 					lastSeverity = parseInt(tag, 10); // update severity
@@ -57,7 +60,7 @@ return view.extend({
 				loglines.push({
 					severity: isCont ? lastSeverity : parseInt(tag, 10),
 					isCont,
-					time,
+					time: time != null ? time : lastTime,
 					text: cleanLine
 				});
 			});
@@ -84,12 +87,10 @@ return view.extend({
 
 			// Filter by severity
 			loglines = loglines.filter(entry => {
-				if (!entry.isCont) {
-					if (!this.invertMinSeverity)
-						return (entry.severity >= this.minSeverity);
-					else
-						return (entry.severity < this.minSeverity);
-				}
+				if (this.invertMinSeverity)
+					return entry.severity < this.minSeverity;
+				else
+					return entry.severity >= this.minSeverity;
 			});
 
 			// Filter by text
@@ -103,8 +104,55 @@ return view.extend({
 			// Sort by time
 			if (this.sortLogsDescending) loglines.reverse();
 
+			const coloredValue = loglines.map(l => {
+				let remainText = l.text;
+
+				let timeHtml = '';
+				const tMatch = remainText.match(/^(\[\s*\d+\.\d+\])\s*/);
+				if (tMatch) {
+					timeHtml = `<span style="color: #55ff55 !important; margin-right: 8px;">${tMatch[1]}</span>`;
+					remainText = remainText.substring(tMatch[0].length);
+				}
+
+				let tagHtml = '';
+				let bodyHtml = '';
+
+				const delimiterIdx = remainText.indexOf(': ');
+				if (delimiterIdx > 0 && !remainText.substring(0, delimiterIdx).includes('://')) {
+					const rawTag = remainText.substring(0, delimiterIdx + 1); 
+					const rawBody = remainText.substring(delimiterIdx + 1);
+
+					const safeTag = rawTag.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+					let safeBody = rawBody.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+					tagHtml = `<span style="color: #ffff55 !important;">${safeTag}</span>`;
+
+					if (l.text.includes('Invalid ether addr') || l.severity <= 3) {
+						safeBody = `<span style="color: #ff5555 !important; font-weight: bold;">${safeBody}</span>`;
+					} else if (l.severity === 4) {
+						safeBody = `<span style="color: #ffffff !important; font-weight: bold;">${safeBody}</span>`;
+					} else {
+						safeBody = `<span style="color: #ffffff !important;">${safeBody}</span>`;
+					}
+					bodyHtml = safeBody;
+				} else {
+					let safeBody = remainText.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+					if (l.text.includes('Invalid ether addr') || l.severity <= 3) {
+						safeBody = `<span style="color: #ff5555 !important; font-weight: bold;">${safeBody}</span>`;
+					} else if (l.severity === 4) {
+						safeBody = `<span style="color: #ffffff !important; font-weight: bold;">${safeBody}</span>`;
+					} else {
+						safeBody = `<span style="color: #ffffff !important;">${safeBody}</span>`;
+					}
+					bodyHtml = safeBody;
+				}
+
+				return `<div style="line-height: 1.6; min-height: 22px; white-space: pre; word-wrap: normal;">${timeHtml}${tagHtml}${bodyHtml}</div>`;
+			}).join('');
+
 			return {
-				value: loglines.map(l => l.text).join('\n'),
+				value: coloredValue,
 				rows: loglines.length + 1
 			};
 		}).catch(function(err) {
@@ -117,8 +165,7 @@ return view.extend({
 		const element = document.getElementById('syslog');
 		if (element) {
 			const log = await this.retrieveLog();
-			element.value = log.value;
-			element.rows = log.rows;
+			element.innerHTML = log.value;
 		}
 	},
 
@@ -134,7 +181,10 @@ return view.extend({
 			}, _('Scroll to tail', 'scroll to bottom (the tail) of the log file')
 		);
 		scrollDownButton.addEventListener('click', () => {
-			scrollUpButton.scrollIntoView();
+			const container = document.getElementById('syslog');
+			if (container) {
+				container.scrollTop = container.scrollHeight;
+			}
 			scrollDownButton.blur();
 		});
 
@@ -144,7 +194,10 @@ return view.extend({
 			}, _('Scroll to head', 'scroll to top (the head) of the log file')
 		);
 		scrollUpButton.addEventListener('click', () => {
-			scrollDownButton.scrollIntoView();
+			const container = document.getElementById('syslog');
+			if (container) {
+				container.scrollTop = 0;
+			}
 			scrollUpButton.blur();
 		});
 
@@ -249,6 +302,13 @@ return view.extend({
 		filterTextInput.addEventListener('input', handleLogFilterChange);
 		filterTextInvert.addEventListener('change', handleLogFilterChange);
 
+		setTimeout(() => {
+			const element = document.getElementById('syslog');
+			if (element && loglines && loglines.value) {
+				element.innerHTML = loglines.value;
+			}
+		}, 50);
+
 		return E([], [
 			E('h2', {}, [ _('Kernel Log') ]),
 			E('div', { 'id': 'content_syslog', 'class': 'cbi-section' }, [
@@ -278,13 +338,18 @@ return view.extend({
 					filterTextInput,
 				]),
 				E('div', {'style': 'padding-bottom: 20px'}, [scrollDownButton]),
-				E('textarea', {
+				Object.assign(E('pre', {
 					'id': 'syslog',
-					'style': 'font-size:12px',
-					'readonly': 'readonly',
-					'wrap': 'off',
-					'rows': loglines.rows
-				}, [ loglines.value ]),
+					'style': 'font-family: Consolas, "JetBrains Mono", Monaco, Menlo, monospace; ' +
+					         'font-size: 14px; ' +
+					         'font-weight: 500; ' +
+					         'letter-spacing: 0.3px; ' +
+					         'background-color: #141414 !important; ' +
+					         'color: #ffffff !important; ' +
+					         'padding: 14px; border-radius: 6px; ' +
+					         'max-height: 700px; overflow: auto; ' +
+					         'white-space: pre; word-wrap: normal;'
+				}), { innerHTML: loglines.value || '' }),
 				E('div', {'style': 'padding-bottom: 20px'}, [scrollUpButton])
 			])
 		]);

@@ -252,6 +252,14 @@ return view.extend({
 		o.ucisection = 'main';
 		o.ucioption = 'tablefilters';
 
+		o = s.taboption('language', form.Value, '_pollinterval', _('Refresh interval'), _('Refresh interval in seconds'));
+		o.optional = true;
+		o.placeholder = 5;
+		o.datatype = 'and(uinteger,min(1),max(30))';
+		o.uciconfig = 'luci';
+		o.ucisection = 'main';
+		o.ucioption = 'pollinterval';
+
 		/*
 		 * NTP
 		 */

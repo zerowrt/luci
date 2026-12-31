@@ -20,6 +20,8 @@
 			"file": {
 				"/usr/libexec/package-manager-call install": [ "exec" ],
 				"/usr/libexec/package-manager-call install *": [ "exec" ],
+				"/usr/libexec/package-manager-call install-upload": [ "exec" ],
+				"/usr/libexec/package-manager-call install-upload *": [ "exec" ],
 				"/usr/libexec/package-manager-call remove *": [ "exec" ],
 				"/usr/libexec/package-manager-call update": [ "exec" ],
 				"/usr/libexec/package-manager-call upgrade": [ "exec" ],

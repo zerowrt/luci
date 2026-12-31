@@ -1123,7 +1123,7 @@ function handleUpload(ev)
 				}, _('Cancel')), ' ',
 				E('div', {
 					'class': 'btn cbi-button-action',
-					'data-command': 'install',
+					'data-command': 'install-upload',
 					'data-package': path,
 					'click': function(ev) {
 						handlePkg(ev).finally(function() {

@@ -27,7 +27,7 @@ case "$action" in
 			find "${lists_dir:-/usr/lib/opkg/lists}" -type f '!' -name '*.sig' | xargs -r gzip -cd
 		fi
 	;;
-	install|update|upgrade|remove)
+	install|install-upload|update|upgrade|remove)
 		(
 			cmd="$ipkg_bin"
 
@@ -36,6 +36,9 @@ case "$action" in
 				case "$action" in
 					install)
 						action="add"
+					;;
+					install-upload)
+						action="add --allow-untrusted"
 					;;
 					remove)
 						action="del"
