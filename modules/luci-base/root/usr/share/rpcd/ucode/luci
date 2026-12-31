@@ -782,6 +782,34 @@ const methods = {
 			if (hwe)
 				usage += ' HWE:' + hwe;
 
+			// PPE flow count: qualcommbe exposes counters, qualcommax
+			// only the flow table, so count its rows by type.
+			let ppe = match(readfile('/sys/kernel/debug/ppe/active_flows') || '',
+				/^([0-9]+) ([0-9]+) ([0-9]+)\//);
+			if (ppe) {
+				usage += sprintf(' PPE:%d (IPv4:%d IPv6:%d)', +ppe[3], +ppe[1], +ppe[2]);
+			}
+			else {
+				for (let path in glob('/sys/kernel/debug/*.ppe/flows')) {
+					const table = readfile(path) || '';
+					let ipv4 = 0, ipv6 = 0;
+					for (let line in split(table, '\n')) {
+						const flow = match(line, /^[0-9]+ (ipv4|ipv6) /);
+						if (!flow)
+							continue;
+						if (flow[1] == 'ipv4')
+							ipv4++;
+						else
+							ipv6++;
+					}
+					// The header alone means an idle table, not a missing one.
+					if (match(table, /^index type /)) {
+						usage += sprintf(' PPE:%d (IPv4:%d IPv6:%d)', ipv4 + ipv6, ipv4, ipv6);
+						break;
+					}
+				}
+			}
+
 			// ECM counts NSS-accelerated connections, so they only
 			// exist where the NSS driver exposes its flow table.
 			let ecm = trim(readfile('/sys/kernel/debug/ecm/ecm_db/connection_count_simple') || '');
