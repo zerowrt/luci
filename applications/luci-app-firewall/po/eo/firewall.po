@@ -1468,3 +1468,19 @@ msgstr "Custom rules allow you to execute arbitrary nft commands which are not o
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "TCP congestion control"
 msgstr "TCP-obstrukckontrolo"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "Default algorithm, balanced for general use."
+msgstr "Defaŭlta algoritmo, ekvilibra por ĝenerala uzo."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "Alta trafluo kaj malalta latenteco, bona por longdistancaj ligoj."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "Desegnita por 5G kaj ĉelaj ligoj, reduktas bufferbloat."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:69
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "Klasika algoritmo, simpla kaj vaste kongrua."

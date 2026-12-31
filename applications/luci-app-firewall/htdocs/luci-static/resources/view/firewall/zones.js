@@ -1,5 +1,6 @@
 'use strict';
 'require view';
+'require fs';
 'require rpc';
 'require uci';
 'require form';
@@ -18,7 +19,8 @@ return view.extend({
 	load() {
 		return Promise.all([
 			this.callConntrackHelpers(),
-			firewall.getDefaults()
+			firewall.getDefaults(),
+			L.resolveDefault(fs.read('/proc/sys/net/ipv4/tcp_available_congestion_control'), '')
 		]);
 	},
 
@@ -29,7 +31,7 @@ return view.extend({
 			return this.renderZones(data);
 	},
 
-	renderZones([ctHelpers, fwDefaults]) {
+	renderZones([ctHelpers, fwDefaults, tcpAvailable]) {
 		let m, s, o, out;
 		const fw4 = L.hasSystemFeature('firewall4');
 
@@ -56,12 +58,25 @@ return view.extend({
 
 		o = s.option(form.Flag, 'drop_invalid', _('Drop invalid packets'));
 
-		o = s.option(form.ListValue, 'tcpcca', _('TCP congestion control'));
-		o.value('bbr3', 'BBRv3');
-		o.value('cubic', 'CUBIC');
-		o.value('reno', 'Reno');
-		o.value('roccet', 'ROCCET');
-		o.default = 'bbr3';
+		o = s.option(form.RichListValue, 'tcpcca', _('TCP congestion control'));
+		/* Only offer algorithms the kernel has registered; installed
+		   kmod packages autoload, so they appear here once present. */
+		const tcpAlgorithms = [
+			[ 'cubic', 'cubic', 'cubic', _('Default algorithm, balanced for general use.') ],
+			[ 'bbr3', 'bbr', 'bbr3', _('High throughput and low latency, good for long-distance links.') ],
+			[ 'roccet', 'roccet', 'roccet', _('Designed for 5G and cellular links, reduces bufferbloat.') ],
+			[ 'reno', 'reno', 'reno', _('Classic algorithm, simple and widely compatible.') ]
+		];
+		const tcpCurrent = uci.get('firewall', fwDefaults.sid, 'tcpcca');
+		const tcpRegistered = (tcpAvailable || '').trim().split(/\s+/);
+
+		for (const [value, algo, label, description] of tcpAlgorithms) {
+			if (tcpRegistered.includes(algo) || value === tcpCurrent)
+				o.value(value, label, description);
+		}
+		o.default = 'cubic';
+		/* Keep cubic explicit; rmempty would delete it and skip apply_tcpcca. */
+		o.rmempty = false;
 
 		/* Netfilter FullCone NAT support */
 
