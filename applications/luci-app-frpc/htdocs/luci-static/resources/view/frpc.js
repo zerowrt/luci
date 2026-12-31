@@ -7,8 +7,6 @@
 
 //	[Widget, Option, Title, Description, {Param: 'Value'}],
 const startupConf = [
-	[form.Flag, 'stdout', _('Log stdout')],
-	[form.Flag, 'stderr', _('Log stderr')],
 	[widgets.UserSelect, 'user', _('Run daemon as user')],
 	[widgets.GroupSelect, 'group', _('Run daemon as group')],
 	[form.Flag, 'respawn', _('Respawn when crashed')],
