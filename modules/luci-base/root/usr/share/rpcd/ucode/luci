@@ -229,7 +229,7 @@ const methods = {
 				bonding:    access('/sys/module/bonding'),
 				mii_tool:   access('/usr/sbin/mii-tool'),
 				offloading: access('/sys/module/xt_FLOWOFFLOAD/refcnt') == true || access('/sys/module/nft_flow_offload/refcnt') == true,
-				fullcone:   access('/usr/share/firewall4/fullcone.supported') == true,
+				fullcone:   access('/sys/module/xt_FULLCONENAT/refcnt') == true || access('/sys/module/nft_fullcone/refcnt') == true,
 				br2684ctl:  access('/usr/sbin/br2684ctl') == true,
 				swconfig:   access('/sbin/swconfig') == true,
 				zram:       access('/sys/class/zram-control') == true,
@@ -635,19 +635,16 @@ const methods = {
 				}
 			}
 
-			/* Workaround for targets that do not enumerate  all netdevs in board.json */
-			if (uname().machine in [ 'x86_64' ] &&
-			    match(ports[0]?.device, /^eth\d+$/)) {
-				let bus = realpath(`/sys/class/net/${ports[0].device}/device/subsystem`);
-
+			/* x86 board.json does not enumerate every physical port. */
+			if (uname().machine in [ 'x86_64', 'i386', 'i686' ]) {
 				for (let netdev in lsdir('/sys/class/net')) {
-					if (!match(netdev, /^eth\d+$/))
+					if (!match(netdev, /^(eth|usb|lan)\d+$/) && netdev != 'wan')
+						continue;
+
+					if (!access(`/sys/class/net/${netdev}/device`))
 						continue;
 
 					if (length(filter(ports, port => port.device == netdev)))
-						continue;
-
-					if (realpath(`/sys/class/net/${netdev}/device/subsystem`) != bus)
 						continue;
 
 					push(ports, { role: 'unknown', device: netdev });
@@ -655,6 +652,183 @@ const methods = {
 			}
 
 			return { result: ports };
+		}
+	},
+
+	getCPUInfo: {
+		call: function() {
+			const cpuinfo = readfile('/proc/cpuinfo') || '';
+			const model = trim(match(cpuinfo, /model name\s*:\s*([^\n]+)/)?.[1] || uname().machine);
+			let threads = 0;
+			let package_id = '0';
+			const cores = {};
+
+			for (let line in split(cpuinfo, '\n')) {
+				if (match(line, /^processor\s*:/))
+					threads++;
+				else if (match(line, /^physical id\s*:/))
+					package_id = trim(split(line, ':')[1]);
+				else if (match(line, /^core id\s*:/))
+					cores[package_id + ':' + trim(split(line, ':')[1])] = true;
+			}
+
+			// The architecture line names the part, so it carries the
+			// rated frequency, not the idle-scaled current one.
+			let freq_khz = 0;
+			for (let path in glob('/sys/devices/system/cpu/cpufreq/policy*/cpuinfo_max_freq')) {
+				const freq = +trim(readfile(path) || '0');
+				if (freq > freq_khz)
+					freq_khz = freq;
+			}
+			if (!freq_khz) {
+				for (let path in glob('/sys/devices/system/cpu/cpufreq/policy*/scaling_cur_freq')) {
+					const freq = +trim(readfile(path) || '0');
+					if (freq > freq_khz)
+						freq_khz = freq;
+				}
+			}
+			if (!freq_khz) {
+				const mhz = +match(cpuinfo, /cpu MHz\s*:\s*([0-9.]+)/)?.[1];
+				if (mhz)
+					freq_khz = mhz * 1000;
+			}
+
+			let temperature = null;
+			for (let hwmon in glob('/sys/class/hwmon/hwmon*')) {
+				const name = trim(readfile(hwmon + '/name') || '');
+				if (!(name in [ 'coretemp', 'k10temp', 'zenpower', 'cpu_thermal' ]))
+					continue;
+
+				for (let input in glob(hwmon + '/temp*_input')) {
+					const label = trim(readfile(replace(input, /_input$/, '_label')) || '');
+					const value = +trim(readfile(input) || '0') / 1000;
+					if (!value)
+						continue;
+					if (match(label, /^(Package id|Tctl|Tdie)/) || temperature == null)
+						temperature = value;
+					if (match(label, /^(Package id|Tctl|Tdie)/))
+						break;
+				}
+				if (temperature != null)
+					break;
+			}
+			if (temperature == null) {
+				const zone0 = +trim(readfile('/sys/class/thermal/thermal_zone0/temp') || '0') / 1000;
+				if (zone0)
+					temperature = zone0;
+			}
+
+			const temp_parts = [];
+			if (temperature != null)
+				push(temp_parts, sprintf('CPU:%.1f°C', temperature));
+			// Radio hwmon devices are matched by name in the hwmon
+			// class, as their phy path layout differs per driver.
+			const wifi_temps = [];
+			for (let hwmon in glob('/sys/class/hwmon/hwmon*')) {
+				const name = trim(readfile(hwmon + '/name') || '');
+				if (!match(name, /^(ath1[01]k_hwmon|mt79(15|96)_)/))
+					continue;
+				const raw = readfile(hwmon + '/temp1_input');
+				if (raw != null)
+					push(wifi_temps, sprintf('%.1f°C', +trim(raw) / 1000));
+			}
+			if (length(wifi_temps))
+				push(temp_parts, 'WIFI:' + join(' ', wifi_temps));
+
+			const core_count = length(keys(cores)) || threads;
+			const is_x86 = match(model, /Intel|AMD/) || length(keys(cores));
+			const cores_str = is_x86 ? sprintf('%dC %dT', core_count, threads) : sprintf('%d', threads);
+
+			return {
+				cpuinfo: sprintf('%s x %s%s', model, cores_str,
+					freq_khz ? sprintf(' (%.0fMHz)', freq_khz / 1000) : ''),
+				cpufreq: freq_khz ? sprintf('%.0fMHz', freq_khz / 1000) : '',
+				temperature: join(', ', temp_parts)
+			};
+		}
+	},
+
+	getCPUUsage: {
+		call: function() {
+			const fd = popen('/bin/busybox top -bn1');
+			if (!fd)
+				return { cpuusage: '?' };
+
+			const output = fd.read('all') || '';
+			fd.close();
+			const m = match(output, /([0-9]+)%\s+idle/);
+			let usage = m ? sprintf('CPU:%d%%', 100 - +m[1]) : '?';
+
+			// HWE: NSS core load, vendor stack first, then nss-wifi-drv.
+			let hwe = null;
+			const ubi = readfile('/sys/kernel/debug/qca-nss-drv/stats/cpu_load_ubi');
+			if (ubi)
+				hwe = trim(split(ubi, '\n')[5] || '');
+			if (!hwe) {
+				for (let path in glob('/sys/kernel/debug/*.nss/load')) {
+					const load = match(readfile(path) || '', /load ([0-9]+)%/);
+					if (load) {
+						hwe = load[1] + '%';
+						break;
+					}
+				}
+			}
+			if (hwe)
+				usage += ' HWE:' + hwe;
+
+			// PPE flow count: qualcommbe exposes counters, qualcommax
+			// only the flow table, so count its rows by type.
+			let ppe = match(readfile('/sys/kernel/debug/ppe/active_flows') || '',
+				/^([0-9]+) ([0-9]+) ([0-9]+)\//);
+			if (ppe) {
+				usage += sprintf(' PPE:%d (IPv4:%d IPv6:%d)', +ppe[3], +ppe[1], +ppe[2]);
+			}
+			else {
+				for (let path in glob('/sys/kernel/debug/*.ppe/flows')) {
+					const table = readfile(path) || '';
+					let ipv4 = 0, ipv6 = 0;
+					for (let line in split(table, '\n')) {
+						const flow = match(line, /^[0-9]+ (ipv4|ipv6) /);
+						if (!flow)
+							continue;
+						if (flow[1] == 'ipv4')
+							ipv4++;
+						else
+							ipv6++;
+					}
+					// The header alone means an idle table, not a missing one.
+					if (match(table, /^index type /)) {
+						usage += sprintf(' PPE:%d (IPv4:%d IPv6:%d)', ipv4 + ipv6, ipv4, ipv6);
+						break;
+					}
+				}
+			}
+
+			// ECM counts NSS-accelerated connections, so they only
+			// exist where the NSS driver exposes its flow table.
+			let ecm = trim(readfile('/sys/kernel/debug/ecm/ecm_db/connection_count_simple') || '');
+			if (!ecm) {
+				let tcp = 0, udp = 0, other = 0;
+				for (let path in glob('/sys/kernel/debug/*.nss/flows')) {
+					for (let line in split(readfile(path) || '', '\n')) {
+						const flow = match(line, /^proto ([0-9]+) .* installed 1 /);
+						if (!flow)
+							continue;
+						if (flow[1] == '6')
+							tcp++;
+						else if (flow[1] == '17')
+							udp++;
+						else
+							other++;
+					}
+				}
+				if (tcp + udp + other)
+					ecm = sprintf('tcp %d udp %d other %d total %d', tcp, udp, other, tcp + udp + other);
+			}
+			if (ecm)
+				usage += ' ECM: ' + ecm;
+
+			return { cpuusage: usage };
 		}
 	},
 
