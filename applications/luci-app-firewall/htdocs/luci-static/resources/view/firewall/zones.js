@@ -56,6 +56,13 @@ return view.extend({
 
 		o = s.option(form.Flag, 'drop_invalid', _('Drop invalid packets'));
 
+		o = s.option(form.ListValue, 'tcpcca', _('TCP congestion control'));
+		o.value('bbr3', 'BBRv3');
+		o.value('cubic', 'CUBIC');
+		o.value('reno', 'Reno');
+		o.value('roccet', 'ROCCET');
+		o.default = 'bbr3';
+
 		/* Netfilter FullCone NAT support */
 
 		if (L.hasSystemFeature('fullcone')) {
