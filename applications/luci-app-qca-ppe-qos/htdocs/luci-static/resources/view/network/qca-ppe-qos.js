@@ -90,19 +90,24 @@ function shaperState(p) {
 // Keep the tab strip outside the sections. LuCI themes render each
 // top-level cbi-section with its own heading, border and spacing.
 function group(title, children, table = false) {
-	return E('div', { 'class': table ? 'cbi-section cbi-tblsection' : 'cbi-section' }, [
+	return E('div', { 'class': table ? 'cbi-section cbi-tblsection' : 'cbi-section', style: 'margin:0;width:100%;box-sizing:border-box' }, [
 		E('h3', {}, title), ...children
 	]);
 }
 
 const PolicySection = form.NamedSection.extend({
 	renderContents([ , tabs ]) {
-		return E('div', { 'class': 'cbi-map-tabbed', 'data-section-id': this.section }, tabs);
+		const node = E('div', { 'class': 'cbi-map-tabbed', 'data-section-id': this.section }, tabs);
+		requestAnimationFrame(() => {
+			node.querySelectorAll('[data-tab-title]').forEach(el => { el.style.background = 'none'; el.style.boxShadow = 'none'; });
+			node.querySelectorAll('.cbi-section-create').forEach(el => { el.style.display = 'flex'; el.style.justifyContent = 'flex-end'; });
+		});
+		return node;
 	},
 
 	async renderOptions(tab, sid) {
 		const fields = await this.renderChildren(tab, sid, false);
-		const sections = E([]);
+		const sections = E('div', { style: 'display:flex;flex-direction:column;gap:1rem' });
 		let body;
 		for (const field of fields) {
 			const key = field.getAttribute('data-name');
@@ -115,8 +120,13 @@ const PolicySection = form.NamedSection.extend({
 				sections.appendChild(section);
 			}
 			// SectionValue and the live status provide their own sections.
-			if (key.startsWith('_') && key != '_service')
+			if (key.startsWith('_') && key != '_service') {
 				body = null;
+				field.style.cssText += ';width:100%;margin:0;padding:0;box-sizing:border-box';
+				requestAnimationFrame(() => field.querySelectorAll('.cbi-section').forEach(el => {
+					el.style.cssText += ';width:100%;margin:0;box-sizing:border-box';
+				}));
+			}
 			(body || sections).appendChild(field);
 		}
 		return sections;
@@ -135,7 +145,7 @@ const GroupedList = form.ListValue.extend({
 
 function policyGroup(title, rows) {
 	return group(title, [
-		E('dl', { style: 'display:grid;grid-template-columns:auto minmax(0,1fr);gap:.6rem 1rem;margin:0' },
+		E('dl', { style: 'display:grid;grid-template-columns:auto minmax(0,1fr);gap:.6rem 1rem;margin:0;padding:0 1.25rem 1rem' },
 			rows.flatMap(([label, value]) => [
 				E('dt', { style: 'font-weight:normal' }, label),
 				E('dd', { style: 'margin:0;overflow-wrap:anywhere' }, value)
@@ -147,21 +157,22 @@ function renderStatus(g, initial, be) {
 	const table = new ui.Table([ _('Physical port'), _('Hardware status'), _('Configured limit'), _('Applied limit'),
 		...(be ? [ _('Burst / hardware queue (bytes)') ] : [])
 	], { id: 'qca-ppe-qos-hardware-status' });
-	const warnings = E('div');
+	const warnings = E('div', { style: 'display:none' });
 	const state = E('strong', { 'role': 'status', 'aria-live': 'polite' });
 	const serviceState = (text, color) => {
 		state.style.color = color;
 		state.textContent = text;
 	};
 	const groups = E('div', { id: 'qca-ppe-qos-policy-status',
-		style: 'display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));column-gap:1rem' });
+		style: 'display:flex;flex-direction:column;gap:1rem' });
 	const limits = E('span', { style: 'font-weight:normal;margin-inline-start:1rem' });
-	const live = E('div', {}, [
+	const live = E('div', { style: 'display:flex;flex-direction:column;gap:1rem;border:0;box-shadow:none;background:none' }, [
 		warnings, groups, group([ _('Port rate limits'), limits ], [ table.render() ], true)
 	]);
 	const rate = (value) => value ? '%s kbit/s'.format(value) : '—';
 	const update = (data) => {
 		if (data.platform != initial.platform || !Array.isArray(data.ports)) {
+			warnings.style.display = '';
 			warnings.replaceChildren(E('p', { 'class': 'alert-message warning' }, _('Unable to read hardware status.')));
 			serviceState(_('Unavailable'), 'var(--warn, #b45309)');
 			for (const node of [ groups, limits ])
@@ -232,7 +243,11 @@ function renderStatus(g, initial, be) {
 		style: 'display:flex;align-items:center;gap:1rem;white-space:nowrap'
 	}, [ E('span', { style: 'width:var(--label-w,auto);max-width:50%' }, _('Service status')), state ]);
 	const o = g.taboption('status', form.DummyValue, '_status');
-	o.renderWidget = () => live;
+	// Render full-width instead of inside the form value column.
+	o.render = () => {
+		live.setAttribute('data-name', '_status');
+		return live;
+	};
 	update(initial);
 	poll.add(() => callStatus().then(update).catch(() => update({})), 5);
 }
