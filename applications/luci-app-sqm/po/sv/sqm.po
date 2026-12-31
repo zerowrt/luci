@@ -10,15 +10,15 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.9.1\n"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:133
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:141
 msgid "Advanced Configuration"
 msgstr "Avancerad konfiguration"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:199
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:207
 msgid "Advanced Linklayer Options"
 msgstr "Avancerade länklageralternativ"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:183
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:191
 msgid ""
 "Advanced option string to pass to the egress queueing disciplines; no error "
 "checking, use very carefully."
@@ -26,7 +26,7 @@ msgstr ""
 "Avancerad alternativsträng som skickas till ködisciplinerna för egress. "
 "Ingen felkontroll görs; använd med stor försiktighet."
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:180
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:188
 msgid ""
 "Advanced option string to pass to the ingress queueing disciplines; no error "
 "checking, use very carefully."
@@ -34,7 +34,7 @@ msgstr ""
 "Avancerad alternativsträng som skickas till ködisciplinerna för ingress. "
 "Ingen felkontroll görs; använd med stor försiktighet."
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:199
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:207
 msgid ""
 "Advanced options will only be used as long as this box is checked (only "
 "needed if MTU > 1500)."
@@ -42,15 +42,20 @@ msgstr ""
 "Avancerade alternativ används endast när den här rutan är markerad (behövs "
 "bara om MTU > 1500)."
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:133
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:141
 msgid "Advanced options will only be used as long as this box is checked."
 msgstr "Avancerade alternativ används endast när den här rutan är markerad."
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:72
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:121
+msgid ""
+"BW-limited three-tier prioritisation scheme with your qdisc on each queue."
+msgstr ""
+
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:63
 msgid "Basic Settings"
 msgstr "Grundläggande inställningar"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:100
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:91
 msgid ""
 "Create log file for this SQM instance under /var/run/sqm/${Interface_name}."
 "[start|stop]-sqm.log."
@@ -58,19 +63,19 @@ msgstr ""
 "Skapa loggfil för denna SQM-instans under /var/run/sqm/${Interface_name}."
 "[start|stop]-sqm.log."
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:160
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:168
 msgid "Dangerous Configuration"
 msgstr "Farlig konfiguration"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:160
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:168
 msgid "Dangerous options will only be used as long as this box is checked."
 msgstr "Farliga alternativ används endast när den här rutan är markerad."
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:92
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:83
 msgid "Download speed (ingress)"
 msgstr "Hämtningshastighet (ingress)"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:92
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:83
 msgid ""
 "Download speed (kbit/s) (ingress) set to 0 to disable ingress shaping "
 "selectively"
@@ -78,31 +83,31 @@ msgstr ""
 "Hämtningshastighet (kbit/s) (ingress). Ange 0 för att selektivt inaktivera "
 "trafikformning för ingress"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:154
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:162
 msgid "ECN (egress)"
 msgstr "ECN (egress)"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:148
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:156
 msgid "ECN (ingress)"
 msgstr "ECN (ingress)"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:58
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:49
 msgid "Enable SQM"
 msgstr "Aktivera SQM"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:100
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:91
 msgid "Enable debug logging"
 msgstr "Aktivera felsökningsloggning"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:78
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:69
 msgid "Enable this SQM instance."
 msgstr "Aktivera den här SQM-instansen."
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:148
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:156
 msgid "Explicit congestion notification (ECN) status on inbound packets"
 msgstr "Status för Explicit Congestion Notification (ECN) på inkommande paket"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:154
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:162
 msgid "Explicit congestion notification (ECN) status on outbound packets"
 msgstr "Status för Explicit Congestion Notification (ECN) på utgående paket"
 
@@ -110,43 +115,49 @@ msgstr "Status för Explicit Congestion Notification (ECN) på utgående paket"
 msgid "Grant UCI access for luci-app-sqm"
 msgstr "Ge luci-app-sqm åtkomst till UCI"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:168
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:176
 msgid "Hard limit on egress queues; leave empty for default."
 msgstr "Hård gräns för egress-köer. Lämna tomt för standardvärdet."
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:164
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:172
 msgid "Hard limit on ingress queues; leave empty for default."
 msgstr "Hård gräns för ingress-köer. Lämna tomt för standardvärdet."
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:168
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:176
 msgid "Hard queue limit (egress)"
 msgstr "Hård kögräns (egress)"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:164
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:172
 msgid "Hard queue limit (ingress)"
 msgstr "Hård kögräns (ingress)"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:142
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:150
 msgid "Ignore DSCP (ingress)"
 msgstr "Ignorera DSCP (ingress)"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:142
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:150
 msgid "Ignore DSCP markings on inbound packets"
 msgstr "Ignorera DSCP-markeringar på inkommande paket"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:89
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:80
 msgid "Interface name"
 msgstr "Gränssnittsnamn"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:176
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:118
+msgid ""
+"It just does not come any simpler than this, in other words it truely is a "
+"\"piece of cake\"."
+msgstr ""
+
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:184
 msgid "Latency target (egress)"
 msgstr "Latensmål (egress)"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:172
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:180
 msgid "Latency target (ingress)"
 msgstr "Latensmål (ingress)"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:176
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:184
 msgid ""
 "Latency target for egress, e.g. 5ms [units: s, ms, or us]; leave empty for "
 "automatic selection, put in the word default for the qdisc's default."
@@ -154,7 +165,7 @@ msgstr ""
 "Latensmål för egress, t.ex. 5ms [enheter: s, ms eller us]. Lämna tomt för "
 "automatiskt val eller skriv ordet default för qdisc-standardvärdet."
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:172
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:180
 msgid ""
 "Latency target for ingress, e.g 5ms [units: s, ms, or us]; leave empty for "
 "automatic selection, put in the word default for the qdisc's default."
@@ -162,19 +173,19 @@ msgstr ""
 "Latensmål för ingress, t.ex. 5ms [enheter: s, ms eller us]. Lämna tomt för "
 "automatiskt val eller skriv ordet default för qdisc-standardvärdet."
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:74
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:65
 msgid "Link Layer Adaptation"
 msgstr "Länklageranpassning"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:187
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:195
 msgid "Link layer"
 msgstr "Länklager"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:218
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:226
 msgid "Linklayer adaptation mechanism"
 msgstr "Mekanism för länklageranpassning"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:112
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:103
 msgid ""
 "Lists queuing disciplines useable on this system. After installing a new "
 "qdisc, you need to restart the router to see updates!"
@@ -182,11 +193,11 @@ msgstr ""
 "Visar ködiscipliner som kan användas på systemet. När en ny qdisc har "
 "installerats måste routern startas om för att uppdateringen ska visas!"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:103
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:94
 msgid "Log verbosity"
 msgstr "Loggens detaljnivå"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:203
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:211
 msgid ""
 "Maximal Size for size and rate calculations, tcMTU (byte); needs to be >= "
 "interface MTU + overhead"
@@ -194,21 +205,21 @@ msgstr ""
 "Maximal storlek för storleks- och hastighetsberäkningar, tcMTU (byte). Måste "
 "vara >= gränssnittets MTU + overhead"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:203
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:211
 msgid "Maximum packet size"
 msgstr "Maximal paketstorlek"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:213
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:221
 msgid ""
 "Minimal packet size, MPU (byte); needs to be > 0 for ethernet size tables"
 msgstr ""
 "Minsta paketstorlek, MPU (byte). Måste vara > 0 för Ethernet-storlekstabeller"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:213
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:221
 msgid "Minimum packet size"
 msgstr "Minsta paketstorlek"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:208
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:216
 msgid ""
 "Number of entries in size/rate tables, TSIZE; for ATM choose TSIZE = (tcMTU "
 "+ 1) / 16"
@@ -216,35 +227,35 @@ msgstr ""
 "Antal poster i storleks-/hastighetstabeller, TSIZE. För ATM väljer du TSIZE "
 "= (tcMTU + 1) / 16"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:193
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:201
 msgid "Per Packet Overhead (bytes)"
 msgstr "Overhead per paket (byte)"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:183
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:191
 msgid "Qdisc options (egress)"
 msgstr "Qdisc-alternativ (egress)"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:180
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:188
 msgid "Qdisc options (ingress)"
 msgstr "Qdisc-alternativ (ingress)"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:73
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:64
 msgid "Queue Discipline"
 msgstr "Ködisciplin"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:120
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:126
 msgid "Queue setup script"
 msgstr "Skript för kökonfiguration"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:112
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:103
 msgid "Queueing discipline"
 msgstr "Ködisciplin"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:71
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:62
 msgid "Queues"
 msgstr "Köer"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:208
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:216
 msgid "Rate table size"
 msgstr "Hastighetstabellens storlek"
 
@@ -252,19 +263,41 @@ msgstr "Hastighetstabellens storlek"
 msgid "SQM QoS"
 msgstr "SQM QoS"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:64
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:116
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:120
+msgid "See:"
+msgstr ""
+
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:123
+msgid ""
+"Simplest possible configuration (TBF): TBF rate limiter with your qdisc "
+"attached."
+msgstr ""
+
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:122
+msgid ""
+"Simplest possible configuration: HTB rate limiter with your qdisc attached."
+msgstr ""
+
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:55
 msgid "Smart Queue Management"
 msgstr "Smart Queue Management"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:136
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:144
 msgid "Squash DSCP (ingress)"
 msgstr "Nollställ DSCP (ingress)"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:136
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:144
 msgid "Squash DSCP markings on inbound packets"
 msgstr "Nollställ DSCP-markeringar på inkommande paket"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:83
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:124
+msgid ""
+"TBF may give better performance than HTB on some architectures. This script "
+"forces fq_codel usage if cake is selected as qdisc."
+msgstr ""
+
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:74
 msgid ""
 "The SQM GUI has just enabled the sqm initscript on your behalf. Remember to "
 "disable the sqm initscript manually under System Startup menu in case this "
@@ -274,7 +307,7 @@ msgstr ""
 "inaktivera sqm-startskriptet manuellt under System → Autostart om ändringen "
 "inte var önskad."
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:48
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:39
 msgid ""
 "The SQM service seems to be disabled. Please use the button below to "
 "activate this service."
@@ -282,31 +315,55 @@ msgstr ""
 "SQM-tjänsten verkar vara inaktiverad. Använd knappen nedan för att aktivera "
 "tjänsten."
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:96
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:114
+msgid ""
+"This exercises cake's diffserv profile(s) as different \"layers\" of "
+"priority."
+msgstr ""
+
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:117
+msgid ""
+"This just uses the cake qdisc as a replacement for both htb as shaper and "
+"fq_codel as leaf qdisc."
+msgstr ""
+
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:115
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:119
+msgid ""
+"This script requires that cake is selected as qdisc, and forces its usage."
+msgstr ""
+
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:113
+msgid ""
+"This uses the cake qdisc as a replacement for both htb as shaper and "
+"fq_codel as leaf qdisc."
+msgstr ""
+
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:87
 msgid "Upload speed (egress)"
 msgstr "Uppladdningshastighet (egress)"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:96
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:87
 msgid ""
 "Upload speed (kbit/s) (egress) set to 0 to selectively disable egress shaping"
 msgstr ""
 "Uppladdningshastighet (kbit/s) (egress). Ange 0 för att selektivt inaktivera "
 "trafikformning för egress"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:103
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:94
 msgid "Verbosity of SQM's output into the system log."
 msgstr "Detaljnivå för SQM:s utdata till systemloggen."
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:187
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:195
 msgid "Which link layer technology to account for"
 msgstr "Vilken länklagerteknik som ska tas med i beräkningen"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:218
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:226
 msgid "Which linklayer adaptation mechanism to use; for testing only"
 msgstr ""
 "Vilken mekanism för länklageranpassning som ska användas; endast för testning"
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:65
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:56
 msgid ""
 "With <abbr title=\"Smart Queue Management\">SQM</abbr> you can enable "
 "traffic shaping, better mixing (Fair Queueing), active queue length "
@@ -316,10 +373,15 @@ msgstr ""
 "trafikformning, rättvis köhantering (Fair Queueing), aktiv köhantering (AQM) "
 "och prioritering på ett nätverksgränssnitt."
 
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:107
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:149
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:155
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:188
-#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:219
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:98
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:157
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:163
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:196
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:227
 msgid "default"
 msgstr "standard"
+
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:116
+#: applications/luci-app-sqm/htdocs/luci-static/resources/view/network/sqm.js:120
+msgid "for more information"
+msgstr ""

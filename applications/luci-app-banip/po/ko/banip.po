@@ -897,10 +897,6 @@ msgstr "처리 로그"
 msgid "Profile used by 'msmtp' for banIP notification E-Mails."
 msgstr ""
 
-#: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "지원되지 않는 프로토콜 또는 URL 형식"
-
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:1061
 msgid "RIPE - serving Europe, Middle East and Central Asia"
 msgstr "RIPE - 유럽, 중동, 중앙아시아 담당"
@@ -1472,3 +1468,6 @@ msgstr "UDP 플러드"
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:863
 msgid "warn"
 msgstr "경고(warn)"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "지원되지 않는 프로토콜 또는 URL 형식"

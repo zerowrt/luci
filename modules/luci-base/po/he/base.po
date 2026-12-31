@@ -17,7 +17,7 @@ msgstr ""
 msgid "!known (not known)"
 msgstr "!ידוע (לא ידוע)"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:750
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:772
 msgctxt "Yet unknown nftables table family (\"family\" table \"name\")"
 msgid "\"%h\" table \"%h\""
 msgstr "„%h” טבלה „%h”"
@@ -161,12 +161,12 @@ msgid "-- custom --"
 msgstr "-- מותאם אישית --"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:250
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:356
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:357
 msgid "-- match by label --"
 msgstr "-- התאמה לפי תווית --"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:236
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:340
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:341
 msgid "-- match by uuid --"
 msgstr "-- התאם לפי uuid --"
 
@@ -210,7 +210,7 @@ msgstr "1"
 msgid "1 Minute Load:"
 msgstr "עומס במשך דקה:"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:386
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:402
 msgctxt "nft amount of flags"
 msgid "1 flag"
 msgid_plural "%d flags"
@@ -684,7 +684,7 @@ msgstr "Yggdrasil מגדיר MTU ברירת מחדל של 65535. מומלץ לה
 msgid "A directory with the same name already exists."
 msgstr "כבר יש תיקייה בשם הזה."
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2689
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2690
 msgid "A new login is required since the authentication session expired."
 msgstr "צריך להתחבר מחדש כי פג תוקף ההתחברות."
 
@@ -820,7 +820,7 @@ msgstr "Proxy ARP"
 msgid "ARP retry threshold"
 msgstr "סף ניסיונות חוזרים של ARP"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:738
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:760
 msgid "ARP traffic table \"%h\""
 msgstr "טבלת תעבורת ARP \"%h\""
 
@@ -1508,12 +1508,16 @@ msgstr "עיגון אנונימי"
 msgid "Anonymous Swap"
 msgstr "Swap אנונימי"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:62
+msgid "Another update is running. Please try again."
+msgstr ""
+
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:33
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:61
 msgid "Any"
 msgstr "כל"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:619
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:641
 msgctxt "nft match any traffic"
 msgid "Any packet"
 msgstr "כל חבילה"
@@ -1542,7 +1546,7 @@ msgstr "בקשת ההחלה נכשלה עם קוד <code>%h</code>"
 msgid "Apply these DHCP Options"
 msgstr "החל את אפשרויות ה-DHCP האלה"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2198
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2199
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5217
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5348
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5489
@@ -1554,9 +1558,13 @@ msgid "Applying configuration changes… %ds"
 msgstr "מחיל שינויי הגדרות… %ds"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:875
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:68
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:109
 msgid "Architecture"
 msgstr "ארכיטקטורה"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:35
+msgid "Are you sure you want to reboot the system?"
+msgstr "האם אתה בטוח שברצונך להפעיל מחדש את המערכת?"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:147
 msgid "Arp-scan"
@@ -1693,6 +1701,12 @@ msgid ""
 "DFS channels, no channel is found then."
 msgstr ""
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:82
+msgid ""
+"Automatic installation is unavailable. Download the package to update "
+"manually."
+msgstr ""
+
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:97
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:97
 msgid ""
@@ -1817,7 +1831,7 @@ msgstr "תדר"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:730
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/bandwidth.js:311
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:160
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:176
 msgid "Bandwidth"
 msgstr "רוחב פס"
 
@@ -1884,7 +1898,7 @@ msgstr ""
 msgid "Better"
 msgstr "טוב יותר"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:295
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:303
 msgid "Bind NTP server"
 msgstr "קשר שרת NTP"
 
@@ -1996,7 +2010,7 @@ msgstr "אפשרויות לפורטי הגשר"
 msgid "Bridge ports"
 msgstr "פורטי גשר"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:742
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:764
 msgid "Bridge traffic table \"%h\""
 msgstr "טבלת תעבורת גשר \"%h\""
 
@@ -2020,6 +2034,10 @@ msgstr "הפעל את ממשק הגשר גם אם אין פורטים מחובר
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1110
 msgid "Broadcast"
 msgstr "שידור לכולם"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
+msgid "Browser icon"
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3442
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4966
@@ -2061,6 +2079,7 @@ msgstr "CNAME"
 msgid "CNAME or fqdn"
 msgstr "CNAME או fqdn"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:120
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/processes.js:68
 msgid "CPU usage (%)"
 msgstr "שימוש מעבד (%)"
@@ -2077,6 +2096,11 @@ msgstr "שמור כל RR במטמון"
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:25
 msgid "Cached"
 msgstr "במטמון"
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
+msgid "Calculating..."
+msgstr "מחשב..."
 
 #: modules/luci-compat/luasrc/model/network/proto_modemmanager.lua:53
 #: modules/luci-compat/luasrc/model/network/proto_qmi.lua:53
@@ -2104,9 +2128,11 @@ msgstr "שימושי אם לספק יש שרתי שמות IPv6 אבל אין נ�
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2562
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:128
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:297
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:50
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:73
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:209
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:457
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:288
 msgid "Cancel"
 msgstr "ביטול"
 
@@ -2114,32 +2140,32 @@ msgstr "ביטול"
 msgid "Cannot parse configuration: %s"
 msgstr "לא ניתן לפענח את ההגדרות: %s"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:669
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:691
 msgctxt "Chain hook: forward"
 msgid "Capture incoming packets addressed to other hosts"
 msgstr "לכוד חבילות נכנסות שמיועדות למכשירים אחרים"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:661
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:683
 msgctxt "Chain hook: prerouting"
 msgid "Capture incoming packets before any routing decision"
 msgstr "לכוד חבילות נכנסות לפני החלטת ניתוב"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:665
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:687
 msgctxt "Chain hook: input"
 msgid "Capture incoming packets routed to the local system"
 msgstr "לכוד חבילות נכנסות שמנותבות למערכת המקומית"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:677
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:699
 msgctxt "Chain hook: postrouting"
 msgid "Capture outgoing packets after any routing decision"
 msgstr "לכוד חבילות יוצאות אחרי החלטת ניתוב"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:673
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:695
 msgctxt "Chain hook: output"
 msgid "Capture outgoing packets originating from the local system"
 msgstr "לכוד חבילות יוצאות מהמערכת המקומית"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:657
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:679
 msgctxt "Chain hook: ingress"
 msgid "Capture packets directly after the NIC received them"
 msgstr "לכוד חבילות מיד אחרי שכרטיס הרשת קיבל אותן"
@@ -2230,7 +2256,7 @@ msgstr ""
 msgid "Chain"
 msgstr "שרשרת"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:681
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:703
 msgctxt "Yet unknown nftables chain hook"
 msgid "Chain hook \"%h\""
 msgstr "נקודת שרשרת \"%h\""
@@ -2238,6 +2264,10 @@ msgstr "נקודת שרשרת \"%h\""
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5197
 msgid "Changes"
 msgstr "שינויים"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:107
+msgid "Changes apply immediately. Reload open pages to update their icons."
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5476
 msgid ""
@@ -2255,7 +2285,7 @@ msgstr "השינויים בוטלו."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:46
 msgid "Changes the administrator password for accessing the device"
-msgstr "משנה את סיסמת המנהל לגישה למכשיר"
+msgstr "משנה את סיסמת המנהל לגישה להתקן"
 
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:190
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:136
@@ -2268,7 +2298,7 @@ msgid "Channel"
 msgstr "ערוץ"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:428
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:126
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:142
 msgid "Channel Analysis"
 msgstr "ניתוח ערוצים"
 
@@ -2280,6 +2310,11 @@ msgstr "רוחב ערוץ"
 msgid "Check filesystems before mount"
 msgstr "בדוק מערכות קבצים לפני עיגון"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:77
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
+msgid "Check for updates"
+msgstr ""
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2522
 msgid "Check this option to delete the existing networks from this radio."
 msgstr "סמן כדי למחוק את הרשתות הקיימות מהרדיו הזה."
@@ -2287,6 +2322,11 @@ msgstr "סמן כדי למחוק את הרשתות הקיימות מהרדיו �
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:110
 msgid "Checking archive…"
 msgstr "בודק ארכיון…"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:162
+msgid "Checking for updates..."
+msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:195
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:197
@@ -2379,6 +2419,7 @@ msgstr "שכפל"
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5214
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:173
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:179
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:47
 msgid "Close"
 msgstr "סגור"
 
@@ -2558,7 +2599,15 @@ msgstr "קובע את מצב הפעולה של שירות NDP proxy בממשק �
 msgid "Configure…"
 msgstr "הגדר…"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:173
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:43
+msgid "Confirm"
+msgstr "אשר"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:34
+msgid "Confirm Reboot"
+msgstr "אשר הפעלה מחדש"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:193
 msgid "Confirm disconnect"
 msgstr "אשר ניתוק"
 
@@ -2597,7 +2646,7 @@ msgid "Connection lost"
 msgstr "החיבור אבד"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/connections.js:421
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:181
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:197
 msgid "Connections"
 msgstr "חיבורים"
 
@@ -2643,7 +2692,7 @@ msgstr "המשך ב-<strong><a href=\"#%q.%q\">%h</a></strong>"
 msgid "Continue in calling chain"
 msgstr "המשך בשרשרת הקוראת"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:651
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:673
 msgctxt "Chain policy: accept"
 msgid "Continue processing unmatched packets"
 msgstr "המשך לעבד חבילות שלא הותאמו"
@@ -2753,6 +2802,10 @@ msgctxt "nft meta hour"
 msgid "Current time"
 msgstr "שעה נוכחית"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:90
+msgid "Current version"
+msgstr ""
+
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:29
 msgctxt "nft meta day"
 msgid "Current weekday"
@@ -2766,6 +2819,10 @@ msgstr "יום נוכחי"
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:83
 msgid "Custom Interface"
 msgstr "ממשק מותאם אישית"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:113
+msgid "Custom branding"
+msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:408
 msgid ""
@@ -2985,6 +3042,10 @@ msgctxt "footstrap"
 msgid "Dark"
 msgstr "כהה"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
+msgid "Dark mode"
+msgstr ""
+
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/50_dsl.js:29
 msgid "Data Rate"
 msgstr "קצב נתונים"
@@ -3097,6 +3158,7 @@ msgstr "האצל קידומות IPv6"
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:162
 #: modules/luci-compat/luasrc/view/cbi/tsection.htm:16
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:253
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-sshkeys.js:33
 msgid "Delete"
 msgstr "מחיקה"
 
@@ -3104,6 +3166,7 @@ msgstr "מחיקה"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:83
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:205
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:211
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-sshkeys.js:34
 msgid "Delete key"
 msgstr "מחק מפתח"
 
@@ -3205,8 +3268,8 @@ msgstr "אזור היעד"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/led-trigger/netdev.js:13
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:227
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:260
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:334
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:369
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:335
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:370
 #: protocols/luci-proto-batman-adv/htdocs/luci-static/resources/protocol/batadv_vlan.js:48
 #: protocols/luci-proto-external/htdocs/luci-static/resources/protocol/external.js:29
 msgid "Device"
@@ -3249,7 +3312,7 @@ msgstr "סוג התקן"
 msgid "Device unreachable!"
 msgstr "אין גישה למכשיר!"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:53
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:72
 msgid "Device unreachable! Still waiting for device..."
 msgstr "אין גישה למכשיר! עדיין מחכה למכשיר..."
 
@@ -3422,7 +3485,7 @@ msgstr "ניסיון הניתוק נכשל"
 msgid "Disconnection attempt failed."
 msgstr "ניסיון הניתוק נכשל."
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:59
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:61
 msgid "Disk space"
 msgstr "מקום בדיסק"
 
@@ -3563,17 +3626,26 @@ msgstr "רשימת דומיינים מותרים"
 msgid "Don't Fragment"
 msgstr "אל תפצל"
 
-#: modules/luci-compat/luasrc/view/cbi/tblsection.htm:152
-msgid "Down"
-msgstr "למטה"
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:124
+msgid "Donation Address"
+msgstr "כתובת תרומה"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3511
 msgid "Download"
 msgstr "הורדה"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:32
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
+msgid "Download Rate (RX)"
+msgstr "קצב הורדה (RX)"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:392
 msgid "Download backup"
 msgstr "הורד גיבוי"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:184
+msgid "Download failed. Check the router's connection to GitHub and try again."
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3603
 msgid "Download failed: %s"
@@ -3583,11 +3655,19 @@ msgstr "ההורדה נכשלה: %s"
 msgid "Download mtdblock"
 msgstr "הורד mtdblock"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:76
+msgid "Download package"
+msgstr ""
+
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:830
 msgid "Download peer configuration file"
 msgstr "הורד קובץ הגדרות של העמית"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1859
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:178
+msgid "Downloading the update..."
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1920
 msgid "Downstream SNR offset"
 msgstr "היסט SNR בהורדה"
 
@@ -3646,7 +3726,7 @@ msgctxt "nft drop action"
 msgid "Drop packet"
 msgstr "זרוק חבילה"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:647
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:669
 msgctxt "Chain policy: drop"
 msgid "Drop unmatched packets"
 msgstr "זרוק חבילות שלא הותאמו"
@@ -3943,7 +4023,7 @@ msgstr "הפעל העברת Jumbo Frame"
 msgid "Enable MAC address learning"
 msgstr "הפעל למידת כתובות MAC"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:265
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:273
 msgid "Enable NTP client"
 msgstr "הפעל לקוח NTP"
 
@@ -4088,7 +4168,7 @@ msgstr "הפעל הצפת unicast"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1991
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2173
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:222
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:330
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:331
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:65
 #: protocols/luci-proto-mbim/htdocs/luci-static/resources/protocol/mbim.js:109
 #: protocols/luci-proto-mbim/htdocs/luci-static/resources/protocol/mbim.js:118
@@ -4543,7 +4623,7 @@ msgid "Files"
 msgstr "קבצים"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:170
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:294
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:295
 msgid "Filesystem"
 msgstr "מערכת קבצים"
 
@@ -4634,7 +4714,7 @@ msgstr "סימון חומת אש"
 msgid "Firmware File"
 msgstr "קובץ קושחה"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:70
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:111
 msgid "Firmware Version"
 msgstr "גרסת קושחה"
 
@@ -4676,6 +4756,10 @@ msgstr "שטוח"
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:843
 msgid "Follow"
 msgstr "עקוב"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
+msgid "Follow system"
+msgstr ""
 
 #: themes/luci-theme-footstrap/root/usr/share/luci/menu.d/luci-theme-footstrap.json:3
 msgid "Footstrap"
@@ -5060,6 +5144,7 @@ msgstr "אפשרויות רשת גלובליות"
 msgid "Go to firmware upgrade..."
 msgstr "עבור לשדרוג קושחה..."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:73
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:62
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:196
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:73
@@ -5084,6 +5169,10 @@ msgstr "טוב"
 msgctxt "nft goto action"
 msgid "Goto chain <strong><a href=\"#%q.%q\">%h</a></strong>"
 msgstr "עבור לשרשרת <strong><a href=\"#%q.%q\">%h</a></strong>"
+
+#: themes/luci-theme-argon/root/usr/share/rpcd/acl.d/luci-theme-argon.json:3
+msgid "Grant UCI access for luci-theme-argon"
+msgstr ""
 
 #: modules/luci-mod-network/root/usr/share/rpcd/acl.d/luci-mod-network.json:51
 msgid "Grant access to DHCP configuration"
@@ -5165,11 +5254,15 @@ msgstr "הרשאת גישה להגדרות רשת"
 msgid "Grant access to network diagnostic tools"
 msgstr "הרשאת גישה לכלי אבחון רשת"
 
+#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
+msgid "Grant access to network speed display"
+msgstr ""
+
 #: modules/luci-base/root/usr/share/rpcd/acl.d/luci-base.json:37
 msgid "Grant access to network status information"
 msgstr "הרשאת גישה למידע מצב רשת"
 
-#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
+#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:61
 msgid "Grant access to port status display"
 msgstr "הרשאת גישה לתצוגת מצב פורטים"
 
@@ -5206,7 +5299,7 @@ msgstr "הרשאת גישה להגדרות uHTTPd"
 msgid "Grant access to wireless channel status"
 msgstr "הרשאת גישה למצב ערוצים אלחוטיים"
 
-#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:61
+#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:70
 msgid "Grant access to wireless status display"
 msgstr "הרשאת גישה לתצוגת מצב אלחוטי"
 
@@ -5270,6 +5363,10 @@ msgstr "מרווח פעימה (kernel: heartbeat)"
 msgid "Hello interval"
 msgstr "מרווח Hello"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:121
+msgid "Help & Feedback"
+msgstr "עזרה ומשוב"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:109
 msgid ""
 "Here you can configure the basic aspects of your device like its hostname or "
@@ -5308,7 +5405,7 @@ msgstr "גבוה"
 msgid "Honor gratuitous ARP"
 msgstr "קבל ARP יזום"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:694
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:716
 msgctxt "Chain hook description"
 msgid "Hook: <strong>%h</strong> (%h), Priority: <strong>%d</strong>"
 msgstr "נקודה: <strong>%h</strong> (%h), עדיפות: <strong>%d</strong>"
@@ -5345,7 +5442,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:78
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:938
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:432
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:66
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:107
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:110
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:169
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:130
@@ -5528,6 +5625,10 @@ msgstr "כתובות IP לדריסה עם {nxdomain}"
 msgid "IPsec XFRM"
 msgstr "IPsec XFRM"
 
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:88
+msgid "IPtables Firewall"
+msgstr "חומת אש IPtables"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:82
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:105
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:858
@@ -5614,7 +5715,7 @@ msgstr "קידומת IPv4"
 msgid "IPv4 prefix length"
 msgstr "אורך קידומת IPv4"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:726
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:748
 msgid "IPv4 traffic table \"%h\""
 msgstr "טבלת תעבורת IPv4 \"%h\""
 
@@ -5640,7 +5741,7 @@ msgstr "IPv4/IPv6"
 msgid "IPv4/IPv6 (both - defaults to IPv4)"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:734
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:756
 msgid "IPv4/IPv6 traffic table \"%h\""
 msgstr "טבלת תעבורת IPv4/IPv6 \"%h\""
 
@@ -5778,7 +5879,7 @@ msgstr "סיומת IPv6"
 msgid "IPv6 support"
 msgstr "תמיכה ב-IPv6"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:730
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:752
 msgid "IPv6 traffic table \"%h\""
 msgstr "טבלת תעבורת IPv6 \"%h\""
 
@@ -5875,13 +5976,13 @@ msgid "If set, the meaning of the match options is inverted"
 msgstr "אם מוגדר, המשמעות של אפשרויות ההתאמה הפוכה"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:234
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:338
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:339
 msgid ""
 "If specified, mount the device by its UUID instead of a fixed device node"
 msgstr "אם צוין, עגן את ההתקן לפי UUID במקום נתיב התקן קבוע"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:247
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:353
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:354
 msgid ""
 "If specified, mount the device by the partition label instead of a fixed "
 "device node"
@@ -5902,7 +6003,7 @@ msgstr "אם לא מסומן, לא מוגדר נתיב ברירת מחדל"
 msgid "If unchecked, the advertised DNS server addresses are ignored"
 msgstr "אם לא מסומן, כתובות שרתי ה-DNS שמפורסמות יתעלמו"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:317
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:318
 msgid ""
 "If your physical memory is insufficient unused data can be temporarily "
 "swapped to a swap-device resulting in a higher amount of usable <abbr "
@@ -6149,6 +6250,18 @@ msgstr "התקן %s"
 msgid "Install protocol extensions..."
 msgstr "התקן הרחבות פרוטוקול..."
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:190
+msgid "Installation failed. See the installation log for details."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:85
+msgid "Installation log"
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:180
+msgid "Installing the update. Please wait..."
+msgstr ""
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:612
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1101
 msgid "Instance"
@@ -6186,6 +6299,8 @@ msgstr "מזהה כרטיס SIM"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:55
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:77
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:44
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:31
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:66
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:109
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:168
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/routes.js:178
@@ -6326,6 +6441,10 @@ msgstr ""
 msgid "Invalid IPv6 address"
 msgstr "כתובת IPv6 לא תקינה"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:60
+msgid "Invalid PNG image or dimensions."
+msgstr ""
+
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gre.js:78
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gretap.js:83
 msgid "Invalid TOS value, expected 00..FF or inherit"
@@ -6393,6 +6512,7 @@ msgid "Invalid server URL"
 msgstr "כתובת שרת לא תקינה"
 
 #: modules/luci-base/ucode/template/sysauth.ut:12
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:13
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:32
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:53
 msgid "Invalid username and/or password! Please try again."
@@ -6419,6 +6539,10 @@ msgstr "בודד פורט גשר"
 msgid "Isolate Clients"
 msgstr "בודד לקוחות"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:123
+msgid "Issue Feedback"
+msgstr "משוב על בעיה"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:238
 msgid ""
 "It appears that you are trying to flash an image that does not fit into the "
@@ -6434,6 +6558,7 @@ msgstr ""
 "בודק מדי פעם הפעלות פעילות ויוצר אוטומטית חיבורים ישירים באינטרנט עם צמתים "
 "שמריצים Yggdrasil Jumper, בלי צורך בהגדרת חומת אש או פורטים."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:80
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:79
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:211
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:90
@@ -6482,12 +6607,12 @@ msgstr "Keep-Alive"
 msgid "Kernel"
 msgstr "ליבה"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:253
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:105
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:313
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:121
 msgid "Kernel Log"
 msgstr "יומן ליבה"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:71
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:112
 msgid "Kernel Version"
 msgstr "גרסת ליבה"
 
@@ -6600,7 +6725,7 @@ msgid "LPR"
 msgstr "LPR"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:247
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:353
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:354
 msgid "Label"
 msgstr "תווית"
 
@@ -6627,6 +6752,10 @@ msgstr "למשקל גדול יותר (באותה עדיפות) יש סיכוי �
 msgid "Last Error"
 msgstr "שגיאה אחרונה"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:153
+msgid "Last checked: %s"
+msgstr ""
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1085
 msgid "Last member interval"
 msgstr "מרווח חבר אחרון"
@@ -6639,6 +6768,10 @@ msgstr "השהיה"
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:87
 msgid "Latest Handshake"
 msgstr "לחיצת יד אחרונה"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:91
+msgid "Latest stable version"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:678
 msgid "Layer 2"
@@ -6726,10 +6859,6 @@ msgstr ""
 "מכשירים ישנים או בעייתיים עלולים לדרוש מהירויות 802.11b. זה עלול להוריד מאוד "
 "את יעילות האוויר. מומלץ לא לאפשר 802.11b כשאפשר."
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:779
-msgid "Legacy rules detected"
-msgstr "נמצאו כללים ישנים"
-
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5199
 msgid "Legend:"
 msgstr "מקרא:"
@@ -6739,7 +6868,11 @@ msgctxt "footstrap"
 msgid "Light"
 msgstr "בהיר"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:768
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
+msgid "Light mode"
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:799
 msgid "Limit"
 msgstr "מגבלה"
 
@@ -6842,7 +6975,7 @@ msgstr "רשימת קבצי מפתח SSH לאימות"
 msgid "List of domains to allow {rfc_1918_link} responses for."
 msgstr "רשימת דומיינים שמותר להם לקבל תשובות {rfc_1918_link}."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:309
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:317
 msgid "List of upstream NTP server candidates with which to synchronize."
 msgstr "רשימת שרתי NTP חיצוניים לסנכרון."
 
@@ -6900,12 +7033,12 @@ msgstr "הגדרת ListenPort לא תקינה"
 msgid "Listening port for inbound DNS queries."
 msgstr "פורט האזנה לשאילתות DNS נכנסות."
 
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:151
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:167
 #: themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut:45
 msgid "Load"
 msgstr "עומס"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:74
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:115
 msgid "Load Average"
 msgstr "עומס ממוצע"
 
@@ -6929,7 +7062,7 @@ msgstr "טוען נתונים…"
 msgid "Loading directory contents…"
 msgstr "טוען תוכן תיקייה…"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:1956
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:1957
 #: modules/luci-base/ucode/template/view.ut:4
 #: modules/luci-mod-status/ucode/template/admin_status/index.ut:12
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:40
@@ -7016,7 +7149,7 @@ msgstr "כתובת IPv6 מקומית"
 msgid "Local Startup"
 msgstr "הפעלה מקומית"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:72
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:113
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:126
 msgid "Local Time"
 msgstr "שעה מקומית"
@@ -7094,12 +7227,13 @@ msgid "Log facility"
 msgstr "מתקן יומן"
 
 #: modules/luci-base/ucode/template/sysauth.ut:38
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:55
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:36
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:129
 msgid "Log in"
 msgstr "התחבר"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2697
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2698
 msgid "Log in…"
 msgstr "התחבר…"
 
@@ -7148,6 +7282,10 @@ msgstr ""
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/grev6tap.js:62
 msgid "Logical network to which the tunnel will be added (bridged) (optional)."
 msgstr "רשת לוגית שאליה המנהרה תתווסף בגשר (לא חובה)."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
+msgid "Login logo"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1166
 msgid "Loose filtering"
@@ -7272,7 +7410,7 @@ msgstr "MX"
 msgid "Mail"
 msgstr "דואר"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:282
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:283
 msgid ""
 "Make sure to clone the root filesystem using something like the commands "
 "below:"
@@ -7652,7 +7790,7 @@ msgctxt "footstrap"
 msgid "Mode"
 msgstr "מצב"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:67
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:108
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/view/modemmanager/status.js:83
 msgid "Model"
 msgstr "דגם"
@@ -7734,7 +7872,7 @@ msgstr "נקודות עיגון"
 msgid "Mount Points - Mount Entry"
 msgstr "נקודות עיגון - רשומת עיגון"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:318
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:319
 msgid "Mount Points - Swap Entry"
 msgstr "נקודות עיגון - רשומת swap"
 
@@ -7752,7 +7890,7 @@ msgstr "עגן התקנים מחוברים"
 msgid "Mount filesystems not specifically configured"
 msgstr "עגן מערכות קבצים שלא הוגדרו במפורש"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:311
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:312
 msgid "Mount options"
 msgstr "אפשרויות עיגון"
 
@@ -7813,6 +7951,10 @@ msgstr "Multicast ל-unicast"
 msgid "Must be in %s format."
 msgstr "חייב להיות בפורמט %s."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:77
+msgid "Mute background video"
+msgstr ""
+
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:197
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:197
 msgid "My Peer"
@@ -7826,7 +7968,7 @@ msgstr "NAS ID"
 msgid "NAT"
 msgstr "NAT"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:637
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:659
 msgid "NAT action chain \"%h\""
 msgstr "שרשרת פעולת NAT \"%h\""
 
@@ -7851,6 +7993,10 @@ msgstr "NCM"
 msgid "NDP-Proxy slave"
 msgstr "עבד NDP-Proxy"
 
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:76
+msgid "NFtables Firewall"
+msgstr "חומת אש NFtables"
+
 #: protocols/luci-proto-vpnc/htdocs/luci-static/resources/protocol/vpnc.js:72
 msgid "NT Domain"
 msgstr "דומיין NT"
@@ -7863,7 +8009,7 @@ msgstr "NTP"
 msgid "NTP Servers"
 msgstr "שרתי NTP"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:308
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:316
 msgid "NTP server candidates"
 msgstr "שרתי NTP מועמדים"
 
@@ -7914,6 +8060,7 @@ msgstr "שם התקן המנהרה"
 msgid "Names not in {etc_hosts} are answered {not_found}."
 msgstr "לשמות שלא ב-{etc_hosts} התשובה היא {not_found}."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:44
 #: themes/luci-theme-openwrt-2020/ucode/template/themes/openwrt2020/header.ut:37
 #: themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut:41
 msgid "Navigation"
@@ -7960,6 +8107,10 @@ msgstr "רישום ברשת"
 msgid "Network SSID"
 msgstr "SSID של הרשת"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:15
+msgid "Network Speed"
+msgstr "מהירות רשת"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:61
 msgid "Network address"
 msgstr "כתובת רשת"
@@ -7996,7 +8147,7 @@ msgstr "פעילות התקן רשת (kernel: netdev)"
 msgid "Network device is not present"
 msgstr "התקן הרשת לא קיים"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:746
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:768
 msgid "Network device table \"%h\""
 msgstr "טבלת התקן רשת \"%h\""
 
@@ -8100,6 +8251,10 @@ msgstr "אין ממשקי WireGuard מוגדרים."
 msgid "No active leases found"
 msgstr "לא נמצאו הקצאות פעילות"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
+msgid "No active network interfaces"
+msgstr "אין ממשקי רשת פעילים"
+
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:16
 msgid "No allowed mode configuration found."
 msgstr "לא נמצאה הגדרת מצב מותר."
@@ -8193,7 +8348,7 @@ msgstr "אין האצלת קידומת תואמת"
 msgid "No negative cache"
 msgstr "בלי מטמון שלילי"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:795
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:804
 msgid "No nftables ruleset loaded."
 msgstr "לא נטען סט כללי nftables."
 
@@ -8202,6 +8357,7 @@ msgctxt "footstrap"
 msgid "No pages found"
 msgstr "לא נמצאו דפים"
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:70
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:59
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:193
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:70
@@ -8227,7 +8383,11 @@ msgstr "לא נמצאה הגדרת מצב מועדף."
 msgid "No public keys present yet."
 msgstr "עדיין אין מפתחות ציבוריים."
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:714
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:156
+msgid "No release notes were published."
+msgstr ""
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:736
 msgctxt "nft chain is empty"
 msgid "No rules in this chain"
 msgstr "אין כללים בשרשרת הזו"
@@ -8304,9 +8464,9 @@ msgstr "רגיל"
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:257
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:261
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:267
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:256
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:264
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:275
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:316
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:324
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:335
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/routesj.js:159
 msgid "Not"
 msgstr "לא"
@@ -8324,9 +8484,18 @@ msgstr "לא חבר"
 msgid "Not associated"
 msgstr "לא משויך"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:138
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:166
+msgid "Not checked yet."
+msgstr ""
+
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:60
 msgid "Not connected"
 msgstr "לא מחובר"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:186
+msgid "Not enough free space to install the update."
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:54
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:92
@@ -8566,10 +8735,6 @@ msgid ""
 "Only one of the MAC addresses is expected to be in active use on the network "
 "at any given time."
 msgstr "רק אחת מכתובות ה-MAC אמורה להיות בשימוש ברשת בכל רגע."
-
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:784
-msgid "Open iptables rules overview…"
-msgstr "פתח סקירת כללי iptables…"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:470
 msgid "Open list..."
@@ -9007,6 +9172,12 @@ msgstr "תיקיית PIO"
 msgid "PMK R1 Push"
 msgstr "PMK R1 Push"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:104
+msgid ""
+"PNG images, 16–1024 pixels per side, up to 1 MiB. Browser icons must be "
+"square."
+msgstr ""
+
 #: modules/luci-compat/luasrc/model/network/proto_ppp.lua:13
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/ppp.js:43
 msgid "PPP"
@@ -9060,6 +9231,10 @@ msgstr "PXE מעל IPv6"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:546
 msgid "PXE/TFTP"
 msgstr "PXE/TFTP"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:185
+msgid "Package verification failed. Check for updates and try again."
+msgstr ""
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/view/modemmanager/status.js:103
 msgid "Packet Service State"
@@ -9126,6 +9301,8 @@ msgstr "מעבר ישיר (שקף התקן פיזי ל-MAC VLAN יחיד)"
 #: protocols/luci-proto-openfortivpn/htdocs/luci-static/resources/protocol/openfortivpn.js:103
 #: protocols/luci-proto-vpnc/htdocs/luci-static/resources/protocol/vpnc.js:58
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:301
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:27
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:28
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:19
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:78
 msgid "Password"
@@ -9221,7 +9398,11 @@ msgctxt "footstrap"
 msgid "Pattern"
 msgstr "דוגמה"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2745
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
+msgid "Pause background video"
+msgstr ""
+
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2746
 msgid "Paused"
 msgstr "מושהה"
 
@@ -9303,7 +9484,7 @@ msgstr "Perfect Forward Secrecy"
 msgid "Perform outgoing packets serialization (optional)."
 msgstr "בצע סידור חבילות יוצאות (לא חובה)."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:34
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:53
 msgid "Perform reboot"
 msgstr "בצע הפעלה מחדש"
 
@@ -9349,6 +9530,10 @@ msgstr "Ping"
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:64
 msgid "Pkts."
 msgstr "חבילות"
+
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
+msgid "Play background video"
+msgstr ""
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-assets.js:15
 msgctxt "footstrap"
@@ -9406,7 +9591,7 @@ msgstr "מצב PoE"
 msgid "Policy"
 msgstr "מדיניות"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:695
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:717
 msgctxt "Chain hook policy"
 msgid "Policy: <strong>%h</strong> (%h)"
 msgstr "מדיניות: <strong>%h</strong>‏ (%h)"
@@ -9495,7 +9680,12 @@ msgstr "קידומת מואצלת"
 msgid "Prefix suppressor"
 msgstr "מדכא קידומת"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:93
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:177
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:193
+msgid "Preparing the update..."
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:113
 msgid "Present"
 msgstr "קיים"
 
@@ -9544,8 +9734,9 @@ msgstr "מונע מלקוח אלחוטי אחד לדבר עם אחר. משפיע
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:218
 msgid ""
-"Prevents overly broad routes being considered. Setting 16 would consider /"
-"17, /24, /28 or more specific routes yet ignore /16, /8, /0 (default) routes"
+"Prevents overly broad routes being considered. Setting 16 would "
+"consider /17, /24, /28 or more specific routes yet ignore /16, /8, /0 "
+"(default) routes"
 msgstr ""
 "מונע שימוש בנתיבים רחבים מדי. ערך 16 יתחשב ב-/17, /24, /28 או נתיבים מדויקים "
 "יותר, ויתעלם מ-/16, /8, /0 (ברירת מחדל)"
@@ -9612,9 +9803,13 @@ msgid "PrivateKey setting is missing or invalid"
 msgstr "הגדרת PrivateKey חסרה או לא תקינה"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/processes.js:75
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:114
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:130
 msgid "Processes"
 msgstr "תהליכים"
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:122
+msgid "Project Website"
+msgstr "אתר הפרויקט"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:67
 msgid "Prot."
@@ -9636,7 +9831,7 @@ msgstr "פרוטוקול"
 msgid "Provide DHCPv4 services on this interface."
 msgstr "ספק שירותי DHCPv4 בממשק הזה."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:290
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:298
 msgid "Provide NTP server"
 msgstr "ספק שרת NTP"
 
@@ -9650,7 +9845,7 @@ msgstr "ספק שרת DHCPv6 בממשק הזה וענה לבקשות DHCPv6."
 msgid "Provide new network"
 msgstr "ספק רשת חדשה"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:296
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:304
 msgid ""
 "Provide the NTP server to the selected interface or, if unspecified, to all "
 "interfaces"
@@ -9680,6 +9875,7 @@ msgid "Public Key"
 msgstr "מפתח ציבורי"
 
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:235
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-sshkeys.js:47
 msgid "Public key"
 msgstr "מפתח ציבורי"
 
@@ -9876,6 +10072,10 @@ msgstr "בתים גולמיים בקידוד hex. השאר ריק אלא אם ה
 msgid "Read %s to configure the DHCP server."
 msgstr "קרא את %s כדי להגדיר את שרת ה-DHCP."
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:70
+msgid "Read-only"
+msgstr ""
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:70
 msgid "Really delete the following software repository public key?"
 msgstr "למחוק את המפתח הציבורי של מאגר התוכנה הבא?"
@@ -9884,7 +10084,7 @@ msgstr "למחוק את המפתח הציבורי של מאגר התוכנה ה�
 msgid "Really switch protocol?"
 msgstr "להחליף פרוטוקול?"
 
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:139
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:155
 msgid "Realtime Graphs"
 msgstr "גרפים בזמן אמת"
 
@@ -9903,8 +10103,8 @@ msgstr "הפעלה מחדש"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:153
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:162
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:46
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:51
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:65
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:70
 msgid "Rebooting…"
 msgstr "מופעל מחדש…"
 
@@ -9929,6 +10129,7 @@ msgid "Received Data"
 msgstr "נתונים שהתקבלו"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:292
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-overview.js:39
 msgid "Received bytes"
 msgstr "בתים שהתקבלו"
 
@@ -9979,7 +10180,15 @@ msgstr "הפניות"
 msgid "Refresh Channels"
 msgstr "רענן ערוצים"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2739
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:255
+msgid "Refresh interval"
+msgstr "מרווח רענון"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:255
+msgid "Refresh interval in seconds"
+msgstr "מרווח רענון בשניות"
+
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2740
 msgid "Refreshing"
 msgstr "מרענן"
 
@@ -10054,10 +10263,23 @@ msgstr "ממסר מ"
 msgid "Relay to address"
 msgstr "כתובת ממסר אל"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:188
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:251
+msgid "Release information has changed or expired. Check for updates again."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:73
+msgid "Release notes"
+msgstr ""
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:100
 msgctxt "daemon reload action"
 msgid "Reload"
 msgstr "טען מחדש"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:80
+msgid "Reload page"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:61
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:82
@@ -10316,8 +10538,8 @@ msgstr "שמור כתובת IP קבועה למכשיר הזה"
 msgid "Reserved tag"
 msgstr "תגית שמורה"
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3006
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2220
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3011
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2221
 #: modules/luci-compat/luasrc/view/cbi/delegator.htm:17
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:30
 #: modules/luci-compat/luasrc/view/cbi/simpleform.htm:66
@@ -10414,6 +10636,10 @@ msgstr "שחזור"
 msgid "Restore backup"
 msgstr "שחזר גיבוי"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:98
+msgid "Restore default"
+msgstr ""
+
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:369
 msgid ""
 "Retrieve the listener addresses from the Yggdrasil interface configuration."
@@ -10428,7 +10654,7 @@ msgstr "הצג או הסתר סיסמה"
 msgid "Reverse path filter"
 msgstr "מסנן נתיב הפוך"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:271
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:331
 msgid "Reverse sort"
 msgstr "מיון הפוך"
 
@@ -10519,7 +10745,7 @@ msgstr ""
 "תיקיית שורש לקבצים שמוגשים ב-TFTP. <em>הפעל שרת TFTP</em> ו-<em>שורש שרת "
 "TFTP</em> מפעילים את השרת ומגישים קבצים מ-<em>שורש שרת TFTP</em>."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:277
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:278
 msgid "Root preparation"
 msgstr "הכנת שורש"
 
@@ -10536,7 +10762,7 @@ msgstr "עיגול"
 msgid "Route Allowed IPs"
 msgstr "נתב את ה-IP המותרים"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:633
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:655
 msgid "Route action chain \"%h\""
 msgstr "שרשרת פעולות נתיב \"%h\""
 
@@ -10611,20 +10837,20 @@ msgstr "טבלת הניתוב לתעבורה שמתאימה לכלל."
 msgid "Rule"
 msgstr "כלל"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:703
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:725
 msgid "Rule actions"
 msgstr "פעולות כלל"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:557
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:573
 msgctxt "nft comment"
 msgid "Rule comment: %s"
 msgstr "הערת כלל: %s"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:641
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:663
 msgid "Rule container chain \"%h\""
 msgstr "שרשרת כללים \"%h\""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:702
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:724
 msgid "Rule matches"
 msgstr "התאמות כלל"
 
@@ -10639,7 +10865,7 @@ msgid ""
 msgstr ""
 "כללים קובעים באיזו טבלת ניתוב להשתמש, לפי תנאים כמו כתובת מקור או ממשק."
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2382
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2383
 msgid "Runtime error"
 msgstr "שגיאת ריצה"
 
@@ -10719,12 +10945,12 @@ msgstr "פורט SSTP"
 msgid "SSTP Server"
 msgstr "שרת SSTP"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:317
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:318
 msgid "SWAP"
 msgstr "SWAP"
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3912
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2215
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3917
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2216
 #: modules/luci-compat/luasrc/view/cbi/error.htm:17
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:26
 #: modules/luci-compat/luasrc/view/cbi/header.htm:20
@@ -10733,7 +10959,7 @@ msgstr "SWAP"
 msgid "Save"
 msgstr "שמור"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2197
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2198
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5216
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:22
 msgid "Save & Apply"
@@ -10774,6 +11000,10 @@ msgctxt "footstrap"
 msgid "Saving"
 msgstr "שומר"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:140
+msgid "Saving theme mode…"
+msgstr ""
+
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/view/footstrap/appearance.js:403
 msgctxt "footstrap"
 msgid "Scale"
@@ -10797,13 +11027,13 @@ msgid "Scheduling daemon"
 msgstr "שירות תזמון"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:168
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:144
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:194
 msgctxt "scroll to top (the head) of the log file"
 msgid "Scroll to head"
 msgstr "גלול להתחלה"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:158
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:134
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:181
 msgctxt "scroll to bottom (the tail) of the log file"
 msgid "Scroll to tail"
 msgstr "גלול לסוף"
@@ -10840,7 +11070,7 @@ msgstr "מקטע נוסף"
 msgid "Section removed"
 msgstr "מקטע הוסר"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:311
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:312
 msgid "See \"mount\" manpage for details"
 msgstr "ראה את דף העזרה של \"mount\" לפרטים"
 
@@ -10952,7 +11182,7 @@ msgstr "סוג שירות"
 msgid "Services"
 msgstr "שירותים"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2687
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2688
 msgid "Session expired"
 msgstr "פג תוקף ההתחברות"
 
@@ -11158,6 +11388,7 @@ msgstr "דלג"
 msgid "Skip from backup files that are equal to those in /rom"
 msgstr "דלג בגיבוי על קבצים שזהים לאלה שב-/rom"
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:38
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:88
 #: themes/luci-theme-openwrt-2020/ucode/template/themes/openwrt2020/header.ut:33
 #: themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut:37
@@ -11448,8 +11679,8 @@ msgstr "קבע TTL לחבילה העוטפת שונה מברירת המחדל (6
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/grev6tap.js:84
 msgid ""
 "Specify a Traffic Class. Can be <code>inherit</code> (the outer header "
-"inherits the value of the inner header) or an hexadecimal value "
-"<code>00..FF</code> (optional)."
+"inherits the value of the inner header) or an hexadecimal value <code>00.."
+"FF</code> (optional)."
 msgstr ""
 "קבע Traffic Class. אפשר <code>inherit</code> (הכותרת החיצונית יורשת "
 "מהפנימית) או ערך hex <code>00..FF</code> (לא חובה)."
@@ -11611,7 +11842,7 @@ msgstr "עצור WPS"
 msgid "Stop refresh"
 msgstr "עצור רענון"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:38
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:40
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:16
 msgid "Storage"
 msgstr "אחסון"
@@ -11751,7 +11982,7 @@ msgid "Syslog"
 msgstr "Syslog"
 
 #: modules/luci-base/root/usr/share/luci/menu.d/luci-base.json:26
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:29
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:39
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:108
 #: modules/luci-mod-system/root/usr/share/luci/menu.d/luci-mod-system.json:3
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:16
@@ -11760,8 +11991,8 @@ msgstr "מערכת"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:29
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/syslog.js:4
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:84
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:96
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:100
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:112
 msgid "System Log"
 msgstr "לוג מערכת"
 
@@ -11882,7 +12113,7 @@ msgstr "תגיות"
 msgid "Target"
 msgstr "יעד"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:69
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:110
 msgid "Target Platform"
 msgstr "פלטפורמת יעד"
 
@@ -11890,9 +12121,13 @@ msgstr "פלטפורמת יעד"
 msgid "Target network"
 msgstr "רשת יעד"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:60
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:62
 msgid "Temp space"
 msgstr "שטח זמני"
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:129
+msgid "Temperature"
+msgstr "טמפרטורה"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/processes.js:50
 msgid "Terminate"
@@ -12170,7 +12405,7 @@ msgstr ""
 "בהגדרות שעובדות עכשיו."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:260
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:369
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:370
 msgid ""
 "The device file of the memory or partition (<abbr title=\"for example\">e.g."
 "</abbr> <code>/dev/sda1</code>)"
@@ -12269,6 +12504,15 @@ msgstr "שם המארח (לא חובה)."
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:583
 msgid "The hostname of the boot server"
 msgstr "שם המארח של שרת האתחול"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:187
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:252
+msgid "The installed version has changed. Check for updates again."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
+msgid "The installed version is newer than the latest stable release."
+msgstr ""
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:28
 msgid "The interface could not be found"
@@ -12387,7 +12631,7 @@ msgid "The query response interval must be lower than the query interval value"
 msgstr "מרווח התשובה חייב להיות קטן ממרווח השאילתות"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:158
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:42
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:61
 msgid "The reboot command failed with code %d"
 msgstr "פקודת ההפעלה מחדש נכשלה עם קוד %d"
 
@@ -12501,6 +12745,17 @@ msgstr ""
 "לכולן. הגדרות עם תגית קודמות לאלה בלי. עדיין צריך לציין mac, duid או "
 "hostname (אפשר תו כללי)."
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:282
+msgid ""
+"The theme will be updated using the system package manager. Your Argon "
+"settings will be preserved."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:189
+msgid ""
+"The update was interrupted. Check the installed version before trying again."
+msgstr ""
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:120
 msgid ""
 "The uploaded backup archive appears to be valid and contains the files "
@@ -12541,13 +12796,19 @@ msgctxt "footstrap"
 msgid "Theme"
 msgstr "ערכת נושא"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:780
-msgid ""
-"There are legacy iptables rules present on the system. Mixing iptables and "
-"nftables rules is discouraged and may lead to incomplete traffic filtering."
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:46
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:61
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:114
+msgid "Theme mode"
 msgstr ""
-"יש במערכת כללי iptables ישנים. לא מומלץ לערבב iptables ו-nftables, זה עלול "
-"לגרום לסינון חלקי."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:166
+msgid "Theme mode saved."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:330
+msgid "Theme updates"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:300
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:338
@@ -12558,6 +12819,7 @@ msgstr "אין הקצאות פעילות"
 msgid "There are no changes to apply"
 msgstr "אין שינויים להחלה"
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:71
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:60
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:194
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:71
@@ -12840,7 +13102,11 @@ msgstr "ToS"
 msgid "Toggle IPv6 PD via DHCPv6."
 msgstr "הפעל או כבה IPv6 PD דרך DHCPv6."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1841
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:55
+msgid "Toggle navigation"
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1902
 msgid "Tone"
 msgstr "טון"
 
@@ -12854,7 +13120,7 @@ msgctxt "footstrap"
 msgid "Top"
 msgstr "למעלה"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:35
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:36
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:24
 msgid "Total Available"
 msgstr "סה\"כ פנוי"
@@ -12883,11 +13149,11 @@ msgstr "תעבורה"
 msgid "Traffic Class"
 msgstr "Traffic Class"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:629
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:651
 msgid "Traffic filter chain \"%h\""
 msgstr "שרשרת סינון תעבורה \"%h\""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:548
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:564
 msgctxt "nft counter"
 msgid "Traffic matched by rule: %.1000mPackets, %.1024mBytes"
 msgstr "תעבורה שהתאימה לכלל: %.1000mPackets, %.1024mBytes"
@@ -12931,6 +13197,7 @@ msgid "Transmitted Data"
 msgstr "נתונים שנשלחו"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:298
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-overview.js:38
 msgid "Transmitted bytes"
 msgstr "בתים שנשלחו"
 
@@ -12965,6 +13232,10 @@ msgstr "טריגר"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/led-trigger/netdev.js:20
 msgid "Trigger Mode"
 msgstr "מצב טריגר"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:111
+msgid "Try again after %s."
+msgstr ""
 
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/6in4.js:69
 msgid "Tunnel ID"
@@ -13068,9 +13339,19 @@ msgid "UUCP"
 msgstr "UUCP"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:234
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:338
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:339
 msgid "UUID"
 msgstr "UUID"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:109
+msgid ""
+"Unable to check for updates. Check the router's network connection and try "
+"again."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:168
+msgid "Unable to compare this version. View the release for details."
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:16
 #: modules/luci-base/htdocs/luci-static/resources/network.js:17
@@ -13093,8 +13374,13 @@ msgstr "לא ניתן לקבוע את הממשק החיצוני"
 msgid "Unable to dispatch"
 msgstr "לא ניתן לטפל בבקשה"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:110
+msgid ""
+"Unable to load custom branding. Reload this page or reinstall the theme."
+msgstr ""
+
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:130
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:111
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:159
 msgid "Unable to load log data:"
 msgstr "לא ניתן לטעון את נתוני הלוג:"
 
@@ -13107,6 +13393,11 @@ msgstr "לא ניתן לקבל מזהה לקוח"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:200
 msgid "Unable to obtain mount information"
 msgstr "לא ניתן לקבל מידע עיגון"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:228
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:271
+msgid "Unable to read update progress. Reconnecting..."
+msgstr ""
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:310
 msgid "Unable to reset ip6tables counters: %s"
@@ -13136,6 +13427,14 @@ msgstr "לא ניתן להפעיל מחדש את חומת האש: %s"
 msgid "Unable to save contents: %s"
 msgstr "לא ניתן לשמור את התוכן: %s"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:64
+msgid "Unable to save custom branding."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:155
+msgid "Unable to save theme mode. Please try again."
+msgstr ""
+
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:14
 msgid "Unable to set allowed mode list."
 msgstr "לא ניתן להגדיר רשימת מצבים מותרים."
@@ -13143,6 +13442,10 @@ msgstr "לא ניתן להגדיר רשימת מצבים מותרים."
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:17
 msgid "Unable to set preferred mode."
 msgstr "לא ניתן להגדיר מצב מועדף."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:253
+msgid "Unable to start the update. Check for updates and try again."
+msgstr ""
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:29
 msgid "Unable to verify PIN"
@@ -13209,6 +13512,10 @@ msgstr "שגיאה לא ידועה (%s)"
 msgid "Unknown error code"
 msgstr "קוד שגיאה לא ידוע"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:137
+msgid "Unknown version"
+msgstr ""
+
 #: modules/luci-base/htdocs/luci-static/resources/network.js:2097
 #: modules/luci-base/htdocs/luci-static/resources/protocol/none.js:6
 #: modules/luci-compat/luasrc/model/network.lua:965
@@ -13270,13 +13577,35 @@ msgstr "לא מתויג"
 msgid "Untitled peer"
 msgstr "עמית בלי שם"
 
-#: modules/luci-compat/luasrc/view/cbi/tblsection.htm:151
-msgid "Up"
-msgstr "פעיל"
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:281
+msgid "Update Argon to %s?"
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:170
+msgid "Update available."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:181
+msgid "Update installed. Reload the page to use the new version."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:78
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:294
+msgid "Update now"
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5027
 msgid "Upload"
 msgstr "העלה"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:97
+msgid "Upload PNG..."
+msgstr ""
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:33
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
+msgid "Upload Rate (TX)"
+msgstr "קצב העלאה (TX)"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:439
 msgid ""
@@ -13301,6 +13630,10 @@ msgstr "העלה קובץ"
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3423
 msgid "Upload file…"
 msgstr "העלה קובץ…"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:106
+msgid "Upload for both..."
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4973
 msgid "Upload has been cancelled"
@@ -13346,8 +13679,8 @@ msgstr ""
 "בלחיצה על \"המשך\", אפשרויות ifname ישונו והרשת תופעל מחדש כדי להחיל את "
 "ההגדרות."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:94
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:73
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:114
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:114
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:142
 msgid "Uptime"
 msgstr "זמן פעילות"
@@ -13372,7 +13705,7 @@ msgstr "השתמש ב-Carrier"
 msgid "Use DHCP"
 msgstr "השתמש ב-DHCP"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:303
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:311
 msgid "Use DHCP advertised servers"
 msgstr "השתמש בשרתים שמפורסמים ב-DHCP"
 
@@ -13411,6 +13744,10 @@ msgstr "השתמש ב-MTU בממשק המנהרה"
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/map.js:80
 msgid "Use TTL on tunnel interface"
 msgstr "השתמש ב-TTL בממשק המנהרה"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:275
+msgid "Use as docker root directory (/opt)"
+msgstr "השתמש כספריית השורש של docker (/opt)"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:274
 msgid "Use as external overlay (/overlay)"
@@ -13505,7 +13842,7 @@ msgctxt "footstrap"
 msgid "Use the palette's"
 msgstr "השתמש בצבע של הפלטה"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:36
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:35
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:173
 msgid "Used"
 msgstr "בשימוש"
@@ -13548,6 +13885,8 @@ msgstr "מפתח משתמש (PEM)"
 #: protocols/luci-proto-openconnect/htdocs/luci-static/resources/protocol/openconnect.js:143
 #: protocols/luci-proto-openfortivpn/htdocs/luci-static/resources/protocol/openfortivpn.js:101
 #: protocols/luci-proto-vpnc/htdocs/luci-static/resources/protocol/vpnc.js:56
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:22
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:23
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:13
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:72
 msgid "Username"
@@ -13692,13 +14031,17 @@ msgstr "יצרן"
 msgid "Vendor Class to send when requesting DHCP"
 msgstr "Vendor Class שנשלח בבקשת DHCP"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:313
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:329
 msgid "Verdict map: <var>%h</var> is"
 msgstr "מפת החלטות: <var>%h</var> הוא"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:579
 msgid "Verify unsigned domain responses really come from unsigned domains."
 msgstr "וודא שתשובות לא חתומות באמת מגיעות מדומיינים לא חתומים."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:179
+msgid "Verifying the package..."
+msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:198
 msgid "Verifying the uploaded image file."
@@ -13717,6 +14060,10 @@ msgstr "דרך"
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:241
 msgid "Via shall be specified when %s is a multicast address"
 msgstr "צריך לציין \"דרך\" כש-%s היא כתובת multicast"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:75
+msgid "View release"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:457
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1707
@@ -13784,7 +14131,7 @@ msgstr ""
 msgid "WPS status"
 msgstr "מצב WPS"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:47
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:66
 msgid "Waiting for device..."
 msgstr "מחכה למכשיר..."
 
@@ -13943,7 +14290,7 @@ msgstr "עמית ה-WireGuard כבוי"
 #: modules/luci-mod-network/root/usr/share/luci/menu.d/luci-mod-network.json:17
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:11
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:341
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:169
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:185
 msgid "Wireless"
 msgstr "אלחוט"
 
@@ -14040,6 +14387,7 @@ msgstr "אפשר להוסיף כמה רשומות לאותו דומיין."
 msgid "You may add multiple unique Relay To on the same Listen addr."
 msgstr "אפשר להוסיף כמה יעדי ממסר שונים לאותה כתובת האזנה."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:81
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:80
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:212
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:91
@@ -14052,6 +14400,10 @@ msgstr "אתה חייב להפעיל את JavaScript בדפדפן שלך; אחר
 msgctxt "footstrap"
 msgid "Your own surface colours on the Colours tab override the palette."
 msgstr "צבעי המשטחים שלך בלשונית הצבעים דורסים את הפלטה."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
+msgid "Your theme is up to date."
+msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:215
 msgid "ZRam Compression Algorithm"
@@ -14077,11 +14429,11 @@ msgstr ""
 "_service: _sip, _ldap, _imap, _stun, _xmpp-client, … . (הערה: _http אפשרי, "
 "אבל אף דפדפן לא תומך ברשומות SRV.)"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:268
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:328
 msgid "and above"
 msgstr "ומעלה"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:260
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:320
 msgid "and:"
 msgstr "וגם:"
 
@@ -14136,7 +14488,7 @@ msgstr "נגזר אוטומטית מה-SSID"
 msgid "baseT"
 msgstr "baseT"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:258
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:318
 msgid "between:"
 msgstr "בין:"
 
@@ -14345,7 +14697,7 @@ msgid "in the sidebar"
 msgstr "בסרגל הצד"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:269
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:277
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:337
 msgid "including:"
 msgstr "כולל:"
 
@@ -14497,7 +14849,7 @@ msgstr "על הרקע"
 msgid "open network"
 msgstr "רשת פתוחה"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:345
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:361
 msgid "or"
 msgstr "או"
 
@@ -14655,7 +15007,7 @@ msgstr "ערך יחודי"
 msgid "unknown"
 msgstr "לא ידוע"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:35
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:47
 msgid "unknown version"
 msgstr "גרסה לא ידועה"
 
@@ -14950,3 +15302,23 @@ msgstr "{example_nx} מחזירה {nxdomain}."
 #: modules/luci-compat/luasrc/view/cbi/delegator.htm:20
 msgid "« Back"
 msgstr "<< אחורה"
+
+#~ msgid "Down"
+#~ msgstr "למטה"
+
+#~ msgid "Legacy rules detected"
+#~ msgstr "נמצאו כללים ישנים"
+
+#~ msgid "Open iptables rules overview…"
+#~ msgstr "פתח סקירת כללי iptables…"
+
+#~ msgid ""
+#~ "There are legacy iptables rules present on the system. Mixing iptables "
+#~ "and nftables rules is discouraged and may lead to incomplete traffic "
+#~ "filtering."
+#~ msgstr ""
+#~ "יש במערכת כללי iptables ישנים. לא מומלץ לערבב iptables ו-nftables, זה "
+#~ "עלול לגרום לסינון חלקי."
+
+#~ msgid "Up"
+#~ msgstr "פעיל"

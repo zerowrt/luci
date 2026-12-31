@@ -246,7 +246,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:533
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:765
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:813
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:863
 msgid "Changes on this tab needs an adblock service restart to take effect."
 msgstr ""
 "Ní mór an tseirbhís blocála fógraí a atosú le go dtiocfaidh athruithe ar an "
@@ -497,14 +496,6 @@ msgstr "Cumasaigh Cuardach Sábháilte"
 msgid "Enable Unfiltered DNS Routing"
 msgstr "Cumasaigh Ródáil DNS Neamhscagtha"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid ""
-"Enable a GeoIP map that shows the geographical location of the blocked "
-"domains."
-msgstr ""
-"Cumasaigh léarscáil GeoIP a thaispeánann suíomh geografach na bhfearann atá "
-"blocáilte."
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:417
 msgid "Enable the adblock service."
 msgstr "Cumasaigh an tseirbhís adblock."
@@ -710,10 +701,6 @@ msgstr ""
 msgid "General Settings"
 msgstr "Socruithe Ginearálta"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid "GeoIP Map"
-msgstr "Léarscáil GeoIP"
-
 #: applications/luci-app-adblock/root/usr/share/rpcd/acl.d/luci-app-adblock.json:3
 msgid "Grant access to LuCI app adblock"
 msgstr "Rochtain a dheonú ar adblock app LuCi"
@@ -770,10 +757,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:231
 msgid "Invalid characters"
 msgstr "Carachtair neamhbhailí"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:848
-msgid "Invalid characters in the tcpdump filter expression!"
-msgstr "Carachtair neamhbhailí san abairt scagaire tcpdump!"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:43
 msgid "Invalid feed entry: %s"
@@ -977,10 +960,6 @@ msgstr ""
 msgid "Profile used by 'msmtp' for adblock notification E-Mails."
 msgstr "Próifíl a úsáideann 'msmtp' le haghaidh ríomhphoist fógra adblock."
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "Ní thacaítear le formáid an phrótacail/URL"
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:711
 msgid "QRCode for Remote Access"
 msgstr "Cód QRC le haghaidh Rochtain Chianda"
@@ -1054,14 +1033,6 @@ msgstr "Tuairiscigh comhaireamh píosa a úsáideann tcpdump."
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:828
 msgid "Report chunk size used by tcpdump in MByte."
 msgstr "Tuairiscigh méid an phíosa a úsáideann tcpdump i MByte."
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve IPs"
-msgstr "Réiteach IPanna"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
-msgstr "Réiteach seoltaí IP a thuairisciú trí chuardaigh DNS (PTR) a úsáid."
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:138
 msgid "Result"
@@ -1442,3 +1413,25 @@ msgstr "smartdns"
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:769
 msgid "unbound"
 msgstr "neamhshrianta"
+
+#~ msgid ""
+#~ "Enable a GeoIP map that shows the geographical location of the blocked "
+#~ "domains."
+#~ msgstr ""
+#~ "Cumasaigh léarscáil GeoIP a thaispeánann suíomh geografach na bhfearann "
+#~ "atá blocáilte."
+
+#~ msgid "GeoIP Map"
+#~ msgstr "Léarscáil GeoIP"
+
+#~ msgid "Invalid characters in the tcpdump filter expression!"
+#~ msgstr "Carachtair neamhbhailí san abairt scagaire tcpdump!"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "Ní thacaítear le formáid an phrótacail/URL"
+
+#~ msgid "Resolve IPs"
+#~ msgstr "Réiteach IPanna"
+
+#~ msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
+#~ msgstr "Réiteach seoltaí IP a thuairisciú trí chuardaigh DNS (PTR) a úsáid."

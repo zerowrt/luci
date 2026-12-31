@@ -94,11 +94,11 @@ msgstr ""
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:118
 msgid "Crypto Proposal"
-msgstr ""
+msgstr "Proposta de criptografia"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:315
 msgid "Crypto Proposal (Phase 2)"
-msgstr ""
+msgstr "Proposta de criptografia (Fase 2)"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:346
 msgid "DPD Action"
@@ -114,11 +114,11 @@ msgstr "Daemon"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/status.js:15
 msgid "Day"
-msgstr ""
+msgstr "Dia"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/status.js:15
 msgid "Days"
-msgstr ""
+msgstr "Dias"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:78
 msgid "Debug Level"
@@ -135,11 +135,11 @@ msgstr ""
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/status.js:164
 msgid "Details"
-msgstr ""
+msgstr "Detalhes"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:412
 msgid "Diffie-Hellman Group"
-msgstr ""
+msgstr "Grupo Diffie-Hellman"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:356
 msgid "Duration of the CHILD_SA before rekeying"
@@ -147,15 +147,15 @@ msgstr ""
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:392
 msgid "ESP Proposal"
-msgstr ""
+msgstr "Proposta de ESP"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:366
 msgid "Enable Hardware offload"
-msgstr ""
+msgstr "Habilitar descarregamento de hardware"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:361
 msgid "Enable ipcomp compression"
-msgstr ""
+msgstr "Habilitar compressão IPComp"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:94
 msgid "Enabled"
@@ -164,15 +164,15 @@ msgstr "Ativado"
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/status.js:121
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:396
 msgid "Encryption Algorithm"
-msgstr ""
+msgstr "Algoritmo de criptografia"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/status.js:122
 msgid "Encryption Keysize"
-msgstr ""
+msgstr "Tamanho da chave de criptografia"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:386
 msgid "Encryption Proposals"
-msgstr ""
+msgstr "Propostas de criptografia"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/status.js:162
 msgid "Established for"
@@ -201,11 +201,11 @@ msgstr ""
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:365
 msgid "H/W Offload"
-msgstr ""
+msgstr "Descarregamento H/W"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/status.js:105
 msgid "Half-Open IKE_SAs"
-msgstr ""
+msgstr "IKE_SAs semiabertos"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:403
 msgid "Hash Algorithm"
@@ -213,15 +213,15 @@ msgstr ""
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/status.js:16
 msgid "Hour"
-msgstr ""
+msgstr "Hora"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/status.js:16
 msgid "Hours"
-msgstr ""
+msgstr "Horas"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:207
 msgid "IKE Fragmentation"
-msgstr ""
+msgstr "Fragmentação IKE"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/status.js:161
 msgid "IKE Version"
@@ -229,12 +229,14 @@ msgstr ""
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:159
 msgid "IKE authentication (phase 1)"
-msgstr ""
+msgstr "Autenticação IKE (fase 1)"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:234
 msgid ""
 "IKEv2 interval to refresh keying material; also used to compute lifetime"
 msgstr ""
+"Intervalo do IKEv2 para renovar o material de chaves; também utilizado para "
+"calcular o tempo de vida"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:99
 msgid "IP address or FQDN name of the tunnel remote endpoint"
@@ -246,15 +248,15 @@ msgstr ""
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:360
 msgid "IPComp"
-msgstr ""
+msgstr "IPComp"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:228
 msgid "Inactivity"
-msgstr ""
+msgstr "Inatividade"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/status.js:126
 msgid "Install Time"
-msgstr ""
+msgstr "Tempo de instalação"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:71
 msgid "Interfaces that accept VPN traffic"
@@ -262,23 +264,23 @@ msgstr ""
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:229
 msgid "Interval before closing an inactive CHILD_SA"
-msgstr ""
+msgstr "Intervalo antes de fechar uma CHILD_SA inativa"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:223
 msgid "Interval to check liveness of a peer"
-msgstr ""
+msgstr "Intervalo para verificar a disponibilidade de um par"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:243
 msgid "Keyexchange"
-msgstr ""
+msgstr "Troca de chaves"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:216
 msgid "Keying Retries"
-msgstr ""
+msgstr "Tentativas de geração de chaves"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/status.js:125
 msgid "Life Time"
-msgstr ""
+msgstr "Limite de tempo"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:341
 msgid "Lifetime"
@@ -287,20 +289,23 @@ msgstr ""
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:239
 msgid "Limit on time to complete rekeying/reauthentication"
 msgstr ""
+"Limite de tempo para concluir a reconfiguração de chaves/reautenticação"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:316
 msgid ""
 "List of ESP (phase two) proposals. Only Proposals with checked ESP flag are "
 "selectable"
 msgstr ""
+"Lista de propostas do ESP (fase dois). Apenas propostas com a sinalização "
+"ESP marcada podem ser selecionadas."
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:119
 msgid "List of IKE (phase 1) proposals to use for authentication"
-msgstr ""
+msgstr "Lista de propostas IKE (fase 1) a serem utilizadas para autenticação"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:70
 msgid "Listening Interfaces"
-msgstr ""
+msgstr "Interfaces de escuta"
 
 #: applications/luci-app-strongswan-swanctl/htdocs/luci-static/resources/view/strongswan-swanctl/swanctl.js:184
 msgid "Local Certificate"

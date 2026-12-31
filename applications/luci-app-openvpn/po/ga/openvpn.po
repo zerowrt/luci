@@ -80,7 +80,7 @@ msgstr "Fíordheimhniú ag úsáid ainm úsáideora/pasfhocal"
 msgid "Automatically redirect default route"
 msgstr "Bealach réamhshocraithe a athre"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:11
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:12
 msgid "Below is a list of configured OpenVPN instances and their current state"
 msgstr "Seo thíos liosta de na cásanna cumraithe OpenVPN agus a staid reatha"
 
@@ -262,7 +262,7 @@ msgstr "Cumasaigh ilroinnt inmheánach datagram"
 msgid "Enable management interface on <em>IP</em> <em>port</em>"
 msgstr "Cumasaigh comhéadan bainistíochta ar <em>IP</em> <em>port</em>"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:105
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:106
 msgid "Enabled"
 msgstr "Cumasaithe"
 
@@ -386,7 +386,7 @@ msgstr "Mód mór"
 msgid "Maximum number of queued TCP output packets"
 msgstr "Líon uasta na bpacáid aschuir TCP scuainte"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:17
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:18
 msgid "Name"
 msgstr ""
 
@@ -419,7 +419,7 @@ msgstr "Ní phróiseálann ama ping ach má tá bealaí ann"
 msgid "OpenVPN"
 msgstr "OpenVPN"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:11
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:12
 msgid "OpenVPN instances"
 msgstr "Cásanna OpenVPN"
 
@@ -440,6 +440,10 @@ msgstr "Comhad PKCS #12 ina bhfuil eochracha"
 msgid "Pass environment variables to script"
 msgstr "Pas athróga timpeallachta chuig script"
 
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:25
+msgid "Permission denied"
+msgstr "Cead diúltaithe"
+
 #: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-advanced.lua:651
 msgid "Persist replay-protection state"
 msgstr "Stát cosanta athsheolta leanúnach"
@@ -452,7 +456,7 @@ msgstr "leanún/gan leanúint ifconfig-pool"
 msgid "Ping remote every n seconds over TCP/UDP port"
 msgstr "Ping iargúlta gach n soicind thar chalafort TCP/UDP"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:24
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:28
 msgid "Please edit this file directly in a terminal session."
 msgstr "Cuir an comhad seo in eagar go díreach i seisiún críochfoirt."
 
@@ -468,11 +472,11 @@ msgstr "Roghnaigh teimpléad bailí VPN le do thoil!"
 msgid "Policy level over usage of external programs and scripts"
 msgstr "Leibhéal beartais maidir le húsáid cláir agus scripteanna seachtracha"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:142
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:143
 msgid "Port"
 msgstr "Port"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:157
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:158
 msgid "Protocol"
 msgstr "Prótacal"
 
@@ -576,17 +580,17 @@ msgstr "Rith script cmd ar dhícheangal cliant"
 msgid "Run up/down scripts for all restarts"
 msgstr "Rith scripteanna suas/síos le haghaidh gach atosú"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:33
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:41
 msgid "Save"
 msgstr "Sábháil"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:57
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:65
 msgid ""
 "Section to add an optional 'auth-user-pass' file with your credentials (%s)"
 msgstr ""
 "Rannóg chun comhad roghnach 'auth-user-pass' a chur le do dhintiúir (%s)"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:36
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:44
 msgid "Section to modify the OVPN config file (%s)"
 msgstr "Rannóg chun an comhad cumraithe OVPN a mhodhnú (%s)"
 
@@ -705,11 +709,11 @@ msgstr "Sonraigh an gceanglaítear ar an gcliant deimhniú bailí a sholáthar"
 msgid "Start OpenVPN in a hibernating state"
 msgstr "Cuir tús le OpenVPN i stát geimhneacháin"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:118
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:119
 msgid "Start/Stop"
 msgstr "Tos/Stop"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:107
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:108
 msgid "Started"
 msgstr "Thosaigh"
 
@@ -776,7 +780,7 @@ msgstr "An príomhthreo do roghanna 'tls-auth' agus 'rúnda'"
 msgid "The lowest supported TLS version"
 msgstr "An leagan TLS is ísle le tacaíocht"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:23
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:27
 msgid ""
 "The size of the OVPN config file (%s) is too large for online editing in "
 "LuCI (&ge; 100 KB)."
@@ -841,8 +845,8 @@ msgstr "Scríobh logáil chuig an gcomhad"
 msgid "Write status to file every n seconds"
 msgstr "Scríobh stádas chun comhad a dhéanamh gach n soicind"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:113
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:115
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:114
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:116
 msgid "no"
 msgstr "níl"
 
@@ -854,6 +858,6 @@ msgstr "feiste tiúna/sconna"
 msgid "tun/tap inactivity timeout"
 msgstr "ama neamhghníomhaíochta tun/tap"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:112
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:113
 msgid "yes (%i)"
 msgstr "sea (%i)"

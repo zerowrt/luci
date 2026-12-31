@@ -75,7 +75,7 @@ msgstr "பயனர்பெயர்/கடவுச்சொல்லைப�
 msgid "Automatically redirect default route"
 msgstr "இயல்புநிலை வழியை தானாக திருப்பி விடுங்கள்"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:11
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:12
 msgid "Below is a list of configured OpenVPN instances and their current state"
 msgstr ""
 "கட்டமைக்கப்பட்ட OpenVPN நிகழ்வுகளின் பட்டியல் மற்றும் அவற்றின் தற்போதைய நிலை கீழே உள்ளது"
@@ -257,7 +257,7 @@ msgstr "உள் டேட்டாகிராம் துண்டு து
 msgid "Enable management interface on <em>IP</em> <em>port</em>"
 msgstr "<em> ஐபி </em> <em> துறைமுகம் </em> இல் மேலாண்மை இடைமுகத்தை இயக்கவும்"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:105
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:106
 msgid "Enabled"
 msgstr "இயக்கப்பட்டது"
 
@@ -381,7 +381,7 @@ msgstr "பெரிய முறை"
 msgid "Maximum number of queued TCP output packets"
 msgstr "வரிசைப்படுத்தப்பட்ட TCP வெளியீட்டு பாக்கெட்டுகளின் அதிகபட்ச எண்ணிக்கை"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:17
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:18
 msgid "Name"
 msgstr ""
 
@@ -414,7 +414,7 @@ msgstr "வழிகள் இருந்தால் மட்டுமே ப
 msgid "OpenVPN"
 msgstr "OpenVpn"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:11
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:12
 msgid "OpenVPN instances"
 msgstr "OpenVPN நிகழ்வுகள்"
 
@@ -435,6 +435,10 @@ msgstr "விசைகள் கொண்ட பி.கே.சி.எச்#12 
 msgid "Pass environment variables to script"
 msgstr "சுற்றுச்சூழல் மாறிகள் ச்கிரிப்டுக்கு அனுப்பவும்"
 
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:25
+msgid "Permission denied"
+msgstr "இசைவு மறுக்கப்பட்டது"
+
 #: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-advanced.lua:651
 msgid "Persist replay-protection state"
 msgstr "மறுபதிப்பு-பாதுகாப்பு நிலை"
@@ -447,7 +451,7 @@ msgstr "தொடர்ந்து/சிக்கல் ifconfig பூல்"
 msgid "Ping remote every n seconds over TCP/UDP port"
 msgstr "TCP/UDP போர்ட்டுக்கு மேல் ஒவ்வொரு n விநாடிகளிலும் தொலை"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:24
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:28
 msgid "Please edit this file directly in a terminal session."
 msgstr "இந்த கோப்பை நேரடியாக ஒரு முனைய அமர்வில் திருத்தவும்."
 
@@ -463,11 +467,11 @@ msgstr "செல்லுபடியாகும் VPN வார்ப்ப�
 msgid "Policy level over usage of external programs and scripts"
 msgstr "வெளிப்புற திட்டங்கள் மற்றும் ச்கிரிப்ட்களின் பயன்பாடு குறித்த கொள்கை நிலை"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:142
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:143
 msgid "Port"
 msgstr "துறைமுகம்"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:157
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:158
 msgid "Protocol"
 msgstr "நெறிமுறை"
 
@@ -569,16 +573,16 @@ msgstr "கிளையன்ட் துண்டிப்பில் ச்�
 msgid "Run up/down scripts for all restarts"
 msgstr "அனைத்து மறுதொடக்கங்களுக்கும் மேலே/கீழ் ச்கிரிப்ட்களை இயக்கவும்"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:33
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:41
 msgid "Save"
 msgstr "சேமி"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:57
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:65
 msgid ""
 "Section to add an optional 'auth-user-pass' file with your credentials (%s)"
 msgstr "உங்கள் சான்றுகளுடன் (%s) விருப்பமான 'அங்கீகார-பயனர்-பாச்' கோப்பைச் சேர்க்க பிரிவு"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:36
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:44
 msgid "Section to modify the OVPN config file (%s)"
 msgstr "OVPN கட்டமைப்பு கோப்பை (%s) மாற்றுவதற்கான பிரிவு"
 
@@ -697,11 +701,11 @@ msgstr "சரியான சான்றிதழை வழங்க வாட
 msgid "Start OpenVPN in a hibernating state"
 msgstr "ஒரு உறக்கநிலை நிலையில் OpenVPN ஐத் தொடங்கவும்"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:118
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:119
 msgid "Start/Stop"
 msgstr "தொடக்க/நிறுத்து"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:107
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:108
 msgid "Started"
 msgstr "தொடங்கியது"
 
@@ -768,7 +772,7 @@ msgstr "'TLS-Auth' மற்றும் 'ரகசிய' விருப்ப
 msgid "The lowest supported TLS version"
 msgstr "மிகக் குறைந்த உதவி டி.எல்.எச் பதிப்பு"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:23
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:27
 msgid ""
 "The size of the OVPN config file (%s) is too large for online editing in "
 "LuCI (&ge; 100 KB)."
@@ -833,8 +837,8 @@ msgstr "கோப்புக்கு பதிவு எழுதுங்க�
 msgid "Write status to file every n seconds"
 msgstr "ஒவ்வொரு n விநாடிகளிலும் தாக்கல் செய்ய நிலையை எழுதுங்கள்"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:113
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:115
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:114
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:116
 msgid "no"
 msgstr "இல்லை"
 
@@ -846,6 +850,6 @@ msgstr "டன்/தட்டவும்"
 msgid "tun/tap inactivity timeout"
 msgstr "செயலற்ற நேரம் முடிந்தது"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:112
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:113
 msgid "yes (%i)"
 msgstr "ஆம் (%i)"

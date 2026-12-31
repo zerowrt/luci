@@ -28,11 +28,11 @@ msgstr ""
 msgid "Allow the user to provide additional command line arguments"
 msgstr "Cho phép người dùng cung cấp đối số dòng lệnh bổ sung"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:145
+#: applications/luci-app-commands/ucode/template/commands.ut:162
 msgid "Arguments:"
 msgstr "Đối số:"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:163
+#: applications/luci-app-commands/ucode/template/commands.ut:180
 msgid "Collecting data..."
 msgstr "Đang lấy dữ liệu..."
 
@@ -52,7 +52,7 @@ msgstr "Lệnh thoát với mã trạng thái %d"
 msgid "Command line to execute"
 msgstr "Dòng lệnh để thực thi"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:143
+#: applications/luci-app-commands/ucode/template/commands.ut:160
 msgid "Command:"
 msgstr "Lệnh:"
 
@@ -62,7 +62,7 @@ msgstr "Cấu hình"
 
 #: applications/luci-app-commands/htdocs/luci-static/resources/view/commands.js:10
 #: applications/luci-app-commands/root/usr/share/luci/menu.d/luci-app-commands.json:3
-#: applications/luci-app-commands/ucode/template/commands.ut:126
+#: applications/luci-app-commands/ucode/template/commands.ut:143
 msgid "Custom Commands"
 msgstr "Lệnh Tùy chỉnh"
 
@@ -78,7 +78,7 @@ msgstr "Màn hình chính"
 msgid "Description"
 msgstr "Mô tả"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:149
+#: applications/luci-app-commands/ucode/template/commands.ut:166
 msgid "Download"
 msgstr "Tải xuống"
 
@@ -86,7 +86,7 @@ msgstr "Tải xuống"
 msgid "Grant UCI access for luci-app-commands"
 msgstr "Cấp quyền truy cập UCI cho luci-app-commands"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:151
+#: applications/luci-app-commands/ucode/template/commands.ut:168
 msgid "Link"
 msgstr "Liên kết"
 
@@ -98,7 +98,7 @@ msgstr "Đang tải"
 msgid "Public access"
 msgstr "Truy cập công khai"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:148
+#: applications/luci-app-commands/ucode/template/commands.ut:165
 msgid "Run"
 msgstr "Chạy"
 
@@ -118,6 +118,6 @@ msgstr ""
 "Trang này cho phép bạn cấu hình các lệnh shell tùy chỉnh có thể được gọi một "
 "cách dễ dàng từ giao diện web."
 
-#: applications/luci-app-commands/ucode/template/commands.ut:133
+#: applications/luci-app-commands/ucode/template/commands.ut:150
 msgid "This section contains no values yet"
 msgstr "Phần này chưa chứa giá trị nào"

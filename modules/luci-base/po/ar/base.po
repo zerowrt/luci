@@ -15,7 +15,7 @@ msgstr ""
 msgid "!known (not known)"
 msgstr "!معروف (غير معروف)"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:750
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:772
 msgctxt "Yet unknown nftables table family (\"family\" table \"name\")"
 msgid "\"%h\" table \"%h\""
 msgstr "\"%h\" جدول \"%h\""
@@ -157,12 +157,12 @@ msgid "-- custom --"
 msgstr "-- إعداد--"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:250
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:356
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:357
 msgid "-- match by label --"
 msgstr "-- تطابق حسب التسمية --"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:236
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:340
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:341
 msgid "-- match by uuid --"
 msgstr "-- تطابق uuid --"
 
@@ -206,7 +206,7 @@ msgstr "1"
 msgid "1 Minute Load:"
 msgstr "تحميل 1 دقيقة :"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:386
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:402
 msgctxt "nft amount of flags"
 msgid "1 flag"
 msgid_plural "%d flags"
@@ -682,7 +682,7 @@ msgstr ""
 msgid "A directory with the same name already exists."
 msgstr "يوجد دليل بنفس الاسم."
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2689
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2690
 msgid "A new login is required since the authentication session expired."
 msgstr "يجب الدخول مجدداً لئن صلاحية جلسة قد انتهت."
 
@@ -816,7 +816,7 @@ msgstr ""
 msgid "ARP retry threshold"
 msgstr "إعادة محاولة ARP"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:738
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:760
 msgid "ARP traffic table \"%h\""
 msgstr "جدول حركة مرور ARP \"٪ h \""
 
@@ -1498,12 +1498,16 @@ msgstr "mount مجهول"
 msgid "Anonymous Swap"
 msgstr "swap مجهول"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:62
+msgid "Another update is running. Please try again."
+msgstr "يوجد تحديث آخر قيد التنفيذ. يرجى المحاولة لاحقًا."
+
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:33
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:61
 msgid "Any"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:619
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:641
 msgctxt "nft match any traffic"
 msgid "Any packet"
 msgstr "أي حزمة"
@@ -1531,7 +1535,7 @@ msgstr "فشل تطبيق الطلب بالحالة <code> h% </code>"
 msgid "Apply these DHCP Options"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2198
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2199
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5217
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5348
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5489
@@ -1543,9 +1547,13 @@ msgid "Applying configuration changes… %ds"
 msgstr "جاري تطبيق تغييرات التكوين ... %ds"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:875
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:68
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:109
 msgid "Architecture"
 msgstr "المعمارية"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:35
+msgid "Are you sure you want to reboot the system?"
+msgstr "هل أنت متأكد أنك تريد إعادة تشغيل النظام؟"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:147
 msgid "Arp-scan"
@@ -1683,6 +1691,12 @@ msgid ""
 "DFS channels, no channel is found then."
 msgstr ""
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:82
+msgid ""
+"Automatic installation is unavailable. Download the package to update "
+"manually."
+msgstr "التثبيت التلقائي غير متاح. نزّل الحزمة للتحديث يدوياً."
+
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:97
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:97
 msgid ""
@@ -1807,7 +1821,7 @@ msgstr "نِطاق"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:730
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/bandwidth.js:311
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:160
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:176
 msgid "Bandwidth"
 msgstr "عرض النطاق الترددي"
 
@@ -1877,7 +1891,7 @@ msgstr ""
 msgid "Better"
 msgstr ""
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:295
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:303
 msgid "Bind NTP server"
 msgstr "خادم بروتوكول ضبط الوقت العالمي"
 
@@ -1989,7 +2003,7 @@ msgstr "خيارات خاصة بمنفذ الجسر"
 msgid "Bridge ports"
 msgstr "منافذ الجسر"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:742
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:764
 msgid "Bridge traffic table \"%h\""
 msgstr "جدول حركة مرور الجسر \"%h\""
 
@@ -2013,6 +2027,10 @@ msgstr "ارفع واجهة الجسر حتى لو لم يتم توصيل أي �
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1110
 msgid "Broadcast"
 msgstr "بث"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
+msgid "Browser icon"
+msgstr "أيقونة المتصفح"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3442
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4966
@@ -2056,6 +2074,7 @@ msgstr "CNAME"
 msgid "CNAME or fqdn"
 msgstr "CNAME أو fqdn"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:120
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/processes.js:68
 msgid "CPU usage (%)"
 msgstr "استخدام المعالج (٪)"
@@ -2072,6 +2091,11 @@ msgstr ""
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:25
 msgid "Cached"
 msgstr "مخبأ"
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
+msgid "Calculating..."
+msgstr "جارٍ الحساب..."
 
 #: modules/luci-compat/luasrc/model/network/proto_modemmanager.lua:53
 #: modules/luci-compat/luasrc/model/network/proto_qmi.lua:53
@@ -2101,9 +2125,11 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2562
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:128
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:297
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:50
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:73
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:209
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:457
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:288
 msgid "Cancel"
 msgstr "إلغاء"
 
@@ -2111,32 +2137,32 @@ msgstr "إلغاء"
 msgid "Cannot parse configuration: %s"
 msgstr "لا يمكن تحليل التكوين: %s"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:669
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:691
 msgctxt "Chain hook: forward"
 msgid "Capture incoming packets addressed to other hosts"
 msgstr "التقاط الحزم الواردة الموجهة إلى المضيفين الآخرين"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:661
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:683
 msgctxt "Chain hook: prerouting"
 msgid "Capture incoming packets before any routing decision"
 msgstr "التقاط الحزم الواردة قبل أي قرار توجيه"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:665
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:687
 msgctxt "Chain hook: input"
 msgid "Capture incoming packets routed to the local system"
 msgstr "التقاط الحزم الواردة الموجهة إلى النظام المحلي"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:677
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:699
 msgctxt "Chain hook: postrouting"
 msgid "Capture outgoing packets after any routing decision"
 msgstr "التقاط الحزم الصادرة بعد أي قرار توجيه"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:673
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:695
 msgctxt "Chain hook: output"
 msgid "Capture outgoing packets originating from the local system"
 msgstr "التقاط الحزم الصادرة المرحلة من النظام المحلي"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:657
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:679
 msgctxt "Chain hook: ingress"
 msgid "Capture packets directly after the NIC received them"
 msgstr "التقاط الحزم مباشرة بعد استلام NIC لها"
@@ -2230,7 +2256,7 @@ msgstr ""
 msgid "Chain"
 msgstr "سلسلة"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:681
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:703
 msgctxt "Yet unknown nftables chain hook"
 msgid "Chain hook \"%h\""
 msgstr "خطاف السلسلة \"% h \""
@@ -2238,6 +2264,10 @@ msgstr "خطاف السلسلة \"% h \""
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5197
 msgid "Changes"
 msgstr "التغييرات"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:107
+msgid "Changes apply immediately. Reload open pages to update their icons."
+msgstr "تُطبق التغييرات فورًا. أعد تحميل الصفحات المفتوحة لتحديث أيقوناتها."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5476
 msgid ""
@@ -2252,7 +2282,7 @@ msgstr "تم التراجع عن التغييرات."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:46
 msgid "Changes the administrator password for accessing the device"
-msgstr "يغير كلمة مرور المسؤول للوصول إلى الجهاز"
+msgstr "يغيّر كلمة مرور المسؤول للوصول إلى الجهاز"
 
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:190
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:136
@@ -2265,7 +2295,7 @@ msgid "Channel"
 msgstr "القناة"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:428
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:126
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:142
 msgid "Channel Analysis"
 msgstr "تحليل القناة"
 
@@ -2277,6 +2307,11 @@ msgstr "عرض القناة"
 msgid "Check filesystems before mount"
 msgstr "افحص أنظمة الملفات قبل التحميل"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:77
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
+msgid "Check for updates"
+msgstr "التحقق من وجود تحديثات"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2522
 msgid "Check this option to delete the existing networks from this radio."
 msgstr "حدد هذا الخيار لحذف الشبكات الموجودة من هذا الراديو."
@@ -2284,6 +2319,11 @@ msgstr "حدد هذا الخيار لحذف الشبكات الموجودة من
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:110
 msgid "Checking archive…"
 msgstr "جارٍ التحقق من الأرشيف …"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:162
+msgid "Checking for updates..."
+msgstr "جارٍ التحقق من وجود تحديثات..."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:195
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:197
@@ -2377,6 +2417,7 @@ msgstr ""
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5214
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:173
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:179
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:47
 msgid "Close"
 msgstr "خروج"
 
@@ -2561,7 +2602,15 @@ msgstr "تكوين وضع تشغيل خدمة وكيل NDP على هذه الو�
 msgid "Configure…"
 msgstr "تكوين…"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:173
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:43
+msgid "Confirm"
+msgstr "تأكيد"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:34
+msgid "Confirm Reboot"
+msgstr "تأكيد إعادة التشغيل"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:193
 msgid "Confirm disconnect"
 msgstr "تأكيد قطع الاتصال"
 
@@ -2600,7 +2649,7 @@ msgid "Connection lost"
 msgstr "انقطع الاتصال"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/connections.js:421
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:181
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:197
 msgid "Connections"
 msgstr "روابط"
 
@@ -2646,7 +2695,7 @@ msgstr "المتابعة خلال <strong><a href=\"#%q.%q\">%h</a></strong>"
 msgid "Continue in calling chain"
 msgstr "المتابعة في سلسلة الاتصال"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:651
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:673
 msgctxt "Chain policy: accept"
 msgid "Continue processing unmatched packets"
 msgstr "متابعة معالجة الحزم التي لا تحتوي مثيل"
@@ -2755,6 +2804,10 @@ msgctxt "nft meta hour"
 msgid "Current time"
 msgstr "الوقت الحالي"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:90
+msgid "Current version"
+msgstr "الإصدار الحالي"
+
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:29
 msgctxt "nft meta day"
 msgid "Current weekday"
@@ -2768,6 +2821,10 @@ msgstr "يوم العمل الحالي"
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:83
 msgid "Custom Interface"
 msgstr "واجهة مخصصة"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:113
+msgid "Custom branding"
+msgstr "أيقونات مخصصة"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:408
 msgid ""
@@ -2987,6 +3044,10 @@ msgctxt "footstrap"
 msgid "Dark"
 msgstr ""
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
+msgid "Dark mode"
+msgstr "الوضع الداكن"
+
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/50_dsl.js:29
 msgid "Data Rate"
 msgstr "معدل البيانات"
@@ -3097,6 +3158,7 @@ msgstr "بادئات IPv6 المفوضة"
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:162
 #: modules/luci-compat/luasrc/view/cbi/tsection.htm:16
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:253
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-sshkeys.js:33
 msgid "Delete"
 msgstr "احدف"
 
@@ -3104,6 +3166,7 @@ msgstr "احدف"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:83
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:205
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:211
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-sshkeys.js:34
 msgid "Delete key"
 msgstr "احدف المفتاح"
 
@@ -3205,8 +3268,8 @@ msgstr "منطقة الوجهة"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/led-trigger/netdev.js:13
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:227
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:260
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:334
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:369
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:335
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:370
 #: protocols/luci-proto-batman-adv/htdocs/luci-static/resources/protocol/batadv_vlan.js:48
 #: protocols/luci-proto-external/htdocs/luci-static/resources/protocol/external.js:29
 msgid "Device"
@@ -3249,7 +3312,7 @@ msgstr "نوع الجهاز"
 msgid "Device unreachable!"
 msgstr "الجهاز لا يمكن الوصول إليه!"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:53
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:72
 msgid "Device unreachable! Still waiting for device..."
 msgstr "لا يمكن التواصل مع الجهاز! في إنتظار الجهاز..."
 
@@ -3418,7 +3481,7 @@ msgstr "فشلت محاولة قطع الاتصال"
 msgid "Disconnection attempt failed."
 msgstr "فشلت محاولة قطع الاتصال."
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:59
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:61
 msgid "Disk space"
 msgstr "مساحة القرص"
 
@@ -3562,17 +3625,26 @@ msgstr "القائمة البيضاء للمجال"
 msgid "Don't Fragment"
 msgstr "لا تجزئ"
 
-#: modules/luci-compat/luasrc/view/cbi/tblsection.htm:152
-msgid "Down"
-msgstr "أسفل"
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:124
+msgid "Donation Address"
+msgstr "عنوان التبرع"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3511
 msgid "Download"
 msgstr "تنزيل"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:32
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
+msgid "Download Rate (RX)"
+msgstr "معدل التنزيل (RX)"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:392
 msgid "Download backup"
 msgstr "تنزيل نسخة احتياطية"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:184
+msgid "Download failed. Check the router's connection to GitHub and try again."
+msgstr "فشل التنزيل. تحقق من اتصال الموجّه بـ GitHub وحاول مجدداً."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3603
 msgid "Download failed: %s"
@@ -3582,11 +3654,19 @@ msgstr "فشل التنزيل: %s"
 msgid "Download mtdblock"
 msgstr "تحميل mtdblock"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:76
+msgid "Download package"
+msgstr "تنزيل الحزمة"
+
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:830
 msgid "Download peer configuration file"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1859
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:178
+msgid "Downloading the update..."
+msgstr "جارٍ تنزيل التحديث..."
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1920
 msgid "Downstream SNR offset"
 msgstr "تعويض مصب SNR"
 
@@ -3648,7 +3728,7 @@ msgctxt "nft drop action"
 msgid "Drop packet"
 msgstr "رمي الحزمة"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:647
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:669
 msgctxt "Chain policy: drop"
 msgid "Drop unmatched packets"
 msgstr "إسقاط حزم لا مثيل لها"
@@ -3938,7 +4018,7 @@ msgstr "تفعيل عبور الإطار الجامبو"
 msgid "Enable MAC address learning"
 msgstr "تمكين تعلم عنوان MAC"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:265
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:273
 msgid "Enable NTP client"
 msgstr "تمكين عميل NTP"
 
@@ -4085,7 +4165,7 @@ msgstr "تمكين فيضان البث الأحادي"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1991
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2173
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:222
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:330
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:331
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:65
 #: protocols/luci-proto-mbim/htdocs/luci-static/resources/protocol/mbim.js:109
 #: protocols/luci-proto-mbim/htdocs/luci-static/resources/protocol/mbim.js:118
@@ -4545,7 +4625,7 @@ msgid "Files"
 msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:170
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:294
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:295
 msgid "Filesystem"
 msgstr "نظام الملفات"
 
@@ -4636,7 +4716,7 @@ msgstr "علامة الجدار الناري"
 msgid "Firmware File"
 msgstr "ملف البرامج الثابتة"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:70
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:111
 msgid "Firmware Version"
 msgstr "إصدار البرنامج الثابت"
 
@@ -4678,6 +4758,10 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:843
 msgid "Follow"
 msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
+msgid "Follow system"
+msgstr "اتباع إعدادات النظام"
 
 #: themes/luci-theme-footstrap/root/usr/share/luci/menu.d/luci-theme-footstrap.json:3
 msgid "Footstrap"
@@ -5061,6 +5145,7 @@ msgstr "خيارات الشبكة العالمية"
 msgid "Go to firmware upgrade..."
 msgstr "انتقل إلى ترقية البرنامج الثابت..."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:73
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:62
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:196
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:73
@@ -5085,6 +5170,10 @@ msgstr ""
 msgctxt "nft goto action"
 msgid "Goto chain <strong><a href=\"#%q.%q\">%h</a></strong>"
 msgstr ""
+
+#: themes/luci-theme-argon/root/usr/share/rpcd/acl.d/luci-theme-argon.json:3
+msgid "Grant UCI access for luci-theme-argon"
+msgstr "السماح للسمة luci-theme-argon بالوصول إلى UCI"
 
 #: modules/luci-mod-network/root/usr/share/rpcd/acl.d/luci-mod-network.json:51
 msgid "Grant access to DHCP configuration"
@@ -5166,11 +5255,15 @@ msgstr "منح تسجيل الدخول إلى تكوين الشبكة"
 msgid "Grant access to network diagnostic tools"
 msgstr "منح تسجيل الدخول إلى أدوات تشخيص الشبكة"
 
+#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
+msgid "Grant access to network speed display"
+msgstr ""
+
 #: modules/luci-base/root/usr/share/rpcd/acl.d/luci-base.json:37
 msgid "Grant access to network status information"
 msgstr "منح تسجيل الدخول إلى معلومات حالة الشبكة"
 
-#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
+#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:61
 msgid "Grant access to port status display"
 msgstr "منح الوصول إلى عرض حالة المنفذ"
 
@@ -5207,7 +5300,7 @@ msgstr "منح الوصول إلى تكوين uHTTPd"
 msgid "Grant access to wireless channel status"
 msgstr "منح الوصول إلى حالة القناة اللاسلكية"
 
-#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:61
+#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:70
 msgid "Grant access to wireless status display"
 msgstr "منح الوصول إلى شاشة الحالة اللاسلكية"
 
@@ -5271,6 +5364,10 @@ msgstr "الفاصل الزمني لنبضات القلب (النواة: نبض�
 msgid "Hello interval"
 msgstr "الفاصل الزمني لترحيب"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:121
+msgid "Help & Feedback"
+msgstr "المساعدة والملاحظات"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:109
 msgid ""
 "Here you can configure the basic aspects of your device like its hostname or "
@@ -5310,7 +5407,7 @@ msgstr "عالي"
 msgid "Honor gratuitous ARP"
 msgstr "تكريم ARP غير المبرر"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:694
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:716
 msgctxt "Chain hook description"
 msgid "Hook: <strong>%h</strong> (%h), Priority: <strong>%d</strong>"
 msgstr "الخطاف: <strong>%h</strong> (%h)، الأولوية: <strong>%d</strong>"
@@ -5348,7 +5445,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:78
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:938
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:432
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:66
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:107
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:110
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:169
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:130
@@ -5528,6 +5625,10 @@ msgstr "تجاوز المجال الزائف {nxdomain}"
 msgid "IPsec XFRM"
 msgstr "IPsec XFRM"
 
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:88
+msgid "IPtables Firewall"
+msgstr "جدار حماية IPtables"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:82
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:105
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:858
@@ -5614,7 +5715,7 @@ msgstr "بادئة IPv4"
 msgid "IPv4 prefix length"
 msgstr "طول بادئة IPv4"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:726
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:748
 msgid "IPv4 traffic table \"%h\""
 msgstr "جدول حركة مرور IPv4 \"%h\""
 
@@ -5640,7 +5741,7 @@ msgstr "IPv4/IPv6"
 msgid "IPv4/IPv6 (both - defaults to IPv4)"
 msgstr "IPv4 / IPv6 (كلاهما - الافتراضيات إلى IPv4)"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:734
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:756
 msgid "IPv4/IPv6 traffic table \"%h\""
 msgstr "جدول حركة مرور IPv4/IPv6 \"%h\""
 
@@ -5778,7 +5879,7 @@ msgstr "لاحقة IPv6"
 msgid "IPv6 support"
 msgstr "دعم IPv6"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:730
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:752
 msgid "IPv6 traffic table \"%h\""
 msgstr "جدول حركة مرور IPv6 \"%h\""
 
@@ -5875,7 +5976,7 @@ msgid "If set, the meaning of the match options is inverted"
 msgstr "إذا تم التعيين، يتم عكس معنى خيارات المطابقة"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:234
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:338
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:339
 msgid ""
 "If specified, mount the device by its UUID instead of a fixed device node"
 msgstr ""
@@ -5883,7 +5984,7 @@ msgstr ""
 "الجهاز الثابت"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:247
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:353
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:354
 msgid ""
 "If specified, mount the device by the partition label instead of a fixed "
 "device node"
@@ -5906,7 +6007,7 @@ msgstr "إذا لم يتم تحديده ، فلن يتم تكوين مسار ا�
 msgid "If unchecked, the advertised DNS server addresses are ignored"
 msgstr "إذا لم يتم تحديده ، فسيتم تجاهل عناوين خادم DNS المعلن عنها"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:317
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:318
 msgid ""
 "If your physical memory is insufficient unused data can be temporarily "
 "swapped to a swap-device resulting in a higher amount of usable <abbr "
@@ -6155,6 +6256,18 @@ msgstr ""
 msgid "Install protocol extensions..."
 msgstr "تثبيت ملحقات البروتوكول ..."
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:190
+msgid "Installation failed. See the installation log for details."
+msgstr "فشل التثبيت. راجع سجل التثبيت لمزيد من التفاصيل."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:85
+msgid "Installation log"
+msgstr "سجل التثبيت"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:180
+msgid "Installing the update. Please wait..."
+msgstr "جارٍ تثبيت التحديث. يُرجى الانتظار..."
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:612
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1101
 msgid "Instance"
@@ -6194,6 +6307,8 @@ msgstr "معرف بطاقة الدائرة المتكاملة"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:55
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:77
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:44
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:31
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:66
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:109
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:168
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/routes.js:178
@@ -6335,6 +6450,10 @@ msgstr ""
 msgid "Invalid IPv6 address"
 msgstr "عنوان IPv6 غير صالح"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:60
+msgid "Invalid PNG image or dimensions."
+msgstr "صورة PNG أو أبعاد غير صالحة."
+
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gre.js:78
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gretap.js:83
 msgid "Invalid TOS value, expected 00..FF or inherit"
@@ -6404,6 +6523,7 @@ msgid "Invalid server URL"
 msgstr "رابط الخادم غير صالح"
 
 #: modules/luci-base/ucode/template/sysauth.ut:12
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:13
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:32
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:53
 msgid "Invalid username and/or password! Please try again."
@@ -6430,6 +6550,10 @@ msgstr ""
 msgid "Isolate Clients"
 msgstr "عزل العملاء"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:123
+msgid "Issue Feedback"
+msgstr "ملاحظات حول المشكلات"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:238
 msgid ""
 "It appears that you are trying to flash an image that does not fit into the "
@@ -6448,6 +6572,7 @@ msgstr ""
 "الإنترنت مع العقد البعيدة التي تعمل على تشغيل Yggdrasil Jumper دون الحاجة "
 "إلى جدار حماية أو تكوين منفذ."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:80
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:79
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:211
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:90
@@ -6496,12 +6621,12 @@ msgstr "أبقها-حية"
 msgid "Kernel"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:253
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:105
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:313
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:121
 msgid "Kernel Log"
 msgstr "سجل النواة"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:71
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:112
 msgid "Kernel Version"
 msgstr "إصدار النواة"
 
@@ -6614,7 +6739,7 @@ msgid "LPR"
 msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:247
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:353
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:354
 msgid "Label"
 msgstr "ملصق"
 
@@ -6641,6 +6766,10 @@ msgstr "يتم إعطاء الأوزان الأكبر (من نفس البريو)
 msgid "Last Error"
 msgstr "آخر خطاء"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:153
+msgid "Last checked: %s"
+msgstr "آخر تحقق: %s"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1085
 msgid "Last member interval"
 msgstr "الفاصل الزمني لآخر عضو"
@@ -6653,6 +6782,10 @@ msgstr ""
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:87
 msgid "Latest Handshake"
 msgstr "أحدث مصافحة"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:91
+msgid "Latest stable version"
+msgstr "أحدث إصدار مستقر"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:678
 msgid "Layer 2"
@@ -6741,10 +6874,6 @@ msgstr ""
 "للتشغيل البيني. قد يتم تقليل كفاءة وقت الهواء بشكل كبير حيث يتم استخدامها. "
 "يوصى بعدم السماح بمعدلات 802.11b حيثما أمكن ذلك."
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:779
-msgid "Legacy rules detected"
-msgstr "تم اكتشاف قواعد قديمة"
-
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5199
 msgid "Legend:"
 msgstr "عنوان تفسيري:"
@@ -6754,7 +6883,11 @@ msgctxt "footstrap"
 msgid "Light"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:768
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
+msgid "Light mode"
+msgstr "الوضع الفاتح"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:799
 msgid "Limit"
 msgstr "حد"
 
@@ -6861,7 +6994,7 @@ msgstr "قائمة ملفات مفتاح SSH للمصادقة"
 msgid "List of domains to allow {rfc_1918_link} responses for."
 msgstr "قائمة النطاقات التي يجب السماح بردود {rfc _1918_link} عليها."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:309
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:317
 msgid "List of upstream NTP server candidates with which to synchronize."
 msgstr "قائمة بالمرشحين لخادم NTP المنبع الذين يجب مزامنتهم."
 
@@ -6919,12 +7052,12 @@ msgstr "إعداد منفذ الاستماع غير صالح"
 msgid "Listening port for inbound DNS queries."
 msgstr "منفذ الاستماع لاستعلامات DNS الواردة."
 
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:151
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:167
 #: themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut:45
 msgid "Load"
 msgstr "حمولة"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:74
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:115
 msgid "Load Average"
 msgstr "متوسط الحمولة"
 
@@ -6948,7 +7081,7 @@ msgstr "تحميل البيانات…"
 msgid "Loading directory contents…"
 msgstr "تحميل محتويات الدليل …"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:1956
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:1957
 #: modules/luci-base/ucode/template/view.ut:4
 #: modules/luci-mod-status/ucode/template/admin_status/index.ut:12
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:40
@@ -7035,7 +7168,7 @@ msgstr "عنوان IPv6 المحلي"
 msgid "Local Startup"
 msgstr "بدء التشغيل المحلي"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:72
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:113
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:126
 msgid "Local Time"
 msgstr "الوقت المحلي"
@@ -7113,12 +7246,13 @@ msgid "Log facility"
 msgstr "مرفق السجل"
 
 #: modules/luci-base/ucode/template/sysauth.ut:38
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:55
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:36
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:129
 msgid "Log in"
 msgstr "تسجيل الدخول"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2697
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2698
 msgid "Log in…"
 msgstr "لتسجيل الدخول…"
 
@@ -7167,6 +7301,10 @@ msgstr ""
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/grev6tap.js:62
 msgid "Logical network to which the tunnel will be added (bridged) (optional)."
 msgstr "الشبكة المنطقية التي سيتم إضافة النفق إليها (جسور) (اختياري)."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
+msgid "Login logo"
+msgstr "شعار تسجيل الدخول"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1166
 msgid "Loose filtering"
@@ -7291,7 +7429,7 @@ msgstr "MX"
 msgid "Mail"
 msgstr ""
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:282
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:283
 msgid ""
 "Make sure to clone the root filesystem using something like the commands "
 "below:"
@@ -7674,7 +7812,7 @@ msgctxt "footstrap"
 msgid "Mode"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:67
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:108
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/view/modemmanager/status.js:83
 msgid "Model"
 msgstr "النموذج"
@@ -7757,7 +7895,7 @@ msgstr "نقاط الركب"
 msgid "Mount Points - Mount Entry"
 msgstr "نقاط الركب- نقاط الولوج"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:318
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:319
 msgid "Mount Points - Swap Entry"
 msgstr "نقاط الركب - ولوج SWAP"
 
@@ -7776,7 +7914,7 @@ msgstr "تركيب الأجهزة المتصلة"
 msgid "Mount filesystems not specifically configured"
 msgstr "تحميل أنظمة الملفات غير مهيأة بشكل خاص"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:311
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:312
 msgid "Mount options"
 msgstr "خيارات التثبيت"
 
@@ -7837,6 +7975,10 @@ msgstr "الإرسال المتعدد إلى الإرسال الأحادي"
 msgid "Must be in %s format."
 msgstr "يجب أن يكون بتنسيق %s."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:77
+msgid "Mute background video"
+msgstr "كتم صوت فيديو الخلفية"
+
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:197
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:197
 msgid "My Peer"
@@ -7850,7 +7992,7 @@ msgstr "NAS ID"
 msgid "NAT"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:637
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:659
 msgid "NAT action chain \"%h\""
 msgstr "سلسلة عمل NAT \"% h \""
 
@@ -7875,6 +8017,10 @@ msgstr "NCM"
 msgid "NDP-Proxy slave"
 msgstr "تابع NDP - Proxy"
 
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:76
+msgid "NFtables Firewall"
+msgstr "جدار حماية NFtables"
+
 #: protocols/luci-proto-vpnc/htdocs/luci-static/resources/protocol/vpnc.js:72
 msgid "NT Domain"
 msgstr "مجال NT"
@@ -7887,7 +8033,7 @@ msgstr ""
 msgid "NTP Servers"
 msgstr "خوادم NTP"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:308
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:316
 msgid "NTP server candidates"
 msgstr "المرشحين لخادم NTP"
 
@@ -7938,6 +8084,7 @@ msgstr "اسم جهاز النفق"
 msgid "Names not in {etc_hosts} are answered {not_found}."
 msgstr "تمت الإجابة على الأسماء غير الموجودة في {etc_hosts} {not_found}."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:44
 #: themes/luci-theme-openwrt-2020/ucode/template/themes/openwrt2020/header.ut:37
 #: themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut:41
 msgid "Navigation"
@@ -7984,6 +8131,10 @@ msgstr "تسجيل الشبكات"
 msgid "Network SSID"
 msgstr "l SSIDلشبكة"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:15
+msgid "Network Speed"
+msgstr "سرعة الشبكة"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:61
 msgid "Network address"
 msgstr "عناوين الشبكات"
@@ -8020,7 +8171,7 @@ msgstr "نشاط جهاز الشبكة (kernel: netdev)"
 msgid "Network device is not present"
 msgstr "جهاز الشبكة غير موجود"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:746
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:768
 msgid "Network device table \"%h\""
 msgstr "جدول جهاز الشبكة \"%h\""
 
@@ -8125,6 +8276,10 @@ msgstr "لم يتم تكوين واجهات WireGuard."
 msgid "No active leases found"
 msgstr ""
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
+msgid "No active network interfaces"
+msgstr "لا توجد واجهات شبكة نشطة"
+
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:16
 msgid "No allowed mode configuration found."
 msgstr "لم يتم العثور على تكوين الوضع المسموح به."
@@ -8218,7 +8373,7 @@ msgstr "لا يوجد تفويض بادئة مطابق"
 msgid "No negative cache"
 msgstr "لا توجد ذاكرة تخزين مؤقت سلبية"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:795
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:804
 msgid "No nftables ruleset loaded."
 msgstr "لم يتم تحميل مجموعة قواعد nftables."
 
@@ -8227,6 +8382,7 @@ msgctxt "footstrap"
 msgid "No pages found"
 msgstr ""
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:70
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:59
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:193
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:70
@@ -8252,7 +8408,11 @@ msgstr "لم يتم العثور على تكوين الوضع المفضل."
 msgid "No public keys present yet."
 msgstr "لا توجد مفاتيح عمومية حتى الآن."
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:714
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:156
+msgid "No release notes were published."
+msgstr "لم تُنشر ملاحظات لهذا الإصدار."
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:736
 msgctxt "nft chain is empty"
 msgid "No rules in this chain"
 msgstr "لا توجد قواعد في هذه السلسلة"
@@ -8329,9 +8489,9 @@ msgstr ""
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:257
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:261
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:267
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:256
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:264
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:275
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:316
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:324
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:335
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/routesj.js:159
 msgid "Not"
 msgstr ""
@@ -8349,9 +8509,18 @@ msgstr "ليس عضوا"
 msgid "Not associated"
 msgstr "ليس مرتبط"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:138
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:166
+msgid "Not checked yet."
+msgstr "لم يتم التحقق بعد."
+
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:60
 msgid "Not connected"
 msgstr "غير متصل"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:186
+msgid "Not enough free space to install the update."
+msgstr "لا توجد مساحة خالية كافية لتثبيت التحديث."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:54
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:92
@@ -8588,10 +8757,6 @@ msgid ""
 "Only one of the MAC addresses is expected to be in active use on the network "
 "at any given time."
 msgstr ""
-
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:784
-msgid "Open iptables rules overview…"
-msgstr "فتح نظرة عامة على قواعد iptables…"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:470
 msgid "Open list..."
@@ -9033,6 +9198,12 @@ msgstr ""
 msgid "PMK R1 Push"
 msgstr "دفع PMK R1"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:104
+msgid ""
+"PNG images, 16–1024 pixels per side, up to 1 MiB. Browser icons must be "
+"square."
+msgstr "صور PNG، من 16 إلى 1024 بكسل لكل جانب، وبحد أقصى 1 MiB. يجب أن تكون أيقونات المتصفح مربعة."
+
 #: modules/luci-compat/luasrc/model/network/proto_ppp.lua:13
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/ppp.js:43
 msgid "PPP"
@@ -9086,6 +9257,10 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:546
 msgid "PXE/TFTP"
 msgstr "PXE/TFTP"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:185
+msgid "Package verification failed. Check for updates and try again."
+msgstr "فشل التحقق من الحزمة. تحقق من التحديثات وحاول مجدداً."
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/view/modemmanager/status.js:103
 msgid "Packet Service State"
@@ -9157,6 +9332,8 @@ msgstr ""
 #: protocols/luci-proto-openfortivpn/htdocs/luci-static/resources/protocol/openfortivpn.js:103
 #: protocols/luci-proto-vpnc/htdocs/luci-static/resources/protocol/vpnc.js:58
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:301
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:27
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:28
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:19
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:78
 msgid "Password"
@@ -9250,7 +9427,11 @@ msgctxt "footstrap"
 msgid "Pattern"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2745
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
+msgid "Pause background video"
+msgstr "إيقاف فيديو الخلفية مؤقتًا"
+
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2746
 msgid "Paused"
 msgstr "متوقف مؤقتًا"
 
@@ -9332,7 +9513,7 @@ msgstr "السرية التامة إلى الأمام"
 msgid "Perform outgoing packets serialization (optional)."
 msgstr "إجراء تسلسل الحزم الصادرة (اختياري)."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:34
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:53
 msgid "Perform reboot"
 msgstr "قم بإعادة التشغيل"
 
@@ -9378,6 +9559,10 @@ msgstr "ping"
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:64
 msgid "Pkts."
 msgstr "الحزم."
+
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
+msgid "Play background video"
+msgstr "تشغيل فيديو الخلفية"
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-assets.js:15
 msgctxt "footstrap"
@@ -9435,7 +9620,7 @@ msgstr ""
 msgid "Policy"
 msgstr "سياسة"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:695
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:717
 msgctxt "Chain hook policy"
 msgid "Policy: <strong>%h</strong> (%h)"
 msgstr "السياسة: <strong>%h</strong> (%h)"
@@ -9524,7 +9709,12 @@ msgstr "تفويض البادئة"
 msgid "Prefix suppressor"
 msgstr "كابت البادئة"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:93
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:177
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:193
+msgid "Preparing the update..."
+msgstr "جارٍ تجهيز التحديث..."
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:113
 msgid "Present"
 msgstr ""
 
@@ -9575,8 +9765,9 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:218
 msgid ""
-"Prevents overly broad routes being considered. Setting 16 would consider /"
-"17, /24, /28 or more specific routes yet ignore /16, /8, /0 (default) routes"
+"Prevents overly broad routes being considered. Setting 16 would "
+"consider /17, /24, /28 or more specific routes yet ignore /16, /8, /0 "
+"(default) routes"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:667
@@ -9639,9 +9830,13 @@ msgid "PrivateKey setting is missing or invalid"
 msgstr "إعداد المفتاح الخاص مفقود أو غير صالح"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/processes.js:75
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:114
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:130
 msgid "Processes"
 msgstr "العمليات"
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:122
+msgid "Project Website"
+msgstr "موقع المشروع"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:67
 msgid "Prot."
@@ -9663,7 +9858,7 @@ msgstr "البروتوكول"
 msgid "Provide DHCPv4 services on this interface."
 msgstr ""
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:290
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:298
 msgid "Provide NTP server"
 msgstr "توفير خادم NTP"
 
@@ -9677,7 +9872,7 @@ msgstr "توفير خادم DHCPv6 على هذه الواجهة والرد عل�
 msgid "Provide new network"
 msgstr "توفير شبكة جديدة"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:296
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:304
 msgid ""
 "Provide the NTP server to the selected interface or, if unspecified, to all "
 "interfaces"
@@ -9707,6 +9902,7 @@ msgid "Public Key"
 msgstr "المفتاح العمومي"
 
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:235
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-sshkeys.js:47
 msgid "Public key"
 msgstr "المفتاح العام"
 
@@ -9906,6 +10102,10 @@ msgstr ""
 msgid "Read %s to configure the DHCP server."
 msgstr ""
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:70
+msgid "Read-only"
+msgstr "للقراءة فقط"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:70
 msgid "Really delete the following software repository public key?"
 msgstr ""
@@ -9914,7 +10114,7 @@ msgstr ""
 msgid "Really switch protocol?"
 msgstr "حقا تبديل البروتوكول؟"
 
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:139
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:155
 msgid "Realtime Graphs"
 msgstr "الرسوم البيانية في الوقت الفعلي"
 
@@ -9933,8 +10133,8 @@ msgstr "اعادة التشغيل"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:153
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:162
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:46
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:51
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:65
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:70
 msgid "Rebooting…"
 msgstr "تتم إعادة التشغيل…"
 
@@ -9959,6 +10159,7 @@ msgid "Received Data"
 msgstr "البيانات المستلمة"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:292
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-overview.js:39
 msgid "Received bytes"
 msgstr "البايتات المستلمة"
 
@@ -10009,7 +10210,15 @@ msgstr "مراجع"
 msgid "Refresh Channels"
 msgstr "إنعاش القنوات"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2739
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:255
+msgid "Refresh interval"
+msgstr "فترة التحديث"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:255
+msgid "Refresh interval in seconds"
+msgstr "فترة التحديث بالثواني"
+
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2740
 msgid "Refreshing"
 msgstr "تجديد"
 
@@ -10085,10 +10294,23 @@ msgstr "الترحيل من"
 msgid "Relay to address"
 msgstr "الترحيل إلى العنوان"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:188
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:251
+msgid "Release information has changed or expired. Check for updates again."
+msgstr "تغيّرت معلومات الإصدار أو انتهت صلاحيتها. تحقق من التحديثات مجدداً."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:73
+msgid "Release notes"
+msgstr "ملاحظات الإصدار"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:100
 msgctxt "daemon reload action"
 msgid "Reload"
 msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:80
+msgid "Reload page"
+msgstr "إعادة تحميل الصفحة"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:61
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:82
@@ -10347,8 +10569,8 @@ msgstr ""
 msgid "Reserved tag"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3006
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2220
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3011
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2221
 #: modules/luci-compat/luasrc/view/cbi/delegator.htm:17
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:30
 #: modules/luci-compat/luasrc/view/cbi/simpleform.htm:66
@@ -10445,6 +10667,10 @@ msgstr "إعادة"
 msgid "Restore backup"
 msgstr "استرجاع النسخة الاحتياطية"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:98
+msgid "Restore default"
+msgstr "استعادة الافتراضي"
+
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:369
 msgid ""
 "Retrieve the listener addresses from the Yggdrasil interface configuration."
@@ -10459,7 +10685,7 @@ msgstr "كشف / إخفاء كلمة المرور"
 msgid "Reverse path filter"
 msgstr "مرشح المسار العكسي"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:271
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:331
 msgid "Reverse sort"
 msgstr ""
 
@@ -10551,7 +10777,7 @@ msgstr ""
 "<em>TFTP وجذر خادم</em> TFTP على خادم TFTP وخدمة الملفات من <em>جذر خادم "
 "TFTP</em>."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:277
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:278
 msgid "Root preparation"
 msgstr "تحضير الجذر"
 
@@ -10568,7 +10794,7 @@ msgstr ""
 msgid "Route Allowed IPs"
 msgstr "توجيه عناوين IP المسموح بها"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:633
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:655
 msgid "Route action chain \"%h\""
 msgstr "سلسلة إجراءات المسار \"% h \""
 
@@ -10644,20 +10870,20 @@ msgstr ""
 msgid "Rule"
 msgstr "قاعدة"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:703
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:725
 msgid "Rule actions"
 msgstr "إجراءات القاعدة"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:557
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:573
 msgctxt "nft comment"
 msgid "Rule comment: %s"
 msgstr "تعليق القاعدة: %s"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:641
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:663
 msgid "Rule container chain \"%h\""
 msgstr "قواعد حاوية السلسلة \"% h \""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:702
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:724
 msgid "Rule matches"
 msgstr "تطابق القواعد"
 
@@ -10671,7 +10897,7 @@ msgid ""
 "address or interface."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2382
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2383
 msgid "Runtime error"
 msgstr "خطأ أثناء التشغيل"
 
@@ -10751,12 +10977,12 @@ msgstr "منفذ SSTP"
 msgid "SSTP Server"
 msgstr "خادم SSTP"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:317
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:318
 msgid "SWAP"
 msgstr "ذاكرة المبادلة"
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3912
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2215
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3917
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2216
 #: modules/luci-compat/luasrc/view/cbi/error.htm:17
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:26
 #: modules/luci-compat/luasrc/view/cbi/header.htm:20
@@ -10765,7 +10991,7 @@ msgstr "ذاكرة المبادلة"
 msgid "Save"
 msgstr "حفظ"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2197
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2198
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5216
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:22
 msgid "Save & Apply"
@@ -10805,6 +11031,10 @@ msgctxt "footstrap"
 msgid "Saving"
 msgstr ""
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:140
+msgid "Saving theme mode…"
+msgstr "جارٍ حفظ وضع السمة…"
+
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/view/footstrap/appearance.js:403
 msgctxt "footstrap"
 msgid "Scale"
@@ -10828,13 +11058,13 @@ msgid "Scheduling daemon"
 msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:168
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:144
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:194
 msgctxt "scroll to top (the head) of the log file"
 msgid "Scroll to head"
 msgstr "التمرير إلى الرأس"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:158
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:134
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:181
 msgctxt "scroll to bottom (the tail) of the log file"
 msgid "Scroll to tail"
 msgstr "التمرير إلى الذيل"
@@ -10871,7 +11101,7 @@ msgstr "تمت إضافة القسم"
 msgid "Section removed"
 msgstr "تمت إزالة القسم"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:311
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:312
 msgid "See \"mount\" manpage for details"
 msgstr "راجع صفحة \"التركيب\" للحصول على التفاصيل"
 
@@ -10983,7 +11213,7 @@ msgstr "نوع الخدمة"
 msgid "Services"
 msgstr "خدمات"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2687
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2688
 msgid "Session expired"
 msgstr "انتهت الجلسة"
 
@@ -11189,6 +11419,7 @@ msgstr "تخطى"
 msgid "Skip from backup files that are equal to those in /rom"
 msgstr "تخطي من ملفات النسخ الاحتياطي التي تساوي تلك الموجودة في /rom"
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:38
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:88
 #: themes/luci-theme-openwrt-2020/ucode/template/themes/openwrt2020/header.ut:33
 #: themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut:37
@@ -11477,8 +11708,8 @@ msgstr "حدد TTL (مدة البقاء) للحزمة المغلفة بخلاف 
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/grev6tap.js:84
 msgid ""
 "Specify a Traffic Class. Can be <code>inherit</code> (the outer header "
-"inherits the value of the inner header) or an hexadecimal value "
-"<code>00..FF</code> (optional)."
+"inherits the value of the inner header) or an hexadecimal value <code>00.."
+"FF</code> (optional)."
 msgstr ""
 "حدد فئة مرور. يمكن أن يكون <code> وراثة </ code> (يرث الرأس الخارجي قيمة "
 "الرأس الداخلي) أو قيمة سداسية عشرية <code> 00..FF </code> (اختياري)."
@@ -11641,7 +11872,7 @@ msgstr "وقف WPS"
 msgid "Stop refresh"
 msgstr "توقف عن التحديث"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:38
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:40
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:16
 msgid "Storage"
 msgstr "التخزين"
@@ -11777,7 +12008,7 @@ msgid "Syslog"
 msgstr ""
 
 #: modules/luci-base/root/usr/share/luci/menu.d/luci-base.json:26
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:29
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:39
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:108
 #: modules/luci-mod-system/root/usr/share/luci/menu.d/luci-mod-system.json:3
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:16
@@ -11786,8 +12017,8 @@ msgstr "نظام"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:29
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/syslog.js:4
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:84
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:96
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:100
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:112
 msgid "System Log"
 msgstr "سجل النظام"
 
@@ -11908,7 +12139,7 @@ msgstr ""
 msgid "Target"
 msgstr "هدف"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:69
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:110
 msgid "Target Platform"
 msgstr "المنصة المستهدفة"
 
@@ -11916,9 +12147,13 @@ msgstr "المنصة المستهدفة"
 msgid "Target network"
 msgstr "الشبكة المستهدفة"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:60
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:62
 msgid "Temp space"
 msgstr "مساحة مؤقتة"
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:129
+msgid "Temperature"
+msgstr "درجة الحرارة"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/processes.js:50
 msgid "Terminate"
@@ -12193,7 +12428,7 @@ msgstr ""
 "جميع التغييرات المعلقة للاحتفاظ بحالة التكوين العاملة حاليًا."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:260
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:369
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:370
 msgid ""
 "The device file of the memory or partition (<abbr title=\"for example\">e.g."
 "</abbr> <code>/dev/sda1</code>)"
@@ -12295,6 +12530,15 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:583
 msgid "The hostname of the boot server"
 msgstr "اسم المضيف لخادم التمهيد"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:187
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:252
+msgid "The installed version has changed. Check for updates again."
+msgstr "تغيّر الإصدار المثبّت. تحقق من التحديثات مجدداً."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
+msgid "The installed version is newer than the latest stable release."
+msgstr "الإصدار المثبّت أحدث من آخر إصدار مستقر."
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:28
 msgid "The interface could not be found"
@@ -12414,7 +12658,7 @@ msgstr ""
 "للاستعلام"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:158
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:42
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:61
 msgid "The reboot command failed with code %d"
 msgstr "فشل أمر إعادة التشغيل مع الرمز %d"
 
@@ -12526,6 +12770,17 @@ msgstr ""
 "تحديد أحد أسماء أجهزة Mac أو Duid أو Hostname (يمكن أن يكون عبارة عن أحرف "
 "البدل)."
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:282
+msgid ""
+"The theme will be updated using the system package manager. Your Argon "
+"settings will be preserved."
+msgstr "سيُحدَّث المظهر باستخدام مدير حزم النظام. ستُحفظ إعدادات Argon الحالية."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:189
+msgid ""
+"The update was interrupted. Check the installed version before trying again."
+msgstr "انقطع التحديث. تحقق من الإصدار المثبّت قبل المحاولة مجدداً."
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:120
 msgid ""
 "The uploaded backup archive appears to be valid and contains the files "
@@ -12570,13 +12825,19 @@ msgctxt "footstrap"
 msgid "Theme"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:780
-msgid ""
-"There are legacy iptables rules present on the system. Mixing iptables and "
-"nftables rules is discouraged and may lead to incomplete traffic filtering."
-msgstr ""
-"هناك قواعد iptables قديمة موجودة على النظام. لا يتم تشجيع قواعد خلط أجهزة "
-"iptables و nftables وقد يؤدي ذلك إلى تصفية غير مكتملة لحركة المرور."
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:46
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:61
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:114
+msgid "Theme mode"
+msgstr "وضع السمة"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:166
+msgid "Theme mode saved."
+msgstr "تم حفظ وضع السمة."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:330
+msgid "Theme updates"
+msgstr "تحديثات السمة"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:300
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:338
@@ -12587,6 +12848,7 @@ msgstr "لا توجد إيجارات نشطة"
 msgid "There are no changes to apply"
 msgstr "لا توجد تغييرات لتطبيقها"
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:71
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:60
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:194
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:71
@@ -12878,7 +13140,11 @@ msgstr ""
 msgid "Toggle IPv6 PD via DHCPv6."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1841
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:55
+msgid "Toggle navigation"
+msgstr "إظهار أو إخفاء التنقل"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1902
 msgid "Tone"
 msgstr "نغمة، رنه"
 
@@ -12892,7 +13158,7 @@ msgctxt "footstrap"
 msgid "Top"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:35
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:36
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:24
 msgid "Total Available"
 msgstr "مجموعه متاحة"
@@ -12921,11 +13187,11 @@ msgstr "حركة المرور"
 msgid "Traffic Class"
 msgstr "فئة المرور"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:629
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:651
 msgid "Traffic filter chain \"%h\""
 msgstr "سلسلة فلتر حركة المرور \"%h\""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:548
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:564
 msgctxt "nft counter"
 msgid "Traffic matched by rule: %.1000mPackets, %.1024mBytes"
 msgstr "حركة المرور مطابقة للقاعدة: %.1000mPackets, %.1024mBytes"
@@ -12971,6 +13237,7 @@ msgid "Transmitted Data"
 msgstr "البيانات المرسلة"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:298
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-overview.js:38
 msgid "Transmitted bytes"
 msgstr "البايتات المرسلة"
 
@@ -13005,6 +13272,10 @@ msgstr "زند"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/led-trigger/netdev.js:20
 msgid "Trigger Mode"
 msgstr "وضع الزناد"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:111
+msgid "Try again after %s."
+msgstr "حاول مجددًا بعد %s."
 
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/6in4.js:69
 msgid "Tunnel ID"
@@ -13108,9 +13379,19 @@ msgid "UUCP"
 msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:234
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:338
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:339
 msgid "UUID"
 msgstr "UUID معرف المستخدم"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:109
+msgid ""
+"Unable to check for updates. Check the router's network connection and try "
+"again."
+msgstr "تعذر التحقق من وجود تحديثات. تحقق من اتصال الموجّه بالشبكة وحاول مجددًا."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:168
+msgid "Unable to compare this version. View the release for details."
+msgstr "تعذرت مقارنة هذا الإصدار. اعرض الإصدار لمعرفة التفاصيل."
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:16
 #: modules/luci-base/htdocs/luci-static/resources/network.js:17
@@ -13133,8 +13414,13 @@ msgstr "تعذر تحديد واجهة المنبع"
 msgid "Unable to dispatch"
 msgstr "غير قادر على الإرسال"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:110
+msgid ""
+"Unable to load custom branding. Reload this page or reinstall the theme."
+msgstr "تعذر تحميل الأيقونات المخصصة. أعد تحميل هذه الصفحة أو أعد تثبيت السمة."
+
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:130
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:111
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:159
 msgid "Unable to load log data:"
 msgstr "تعذر تحميل بيانات السجل:"
 
@@ -13147,6 +13433,11 @@ msgstr "تعذر الحصول على معرّف العميل"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:200
 msgid "Unable to obtain mount information"
 msgstr "تعذر الحصول على معلومات التحميل"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:228
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:271
+msgid "Unable to read update progress. Reconnecting..."
+msgstr "تعذرت قراءة تقدم التحديث. جارٍ إعادة الاتصال..."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:310
 msgid "Unable to reset ip6tables counters: %s"
@@ -13176,6 +13467,14 @@ msgstr "غير قادر على إعادة تشغيل جدار الحماية: %s
 msgid "Unable to save contents: %s"
 msgstr "تعذر حفظ المحتويات: %s"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:64
+msgid "Unable to save custom branding."
+msgstr "تعذر حفظ الأيقونات المخصصة."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:155
+msgid "Unable to save theme mode. Please try again."
+msgstr "تعذر حفظ وضع السمة. يرجى المحاولة مرة أخرى."
+
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:14
 msgid "Unable to set allowed mode list."
 msgstr "غير قادر على تعيين قائمة الأوضاع المسموح بها."
@@ -13183,6 +13482,10 @@ msgstr "غير قادر على تعيين قائمة الأوضاع المسمو
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:17
 msgid "Unable to set preferred mode."
 msgstr "غير قادر على تعيين الوضع المفضل."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:253
+msgid "Unable to start the update. Check for updates and try again."
+msgstr "تعذر بدء التحديث. تحقق من التحديثات وحاول مجدداً."
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:29
 msgid "Unable to verify PIN"
@@ -13249,6 +13552,10 @@ msgstr "خطأ غير معروف (% s)"
 msgid "Unknown error code"
 msgstr "رمز خطأ غير معروف"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:137
+msgid "Unknown version"
+msgstr "إصدار غير معروف"
+
 #: modules/luci-base/htdocs/luci-static/resources/network.js:2097
 #: modules/luci-base/htdocs/luci-static/resources/protocol/none.js:6
 #: modules/luci-compat/luasrc/model/network.lua:965
@@ -13310,13 +13617,35 @@ msgstr "غير موسوم"
 msgid "Untitled peer"
 msgstr "نظير بدون عنوان"
 
-#: modules/luci-compat/luasrc/view/cbi/tblsection.htm:151
-msgid "Up"
-msgstr "يشتغل"
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:281
+msgid "Update Argon to %s?"
+msgstr "هل تريد تحديث Argon إلى %s؟"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:170
+msgid "Update available."
+msgstr "يتوفر تحديث."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:181
+msgid "Update installed. Reload the page to use the new version."
+msgstr "تم تثبيت التحديث. أعد تحميل الصفحة لاستخدام الإصدار الجديد."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:78
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:294
+msgid "Update now"
+msgstr "التحديث الآن"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5027
 msgid "Upload"
 msgstr "رفع"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:97
+msgid "Upload PNG..."
+msgstr "رفع PNG…"
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:33
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
+msgid "Upload Rate (TX)"
+msgstr "معدل الرفع (TX)"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:439
 msgid ""
@@ -13343,6 +13672,10 @@ msgstr "رفع ملف"
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3423
 msgid "Upload file…"
 msgstr "رفع ملف…"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:106
+msgid "Upload for both..."
+msgstr "رفع لكليهما…"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4973
 msgid "Upload has been cancelled"
@@ -13388,8 +13721,8 @@ msgstr ""
 "عند الضغط على \"متابعة\"، ستتم إعادة تسمية خيارات ifname وسيتم إعادة تشغيل "
 "الشبكة لتطبيق التكوين المحدث."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:94
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:73
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:114
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:114
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:142
 msgid "Uptime"
 msgstr "وقت التشغيل"
@@ -13412,7 +13745,7 @@ msgstr ""
 msgid "Use DHCP"
 msgstr "إستخدم DHCP"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:303
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:311
 msgid "Use DHCP advertised servers"
 msgstr "استخدم خوادم DHCP المعلن عنها"
 
@@ -13451,6 +13784,10 @@ msgstr "استخدم MTU على واجهة النفق"
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/map.js:80
 msgid "Use TTL on tunnel interface"
 msgstr "استخدم TTL على واجهة النفق"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:275
+msgid "Use as docker root directory (/opt)"
+msgstr "استخدامه كدليل جذر docker (/opt)"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:274
 msgid "Use as external overlay (/overlay)"
@@ -13548,7 +13885,7 @@ msgctxt "footstrap"
 msgid "Use the palette's"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:36
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:35
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:173
 msgid "Used"
 msgstr "مستخدم"
@@ -13592,6 +13929,8 @@ msgstr "مفتاح المستخدم (مشفر PEM)"
 #: protocols/luci-proto-openconnect/htdocs/luci-static/resources/protocol/openconnect.js:143
 #: protocols/luci-proto-openfortivpn/htdocs/luci-static/resources/protocol/openfortivpn.js:101
 #: protocols/luci-proto-vpnc/htdocs/luci-static/resources/protocol/vpnc.js:56
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:22
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:23
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:13
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:72
 msgid "Username"
@@ -13738,13 +14077,17 @@ msgstr "بائع"
 msgid "Vendor Class to send when requesting DHCP"
 msgstr "إرسال فئة البائع عند طلب DHCP"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:313
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:329
 msgid "Verdict map: <var>%h</var> is"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:579
 msgid "Verify unsigned domain responses really come from unsigned domains."
 msgstr "تحقق من أن استجابات النطاق غير الموقعة تأتي حقًا من نطاقات غير موقعة."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:179
+msgid "Verifying the package..."
+msgstr "جارٍ التحقق من الحزمة..."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:198
 msgid "Verifying the uploaded image file."
@@ -13763,6 +14106,10 @@ msgstr ""
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:241
 msgid "Via shall be specified when %s is a multicast address"
 msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:75
+msgid "View release"
+msgstr "عرض الإصدار"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:457
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1707
@@ -13830,7 +14177,7 @@ msgstr ""
 msgid "WPS status"
 msgstr "حالة WPS"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:47
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:66
 msgid "Waiting for device..."
 msgstr "ينتظر الجهاز..."
 
@@ -13996,7 +14343,7 @@ msgstr "تم تعطيل نظير WireGuard"
 #: modules/luci-mod-network/root/usr/share/luci/menu.d/luci-mod-network.json:17
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:11
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:341
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:169
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:185
 msgid "Wireless"
 msgstr "لاسلكي"
 
@@ -14094,6 +14441,7 @@ msgstr "يمكنك إضافة سجلات متعددة لنفس النطاق."
 msgid "You may add multiple unique Relay To on the same Listen addr."
 msgstr "يمكنك إضافة العديد من المرحلات الفريدة إلى على نفس عنوان الاستماع."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:81
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:80
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:212
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:91
@@ -14106,6 +14454,10 @@ msgstr "يجب عليك تمكين JavaScript في متصفحك وإلا فلن 
 msgctxt "footstrap"
 msgid "Your own surface colours on the Colours tab override the palette."
 msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
+msgid "Your theme is up to date."
+msgstr "السمة محدّثة."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:215
 msgid "ZRam Compression Algorithm"
@@ -14131,11 +14483,11 @@ msgstr ""
 "_service: _sip, _ldap, _imap, _stun, _xmpp - client, … . (ملاحظة: بينما "
 "_http ممكن، لا تدعم المتصفحات سجلات SRV.)"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:268
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:328
 msgid "and above"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:260
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:320
 msgid "and:"
 msgstr ""
 
@@ -14190,7 +14542,7 @@ msgstr ""
 msgid "baseT"
 msgstr "baseT انتقال النطاق الأساسي بكابل ثنائي ملفوف"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:258
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:318
 msgid "between:"
 msgstr ""
 
@@ -14399,7 +14751,7 @@ msgid "in the sidebar"
 msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:269
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:277
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:337
 msgid "including:"
 msgstr ""
 
@@ -14551,7 +14903,7 @@ msgstr ""
 msgid "open network"
 msgstr "شبكة مفتوحة"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:345
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:361
 msgid "or"
 msgstr ""
 
@@ -14710,7 +15062,7 @@ msgstr "قيمة فريدة"
 msgid "unknown"
 msgstr "غير معروف"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:35
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:47
 msgid "unknown version"
 msgstr "إصدار غير معروف"
 
@@ -15006,3 +15358,23 @@ msgstr "{example_nx} يعيد {nxdomain}."
 #: modules/luci-compat/luasrc/view/cbi/delegator.htm:20
 msgid "« Back"
 msgstr "إرجع >>"
+
+#~ msgid "Down"
+#~ msgstr "أسفل"
+
+#~ msgid "Legacy rules detected"
+#~ msgstr "تم اكتشاف قواعد قديمة"
+
+#~ msgid "Open iptables rules overview…"
+#~ msgstr "فتح نظرة عامة على قواعد iptables…"
+
+#~ msgid ""
+#~ "There are legacy iptables rules present on the system. Mixing iptables "
+#~ "and nftables rules is discouraged and may lead to incomplete traffic "
+#~ "filtering."
+#~ msgstr ""
+#~ "هناك قواعد iptables قديمة موجودة على النظام. لا يتم تشجيع قواعد خلط أجهزة "
+#~ "iptables و nftables وقد يؤدي ذلك إلى تصفية غير مكتملة لحركة المرور."
+
+#~ msgid "Up"
+#~ msgstr "يشتغل"

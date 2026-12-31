@@ -1,0 +1,431 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pl\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: Matthaiks <kityn@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Polish <https://hosted.weblate.org/projects/openwrt/"
+"luciapplicationsadguardhome/pl/>\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2);\n"
+"PO-Revision-Date: 2026-11-04 21:09+0000\n"
+"X-Generator: Weblate 2026.11.1.dev0\n"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:369
+#: applications/luci-app-adguardhome/root/usr/share/luci/menu.d/luci-app-adguardhome.json:3
+msgid "AdGuard Home"
+msgstr "Strona główna AdGuard"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:483
+msgid "AdGuardHome Bin path if no bin will auto download"
+msgstr ""
+"Ścieżka bin AdGuardHome, jeśli żaden kosz nie zostanie automatycznie pobrany"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:500
+msgid "AdGuardHome config path"
+msgstr "Ścieżka konfiguracji AdGuardHome"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:514
+msgid ""
+"AdGuardHome runtime log file; 'syslog' writes to system log; empty disables "
+"logging"
+msgstr ""
+"Plik dziennika środowiska uruchomieniowego AdGuardHome; 'syslog' zapisuje do "
+"dziennika systemowego; pusty wyłącza rejestrowanie"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:507
+msgid "AdGuardHome work dir include rules,audit log and database"
+msgstr ""
+"Katalog roboczy AdGuardHome zawiera reguły, dziennik audytu i bazę danych"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:605
+msgid "Apply GFW list now"
+msgstr "Zastosuj listę GFW już teraz"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:522
+msgid "Auto (built-in mirrors)"
+msgstr "Auto (wbudowane lusterka)"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:521
+msgid ""
+"Auto detects and uses the fastest mirror; a manual choice always uses that "
+"mirror"
+msgstr ""
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:579
+msgid "Auto update gfwlist and restart AdGuardHome"
+msgstr "Automatycznie zaktualizuj gfwlist i uruchom ponownie AdGuardHome"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:580
+msgid "Auto update ipset list and restart AdGuardHome"
+msgstr "Automatycznie aktualizuj listę ipset i uruchom ponownie AdGuardHome"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:578
+msgid "Auto update ipv6 hosts and restart AdGuardHome"
+msgstr "Automatycznie aktualizuj hosty IPv6 i uruchom ponownie AdGuardHome"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:550
+msgid "Backup workdir files when shutdown"
+msgstr "Utwórz kopię zapasową plików workdir po wyłączeniu"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:556
+msgid "Backup workdir path"
+msgstr "Ścieżka katalogu roboczego kopii zapasowej"
+
+#: applications/luci-app-adguardhome/root/usr/share/luci/menu.d/luci-app-adguardhome.json:15
+msgid "Base Setting"
+msgstr "Ustawienia podstawowe"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:457
+msgid "Beta Version"
+msgstr "Wersja beta"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:482
+msgid "Bin Path"
+msgstr "Ścieżka Bin"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:449
+msgid "Browser management port"
+msgstr "Port zarządzania przeglądarką"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:475
+msgid "Change management password"
+msgstr "Zmień hasło zarządzania"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:212
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:230
+msgid "Check..."
+msgstr "Sprawdź..."
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:373
+msgid "Collecting data..."
+msgstr "Zbieranie danych..."
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:500
+msgid "Config Path"
+msgstr "Ścieżka konfiguracji"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/manual.js:120
+msgid "Configuration check failed"
+msgstr "Kontrola konfiguracji nie powiodła się"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:437
+msgid "Core Config"
+msgstr "Konfiguracja podstawowa"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:455
+msgid "Core Version"
+msgstr "Wersja podstawowa"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:576
+msgid "Crontab task"
+msgstr "Zadanie Crontaba"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:276
+msgid "Culculate"
+msgstr ""
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:464
+msgid "Current core version:"
+msgstr "Aktualna wersja rdzenia:"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:583
+msgid "Currently active:"
+msgstr "Aktualnie aktywne:"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:520
+msgid "Download acceleration"
+msgstr "Pobierz przyspieszenie"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:441
+msgid "Enable"
+msgstr "Włącz"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:476
+msgid ""
+"Enter the new password, click \"Load culculate model\" then \"Culculate\", "
+"finally save/apply"
+msgstr ""
+"Wprowadź nowe hasło, kliknij „Załaduj model culculate”, następnie "
+"„Culculate”, na koniec zapisz/zastosuj"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:137
+msgid "Force update"
+msgstr "Wymuś aktualizację"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:370
+msgid ""
+"Free and open source, powerful network-wide ads & trackers blocking DNS "
+"server."
+msgstr ""
+"Darmowe i otwarte oprogramowanie, potężne reklamy i moduły śledzące w całej "
+"sieci blokujące serwer DNS."
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:591
+msgid "GFW list mode"
+msgstr "Tryb listy GFW"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:598
+msgid "Gfwlist upstream dns server"
+msgstr "Gfwlist nadrzędny serwer DNS"
+
+#: applications/luci-app-adguardhome/root/usr/share/rpcd/acl.d/luci-app-adguardhome.json:3
+msgid "Grant file, exec and UCI access for luci-app-adguardhome"
+msgstr ""
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:587
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:594
+msgid "IPSET split"
+msgstr "Podział IPSET"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:539
+msgid "Keep files when system upgrade"
+msgstr "Zachowaj pliki podczas aktualizacji systemu"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:456
+msgid "Latest Version"
+msgstr "Najnowsza wersja"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:266
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:279
+msgid "Load culculate model"
+msgstr "Załaduj model kulkulacyjny"
+
+#: applications/luci-app-adguardhome/root/usr/share/luci/menu.d/luci-app-adguardhome.json:23
+msgid "Log"
+msgstr "Dziennik"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:436
+msgid "Main Config"
+msgstr "Główna konfiguracja"
+
+#: applications/luci-app-adguardhome/root/usr/share/luci/menu.d/luci-app-adguardhome.json:31
+msgid "Manual Config"
+msgstr "Konfiguracja ręczna"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:394
+msgid "NOT RUNNING"
+msgstr "NIE BIEGA"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:383
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:395
+msgid "Not redirect"
+msgstr "Nie przekierowanie"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:599
+msgid "Only used in Upstream DNS split mode"
+msgstr "Używane tylko w trybie podziału nadrzędnego DNS"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:387
+msgid "Open Web Interface"
+msgstr "Otwórz interfejs sieciowy"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:438
+msgid "Other Config"
+msgstr "Inna konfiguracja"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:325
+msgid "Path is a directory:"
+msgstr "Ścieżka to katalog:"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:344
+msgid "Path is a file:"
+msgstr "Ścieżka to plik:"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:210
+msgid "Please add log path in config to enable log"
+msgstr "Dodaj ścieżkę dziennika w konfiguracji, aby włączyć log"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:577
+msgid "Please change time and args in crontab"
+msgstr "Zmień czas i argumenty w crontabie"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:381
+msgid "RUNNING"
+msgstr "BIEGANIE"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:470
+msgid "Redirect 53 port to AdGuardHome"
+msgstr "Przekieruj port 53 do AdGuardHome"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:467
+msgid "Redirect mode"
+msgstr "Tryb przekierowania"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:383
+msgid "Redirected"
+msgstr "Przekierowano"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/manual.js:184
+msgid "Reload Config"
+msgstr "Załaduj ponownie konfigurację"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:469
+msgid "Run as dnsmasq upstream server"
+msgstr "Uruchom jako serwer nadrzędny dnsmasq"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:606
+msgid ""
+"Runs in background using the saved mode; list refresh needs network access"
+msgstr ""
+"Działa w tle w trybie zapisanym; odświeżenie listy wymaga dostępu do sieci"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:513
+msgid "Runtime log file"
+msgstr "Plik dziennika środowiska wykonawczego"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:445
+msgid "Start up only when the network is normal"
+msgstr "Uruchamiaj tylko wtedy, gdy sieć działa normalnie"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:607
+msgid "Sync"
+msgstr "Synchronizuj"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:614
+msgid "Syncing..."
+msgstr "Synchronizowanie..."
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:131
+msgid "Update core version"
+msgstr "Zaktualizuj wersję podstawową"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:178
+msgid "Update failed"
+msgstr "Aktualizacja nie powiodła się"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:178
+msgid "Updated"
+msgstr "Zaktualizowano"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:460
+msgid "Upgrade Core"
+msgstr "Uaktualnij rdzeń"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:585
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:593
+msgid "Upstream DNS split"
+msgstr "Podział nadrzędnego DNS"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:471
+msgid "Use port 53 replace dnsmasq"
+msgstr "Użyj portu 53 i zastąp dnsmasq"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/manual.js:190
+msgid "Use template"
+msgstr "Użyj szablonu"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/manual.js:219
+msgid "WARNING!!! no bin found apply config will not be test"
+msgstr ""
+"OSTRZEŻENIE!!! nie znaleziono bin, konfiguracja zastosowania nie będzie "
+"testowana"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:550
+msgid "Will be restore when workdir/data is empty"
+msgstr "Zostanie przywrócony, gdy katalog roboczy/dane będą puste"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:506
+msgid "Work dir"
+msgstr "Praca reż"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:490
+msgid "bin use less space,but may have compatibility issues"
+msgstr "bin zajmuje mniej miejsca, ale może powodować problemy ze zgodnością"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:494
+msgid "compress best(can be slow for big files)"
+msgstr "najlepiej kompresuj (może być powolny w przypadku dużych plików)"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:493
+msgid "compress better"
+msgstr "kompresuj lepiej"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:492
+msgid "compress faster"
+msgstr "kompresuj szybciej"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:541
+msgid "config file"
+msgstr "plik konfiguracyjny"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:540
+msgid "core bin"
+msgstr "pojemnik na rdzeń"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:42
+msgid "core error"
+msgstr "podstawowy błąd"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:118
+msgid "dellog"
+msgstr "usuń"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:128
+msgid "download log"
+msgstr "pobierz dziennik"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:546
+msgid "filters"
+msgstr "filtry"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:274
+msgid "loading..."
+msgstr "ładowanie..."
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:115
+msgid "localtime"
+msgstr "czas lokalny"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:542
+msgid "log file"
+msgstr "plik dziennika"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:29
+msgid "no config"
+msgstr "brak konfiguracji"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:35
+msgid "no core"
+msgstr "brak rdzenia"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:468
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:491
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:589
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:592
+msgid "none"
+msgstr "żaden"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:545
+msgid "querylog.json"
+msgstr "zapytanielog.json"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:155
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:96
+msgid "reverse"
+msgstr "odwrotny"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:585
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:587
+msgid "rules"
+msgstr "zasady"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:543
+msgid "sessions.db"
+msgstr "sesje.db"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:544
+msgid "stats.db"
+msgstr "statystyki.db"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:495
+msgid "try all available compression methods & filters [slow]"
+msgstr "wypróbuj wszystkie dostępne metody i filtry kompresji [wolno]"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:496
+msgid "try even more compression variants [very slow]"
+msgstr "wypróbuj jeszcze więcej wariantów kompresji [bardzo wolno]"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:489
+msgid "use upx to compress bin after download"
+msgstr "użyj upx, aby skompresować bin po pobraniu"

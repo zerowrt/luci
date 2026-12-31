@@ -247,7 +247,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:533
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:765
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:813
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:863
 msgid "Changes on this tab needs an adblock service restart to take effect."
 msgstr ""
 "Ändringar på den här fliken kräver att adblock-tjänsten startas om för att "
@@ -500,14 +499,6 @@ msgstr "Aktivera SafeSearch"
 msgid "Enable Unfiltered DNS Routing"
 msgstr "Aktivera routning till ofiltrerad DNS"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid ""
-"Enable a GeoIP map that shows the geographical location of the blocked "
-"domains."
-msgstr ""
-"Aktivera en GeoIP-karta som visar den geografiska platsen för blockerade "
-"domäner."
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:417
 msgid "Enable the adblock service."
 msgstr "Aktivera adblock-tjänsten."
@@ -706,10 +697,6 @@ msgstr ""
 msgid "General Settings"
 msgstr "Generella inställningar"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid "GeoIP Map"
-msgstr "GeoIP-karta"
-
 #: applications/luci-app-adblock/root/usr/share/rpcd/acl.d/luci-app-adblock.json:3
 msgid "Grant access to LuCI app adblock"
 msgstr "Ge LuCI-programmet adblock åtkomst"
@@ -766,10 +753,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:231
 msgid "Invalid characters"
 msgstr "Ogiltiga tecken"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:848
-msgid "Invalid characters in the tcpdump filter expression!"
-msgstr "Ogiltiga tecken i tcpdump filteruttrycket!"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:43
 msgid "Invalid feed entry: %s"
@@ -965,10 +948,6 @@ msgstr ""
 msgid "Profile used by 'msmtp' for adblock notification E-Mails."
 msgstr "Profil som används av ”msmtp” för e-postaviseringar från adblock."
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "Protokoll/URL format stöds inte"
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:711
 msgid "QRCode for Remote Access"
 msgstr "QR-kod för fjärråtkomst"
@@ -1042,14 +1021,6 @@ msgstr "Antal rapportsegment som används av tcpdump."
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:828
 msgid "Report chunk size used by tcpdump in MByte."
 msgstr "Storlek på rapportsegment som tcpdump använder, i MB."
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve IPs"
-msgstr "Slå upp IP-adresser"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
-msgstr "Slå upp rapporterade IP-adresser med omvänd DNS-uppslagning (PTR)."
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:138
 msgid "Result"
@@ -1425,3 +1396,25 @@ msgstr "smartdns"
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:769
 msgid "unbound"
 msgstr "Unbound"
+
+#~ msgid ""
+#~ "Enable a GeoIP map that shows the geographical location of the blocked "
+#~ "domains."
+#~ msgstr ""
+#~ "Aktivera en GeoIP-karta som visar den geografiska platsen för blockerade "
+#~ "domäner."
+
+#~ msgid "GeoIP Map"
+#~ msgstr "GeoIP-karta"
+
+#~ msgid "Invalid characters in the tcpdump filter expression!"
+#~ msgstr "Ogiltiga tecken i tcpdump filteruttrycket!"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "Protokoll/URL format stöds inte"
+
+#~ msgid "Resolve IPs"
+#~ msgstr "Slå upp IP-adresser"
+
+#~ msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
+#~ msgstr "Slå upp rapporterade IP-adresser med omvänd DNS-uppslagning (PTR)."

@@ -31,11 +31,11 @@ msgstr "允许不鉴权就执行命令并下载其输出"
 msgid "Allow the user to provide additional command line arguments"
 msgstr "允许用户提供额外的命令行参数"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:145
+#: applications/luci-app-commands/ucode/template/commands.ut:162
 msgid "Arguments:"
 msgstr "参数："
 
-#: applications/luci-app-commands/ucode/template/commands.ut:163
+#: applications/luci-app-commands/ucode/template/commands.ut:180
 msgid "Collecting data..."
 msgstr "正在收集数据…"
 
@@ -55,7 +55,7 @@ msgstr "命令已退出，状态码 %d"
 msgid "Command line to execute"
 msgstr "执行命令行"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:143
+#: applications/luci-app-commands/ucode/template/commands.ut:160
 msgid "Command:"
 msgstr "Command："
 
@@ -65,7 +65,7 @@ msgstr "配置"
 
 #: applications/luci-app-commands/htdocs/luci-static/resources/view/commands.js:10
 #: applications/luci-app-commands/root/usr/share/luci/menu.d/luci-app-commands.json:3
-#: applications/luci-app-commands/ucode/template/commands.ut:126
+#: applications/luci-app-commands/ucode/template/commands.ut:143
 msgid "Custom Commands"
 msgstr "自定义命令"
 
@@ -81,7 +81,7 @@ msgstr "主页"
 msgid "Description"
 msgstr "描述"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:149
+#: applications/luci-app-commands/ucode/template/commands.ut:166
 msgid "Download"
 msgstr "下载"
 
@@ -89,7 +89,7 @@ msgstr "下载"
 msgid "Grant UCI access for luci-app-commands"
 msgstr "授予UCI访问luci-app-commands的权限"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:151
+#: applications/luci-app-commands/ucode/template/commands.ut:168
 msgid "Link"
 msgstr "链路"
 
@@ -101,7 +101,7 @@ msgstr "加载中"
 msgid "Public access"
 msgstr "公开访问"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:148
+#: applications/luci-app-commands/ucode/template/commands.ut:165
 msgid "Run"
 msgstr "运行"
 
@@ -119,6 +119,6 @@ msgid ""
 "invoked from the web interface."
 msgstr "此页面允许您配置自定义 Shell 命令，并可以从 Web 界面调用。"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:133
+#: applications/luci-app-commands/ucode/template/commands.ut:150
 msgid "This section contains no values yet"
 msgstr "尚无任何配置"

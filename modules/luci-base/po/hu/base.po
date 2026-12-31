@@ -16,7 +16,7 @@ msgstr ""
 msgid "!known (not known)"
 msgstr "!ismert (nem ismert)"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:750
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:772
 msgctxt "Yet unknown nftables table family (\"family\" table \"name\")"
 msgid "\"%h\" table \"%h\""
 msgstr "\"%h\" család \"%h\" tábla"
@@ -167,12 +167,12 @@ msgid "-- custom --"
 msgstr "-- egyéni --"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:250
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:356
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:357
 msgid "-- match by label --"
 msgstr "-- egyezés címke szerint --"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:236
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:340
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:341
 msgid "-- match by uuid --"
 msgstr "-- egyezés uuid szerint --"
 
@@ -218,7 +218,7 @@ msgstr "1"
 msgid "1 Minute Load:"
 msgstr "1 perces terhelés:"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:386
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:402
 msgctxt "nft amount of flags"
 msgid "1 flag"
 msgid_plural "%d flags"
@@ -475,8 +475,9 @@ msgid ""
 "802.11v: Wireless Network Management (WNM) Sleep Mode (extended sleep mode "
 "for stations)."
 msgstr ""
-"<abbr title=\"Vezeték nélküli hálózat kezelő (Wireless Network Management)"
-"\">WNM</abbr> alvó üzemmód (meghosszabbított alvó üzemmód adóállomásokhoz)."
+"<abbr title=\"Vezeték nélküli hálózat kezelő (Wireless Network "
+"Management)\">WNM</abbr> alvó üzemmód (meghosszabbított alvó üzemmód "
+"adóállomásokhoz)."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2006
 msgid ""
@@ -719,7 +720,7 @@ msgstr ""
 msgid "A directory with the same name already exists."
 msgstr "Már létezik könyvtár ezzel a névvel."
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2689
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2690
 msgid "A new login is required since the authentication session expired."
 msgstr "Új bejelentkezés szükséges, mivel a hitelesítés munkamenete lejárt."
 
@@ -857,7 +858,7 @@ msgstr "ARP-proxy"
 msgid "ARP retry threshold"
 msgstr "ARP újrapróbálkozási küszöbszint"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:738
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:760
 msgid "ARP traffic table \"%h\""
 msgstr "ARP-forgalmi tábla: \"%h\""
 
@@ -1586,12 +1587,16 @@ msgstr "Névtelen csatolás"
 msgid "Anonymous Swap"
 msgstr "Névtelen cserehely"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:62
+msgid "Another update is running. Please try again."
+msgstr ""
+
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:33
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:61
 msgid "Any"
 msgstr "Bármely"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:619
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:641
 msgctxt "nft match any traffic"
 msgid "Any packet"
 msgstr "Bármely csomag"
@@ -1619,7 +1624,7 @@ msgstr "A kérés alkalmazása meghiúsult, állapot: <code>%h</code>"
 msgid "Apply these DHCP Options"
 msgstr "Ezen DHCP-beállítások alkalmazása"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2198
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2199
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5217
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5348
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5489
@@ -1631,9 +1636,13 @@ msgid "Applying configuration changes… %ds"
 msgstr "A beállítások változtatásainak alkalmazása… %d mp"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:875
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:68
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:109
 msgid "Architecture"
 msgstr "Architektúra"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:35
+msgid "Are you sure you want to reboot the system?"
+msgstr "Biztosan újra szeretné indítani a rendszert?"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:147
 msgid "Arp-scan"
@@ -1777,6 +1786,12 @@ msgid ""
 "DFS channels, no channel is found then."
 msgstr ""
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:82
+msgid ""
+"Automatic installation is unavailable. Download the package to update "
+"manually."
+msgstr ""
+
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:97
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:97
 msgid ""
@@ -1904,7 +1919,7 @@ msgstr "Sáv"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:730
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/bandwidth.js:311
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:160
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:176
 msgid "Bandwidth"
 msgstr "Sávszélesség"
 
@@ -1981,7 +1996,7 @@ msgstr ""
 msgid "Better"
 msgstr "Jobb"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:295
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:303
 msgid "Bind NTP server"
 msgstr "NTP-szerver kötése"
 
@@ -2097,7 +2112,7 @@ msgstr "Híd port egyedi lehetőségei"
 msgid "Bridge ports"
 msgstr "Híd portok"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:742
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:764
 msgid "Bridge traffic table \"%h\""
 msgstr "Híd forgalmi tábla: \"%h\""
 
@@ -2121,6 +2136,10 @@ msgstr "Híd interfész felhozása akkor is, ha nincs port hozzárendelve"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1110
 msgid "Broadcast"
 msgstr "Üzenetszórás"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
+msgid "Browser icon"
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3442
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4966
@@ -2168,6 +2187,7 @@ msgstr "CNAME"
 msgid "CNAME or fqdn"
 msgstr "CNAME vagy fqdn"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:120
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/processes.js:68
 msgid "CPU usage (%)"
 msgstr "Processzorhasználat (%)"
@@ -2184,6 +2204,11 @@ msgstr "Tetszőleges gyorsítótár erőforrásrekord (RR - resource record)"
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:25
 msgid "Cached"
 msgstr "Gyorsítótárazott"
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
+msgid "Calculating..."
+msgstr "Számítás..."
 
 #: modules/luci-compat/luasrc/model/network/proto_modemmanager.lua:53
 #: modules/luci-compat/luasrc/model/network/proto_qmi.lua:53
@@ -2213,9 +2238,11 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2562
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:128
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:297
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:50
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:73
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:209
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:457
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:288
 msgid "Cancel"
 msgstr "Mégse"
 
@@ -2223,32 +2250,32 @@ msgstr "Mégse"
 msgid "Cannot parse configuration: %s"
 msgstr "Nem elemezhető a beállítás: %s"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:669
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:691
 msgctxt "Chain hook: forward"
 msgid "Capture incoming packets addressed to other hosts"
 msgstr "Rögzítse a más gépeknek címzett bejövő csomagokat"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:661
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:683
 msgctxt "Chain hook: prerouting"
 msgid "Capture incoming packets before any routing decision"
 msgstr "Rögzítse a bejövő csomagokat bármilyen útválasztási döntés előtt"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:665
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:687
 msgctxt "Chain hook: input"
 msgid "Capture incoming packets routed to the local system"
 msgstr "Rögzítse a helyi rendszerbe irányított bejövő csomagokat"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:677
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:699
 msgctxt "Chain hook: postrouting"
 msgid "Capture outgoing packets after any routing decision"
 msgstr "Rögzítse a kimenő csomagokat bármilyen útválasztási döntés előtt"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:673
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:695
 msgctxt "Chain hook: output"
 msgid "Capture outgoing packets originating from the local system"
 msgstr "Rögzítse helyi rendszerből származó kimenő csomagokat"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:657
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:679
 msgctxt "Chain hook: ingress"
 msgid "Capture packets directly after the NIC received them"
 msgstr "Rögzítse a csomagokat közvetlenül a hálózati kártyára érkezés után"
@@ -2334,8 +2361,8 @@ msgid ""
 "attributes: EMAIL, DNS, URI) - e.g. DNS:wifi.mycompany.com"
 msgstr ""
 "Tanúsítványkényszer a tárgy alternatív nevének értékein keresztül<br /"
-">(támogatott tulajdonságok: EMAIL, DNS, URI) – például: "
-"DNS:wifi.mycompany.com"
+">(támogatott tulajdonságok: EMAIL, DNS, URI) – például: DNS:wifi.mycompany."
+"com"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:54
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:57
@@ -2343,7 +2370,7 @@ msgstr ""
 msgid "Chain"
 msgstr "Lánc"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:681
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:703
 msgctxt "Yet unknown nftables chain hook"
 msgid "Chain hook \"%h\""
 msgstr "Lánc horgony \"%h\""
@@ -2351,6 +2378,10 @@ msgstr "Lánc horgony \"%h\""
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5197
 msgid "Changes"
 msgstr "Változások"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:107
+msgid "Changes apply immediately. Reload open pages to update their icons."
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5476
 msgid ""
@@ -2369,7 +2400,7 @@ msgstr "A változtatások visszavonva."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:46
 msgid "Changes the administrator password for accessing the device"
-msgstr "Az eszköz eléréséhez szükséges rendszergazdai jelszó megváltoztatása."
+msgstr "Megváltoztatja az eszköz eléréséhez szükséges rendszergazdai jelszót"
 
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:190
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:136
@@ -2382,7 +2413,7 @@ msgid "Channel"
 msgstr "Csatorna"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:428
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:126
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:142
 msgid "Channel Analysis"
 msgstr "Csatorna elemzés"
 
@@ -2394,6 +2425,11 @@ msgstr "Sávszélesség"
 msgid "Check filesystems before mount"
 msgstr "Fájlrendszerek ellenőrzése csatolás előtt"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:77
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
+msgid "Check for updates"
+msgstr ""
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2522
 msgid "Check this option to delete the existing networks from this radio."
 msgstr ""
@@ -2402,6 +2438,11 @@ msgstr ""
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:110
 msgid "Checking archive…"
 msgstr "Archívum ellenőrzése…"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:162
+msgid "Checking for updates..."
+msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:195
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:197
@@ -2502,6 +2543,7 @@ msgstr "Klónozás"
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5214
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:173
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:179
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:47
 msgid "Close"
 msgstr "Bezárás"
 
@@ -2598,8 +2640,8 @@ msgid ""
 msgstr ""
 "Bonyolulttá teszi a kulcs újratelepítési támadásokat kliensoldalon a kulcsok "
 "telepítéséhez használt <abbr title=\"Bővíthető hitelesítési protokoll a "
-"helyi hálózaton keresztül (Extensible Authentication Protocol Over LAN)"
-"\">EAPOL</abbr>-kulcskeretek újraküldésének letiltásával. Ez a megoldás "
+"helyi hálózaton keresztül (Extensible Authentication Protocol Over "
+"LAN)\">EAPOL</abbr>-kulcskeretek újraküldésének letiltásával. Ez a megoldás "
 "átjárhatósági problémákat és a kulcsegyeztetés robusztusságának csökkenését "
 "okozhatja, különösen nagy forgalmú környezetekben."
 
@@ -2697,7 +2739,15 @@ msgstr ""
 msgid "Configure…"
 msgstr "Beállítás…"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:173
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:43
+msgid "Confirm"
+msgstr "Megerősítés"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:34
+msgid "Confirm Reboot"
+msgstr "Újraindítás megerősítése"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:193
 msgid "Confirm disconnect"
 msgstr "Leválasztás megerősítése"
 
@@ -2736,7 +2786,7 @@ msgid "Connection lost"
 msgstr "A kapcsolat elveszett"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/connections.js:421
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:181
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:197
 msgid "Connections"
 msgstr "Kapcsolatok"
 
@@ -2782,7 +2832,7 @@ msgstr "Folytatás: <strong><a href=\"#%q.%q\">%h</a></strong>"
 msgid "Continue in calling chain"
 msgstr "Folytatás a hívó láncban"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:651
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:673
 msgctxt "Chain policy: accept"
 msgid "Continue processing unmatched packets"
 msgstr "Folytassa a nem illeszkedő csomagok feldolgozását"
@@ -2896,6 +2946,10 @@ msgctxt "nft meta hour"
 msgid "Current time"
 msgstr "Aktuális idő"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:90
+msgid "Current version"
+msgstr ""
+
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:29
 msgctxt "nft meta day"
 msgid "Current weekday"
@@ -2909,6 +2963,10 @@ msgstr "Aktuális hétköznap"
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:83
 msgid "Custom Interface"
 msgstr "Egyéni interfész"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:113
+msgid "Custom branding"
+msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:408
 msgid ""
@@ -2927,8 +2985,8 @@ msgid ""
 "Customizes the behaviour of the device <abbr title=\"Light Emitting "
 "Diode\">LED</abbr>s if possible."
 msgstr ""
-"A készülékbe épített <abbr title=\"Fénykibocsátó dióda (Light Emitting Diode)"
-"\">LED</abbr>-ek működésének testreszabása, ha lehetséges."
+"A készülékbe épített <abbr title=\"Fénykibocsátó dióda (Light Emitting "
+"Diode)\">LED</abbr>-ek működésének testreszabása, ha lehetséges."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1224
 msgid "DAD transmits"
@@ -3128,6 +3186,10 @@ msgctxt "footstrap"
 msgid "Dark"
 msgstr "Sötét"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
+msgid "Dark mode"
+msgstr ""
+
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/50_dsl.js:29
 msgid "Data Rate"
 msgstr "Adatsebesség"
@@ -3243,6 +3305,7 @@ msgstr "IPv6-előtag használata"
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:162
 #: modules/luci-compat/luasrc/view/cbi/tsection.htm:16
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:253
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-sshkeys.js:33
 msgid "Delete"
 msgstr "Törlés"
 
@@ -3250,6 +3313,7 @@ msgstr "Törlés"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:83
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:205
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:211
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-sshkeys.js:34
 msgid "Delete key"
 msgstr "Kulcs törlése"
 
@@ -3351,8 +3415,8 @@ msgstr "Célzóna"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/led-trigger/netdev.js:13
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:227
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:260
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:334
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:369
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:335
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:370
 #: protocols/luci-proto-batman-adv/htdocs/luci-static/resources/protocol/batadv_vlan.js:48
 #: protocols/luci-proto-external/htdocs/luci-static/resources/protocol/external.js:29
 msgid "Device"
@@ -3395,7 +3459,7 @@ msgstr "Eszköztípus"
 msgid "Device unreachable!"
 msgstr "Az eszköz elérhetetlen!"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:53
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:72
 msgid "Device unreachable! Still waiting for device..."
 msgstr "Az eszköz elérhetetlen! Várakozás tovább az eszközre…"
 
@@ -3574,7 +3638,7 @@ msgstr "Leválasztási kísérlet sikertelen"
 msgid "Disconnection attempt failed."
 msgstr "Lecsatlakozás sikertelen."
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:59
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:61
 msgid "Disk space"
 msgstr "Használt tárterület"
 
@@ -3718,17 +3782,26 @@ msgstr "Tartomány fehérlista"
 msgid "Don't Fragment"
 msgstr "Ne tördeljen"
 
-#: modules/luci-compat/luasrc/view/cbi/tblsection.htm:152
-msgid "Down"
-msgstr "Le"
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:124
+msgid "Donation Address"
+msgstr "Adományozási cím"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3511
 msgid "Download"
 msgstr "Letöltés"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:32
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
+msgid "Download Rate (RX)"
+msgstr "Letöltési sebesség (RX)"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:392
 msgid "Download backup"
 msgstr "Biztonsági mentés letöltése"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:184
+msgid "Download failed. Check the router's connection to GitHub and try again."
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3603
 msgid "Download failed: %s"
@@ -3738,11 +3811,19 @@ msgstr "Letöltés sikertelen: %s"
 msgid "Download mtdblock"
 msgstr "Az <em>mtdblock</em> letöltése"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:76
+msgid "Download package"
+msgstr ""
+
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:830
 msgid "Download peer configuration file"
 msgstr "Peer-beállítófájl letöltése"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1859
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:178
+msgid "Downloading the update..."
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1920
 msgid "Downstream SNR offset"
 msgstr "Belső jel-zaj arány (Signal-to-Noise Ratio) eltolás"
 
@@ -3809,7 +3890,7 @@ msgctxt "nft drop action"
 msgid "Drop packet"
 msgstr "Csomag eldobása"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:647
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:669
 msgctxt "Chain policy: drop"
 msgid "Drop unmatched packets"
 msgstr "Nem illeszkedő csomagok eldobása"
@@ -3827,8 +3908,8 @@ msgid ""
 "Dropbear offers <abbr title=\"Secure Shell\">SSH</abbr> network shell access "
 "and an integrated <abbr title=\"Secure Copy\">SCP</abbr> server"
 msgstr ""
-"A Dropbear hálózati <abbr title=\"Biztonságos rendszerhéj (Secure Shell)"
-"\">SSH</abbr> parancsértelmező hozzáférést és integrált <abbr "
+"A Dropbear hálózati <abbr title=\"Biztonságos rendszerhéj (Secure "
+"Shell)\">SSH</abbr> parancsértelmező hozzáférést és integrált <abbr "
 "title=\"Biztonságos másolási protokoll (Secure Copy Protocol)\">SCP</abbr>-"
 "szervert biztosít"
 
@@ -4131,7 +4212,7 @@ msgstr "Óriás keretek átengedésének engedélyezése"
 msgid "Enable MAC address learning"
 msgstr "MAC-cím tanulás engedélyezése"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:265
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:273
 msgid "Enable NTP client"
 msgstr ""
 "<abbr title=\"Hálózati idő protokoll (Network Time Protocol)\">NTP</abbr>-"
@@ -4296,7 +4377,7 @@ msgstr "Egyedi-küldésű elárasztás engedélyezése"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1991
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2173
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:222
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:330
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:331
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:65
 #: protocols/luci-proto-mbim/htdocs/luci-static/resources/protocol/mbim.js:109
 #: protocols/luci-proto-mbim/htdocs/luci-static/resources/protocol/mbim.js:118
@@ -4763,7 +4844,7 @@ msgid "Files"
 msgstr "Fájlok"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:170
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:294
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:295
 msgid "Filesystem"
 msgstr "Fájlrendszer"
 
@@ -4856,7 +4937,7 @@ msgstr "Tűzfal jelölő"
 msgid "Firmware File"
 msgstr "Firmware fájl"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:70
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:111
 msgid "Firmware Version"
 msgstr "Firmware-verzió"
 
@@ -4898,6 +4979,10 @@ msgstr "Lapos"
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:843
 msgid "Follow"
 msgstr "Követés"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
+msgid "Follow system"
+msgstr ""
 
 #: themes/luci-theme-footstrap/root/usr/share/luci/menu.d/luci-theme-footstrap.json:3
 msgid "Footstrap"
@@ -5294,6 +5379,7 @@ msgstr "Globális hálózati beállítások"
 msgid "Go to firmware upgrade..."
 msgstr "Ugrás a firmware frissítéshez…"
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:73
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:62
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:196
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:73
@@ -5318,6 +5404,10 @@ msgstr "Jó"
 msgctxt "nft goto action"
 msgid "Goto chain <strong><a href=\"#%q.%q\">%h</a></strong>"
 msgstr "Ugrás láncra: <strong><a href=\"#%q.%q\">%h</a></strong>"
+
+#: themes/luci-theme-argon/root/usr/share/rpcd/acl.d/luci-theme-argon.json:3
+msgid "Grant UCI access for luci-theme-argon"
+msgstr ""
 
 #: modules/luci-mod-network/root/usr/share/rpcd/acl.d/luci-mod-network.json:51
 msgid "Grant access to DHCP configuration"
@@ -5399,11 +5489,15 @@ msgstr "Jogosultság adása a hálózat beállításaihoz"
 msgid "Grant access to network diagnostic tools"
 msgstr "Jogosultság adása a hálózat-diagnosztikához"
 
+#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
+msgid "Grant access to network speed display"
+msgstr ""
+
 #: modules/luci-base/root/usr/share/rpcd/acl.d/luci-base.json:37
 msgid "Grant access to network status information"
 msgstr "Jogosultság adása a hálózat információkhoz"
 
-#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
+#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:61
 msgid "Grant access to port status display"
 msgstr "Jogosultság adása a portállapot-kijelzéshez"
 
@@ -5440,7 +5534,7 @@ msgstr "Jogosultság adása az <em>uHTTPd</em> beállításaihoz"
 msgid "Grant access to wireless channel status"
 msgstr "Jogosultság adása a vezeték nélküli csatorna állapotához"
 
-#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:61
+#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:70
 msgid "Grant access to wireless status display"
 msgstr "Jogosultság adása a vezeték nélküli állapotkijelzéshez"
 
@@ -5504,6 +5598,10 @@ msgstr "Rendszeraktivitás (kernel: heartbeat)"
 msgid "Hello interval"
 msgstr "Hello időköz"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:121
+msgid "Help & Feedback"
+msgstr "Súgó és visszajelzés"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:109
 msgid ""
 "Here you can configure the basic aspects of your device like its hostname or "
@@ -5546,7 +5644,7 @@ msgstr "Magas"
 msgid "Honor gratuitous ARP"
 msgstr "Kéretlen ARP figyelembe vétele"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:694
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:716
 msgctxt "Chain hook description"
 msgid "Hook: <strong>%h</strong> (%h), Priority: <strong>%d</strong>"
 msgstr "Horgony: <strong>%h</strong> (%h), Prioritás: <strong>%d</strong>"
@@ -5584,7 +5682,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:78
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:938
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:432
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:66
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:107
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:110
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:169
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:130
@@ -5773,6 +5871,10 @@ msgstr "{nxdomain} által felülbírálandó IP-címek"
 msgid "IPsec XFRM"
 msgstr "IPsec XFRM"
 
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:88
+msgid "IPtables Firewall"
+msgstr "IPtables tűzfal"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:82
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:105
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:858
@@ -5861,7 +5963,7 @@ msgstr "IPv4-előtag"
 msgid "IPv4 prefix length"
 msgstr "IPv4-előtag hossza"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:726
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:748
 msgid "IPv4 traffic table \"%h\""
 msgstr "IPv4-forgalmi tábla: \"%h\""
 
@@ -5887,7 +5989,7 @@ msgstr "IPv4/IPv6"
 msgid "IPv4/IPv6 (both - defaults to IPv4)"
 msgstr "IPv4/IPv6 (mindkettő – alapértelmezetten IPv4)"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:734
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:756
 msgid "IPv4/IPv6 traffic table \"%h\""
 msgstr "IPv4/IPv6 forgalmi tábla: \"%h\""
 
@@ -6025,7 +6127,7 @@ msgstr "IPv6-utótag"
 msgid "IPv6 support"
 msgstr "IPv6 támogatás"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:730
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:752
 msgid "IPv6 traffic table \"%h\""
 msgstr "IPv6-forgalmi tábla: \"%h\""
 
@@ -6127,7 +6229,7 @@ msgid "If set, the meaning of the match options is inverted"
 msgstr "Bejelölve az illesztési lehetőségek jelentése az ellenkezőjére fordul"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:234
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:338
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:339
 msgid ""
 "If specified, mount the device by its UUID instead of a fixed device node"
 msgstr ""
@@ -6135,7 +6237,7 @@ msgstr ""
 "alapján lesz csatolva"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:247
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:353
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:354
 msgid ""
 "If specified, mount the device by the partition label instead of a fixed "
 "device node"
@@ -6160,7 +6262,7 @@ msgstr ""
 "Ha nincs bejelölve, akkor a hirdetett DNS-szerver címek figyelmen kívül "
 "maradnak"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:317
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:318
 msgid ""
 "If your physical memory is insufficient unused data can be temporarily "
 "swapped to a swap-device resulting in a higher amount of usable <abbr "
@@ -6354,8 +6456,8 @@ msgstr "Bemeneti eszköznév"
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:166
 msgid "Initial EPS Bearer"
 msgstr ""
-"Kezdeti <abbr title=\"Fejlett csomagátviteli rendszer (Evolved Packet System)"
-"\">EPS</abbr>-vivő"
+"Kezdeti <abbr title=\"Fejlett csomagátviteli rendszer (Evolved Packet "
+"System)\">EPS</abbr>-vivő"
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:175
 msgid "Initial EPS Bearer APN"
@@ -6413,6 +6515,18 @@ msgstr "%s telepítése"
 msgid "Install protocol extensions..."
 msgstr "Protokoll-kiterjesztések telepítése…"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:190
+msgid "Installation failed. See the installation log for details."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:85
+msgid "Installation log"
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:180
+msgid "Installing the update. Please wait..."
+msgstr ""
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:612
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1101
 msgid "Instance"
@@ -6454,6 +6568,8 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:55
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:77
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:44
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:31
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:66
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:109
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:168
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/routes.js:178
@@ -6600,6 +6716,10 @@ msgstr ""
 msgid "Invalid IPv6 address"
 msgstr "Érvénytelen IPv6-cím"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:60
+msgid "Invalid PNG image or dimensions."
+msgstr ""
+
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gre.js:78
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gretap.js:83
 msgid "Invalid TOS value, expected 00..FF or inherit"
@@ -6671,6 +6791,7 @@ msgid "Invalid server URL"
 msgstr "Érvénytelen szerver URL"
 
 #: modules/luci-base/ucode/template/sysauth.ut:12
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:13
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:32
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:53
 msgid "Invalid username and/or password! Please try again."
@@ -6697,6 +6818,10 @@ msgstr "Hídport elszigetelése"
 msgid "Isolate Clients"
 msgstr "Kliensek elszigetelése"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:123
+msgid "Issue Feedback"
+msgstr "Probléma-visszajelzés"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:238
 msgid ""
 "It appears that you are trying to flash an image that does not fit into the "
@@ -6715,6 +6840,7 @@ msgstr ""
 "partnerkapcsolatokat létesít az interneten keresztül az Yggdrasil Jumpert "
 "futtató távoli csomópontokkal, tűzfal- vagy portbeállítás nélkül."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:80
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:79
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:211
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:90
@@ -6763,12 +6889,12 @@ msgstr "Életben tartás"
 msgid "Kernel"
 msgstr "Rendszermag (kernel)"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:253
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:105
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:313
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:121
 msgid "Kernel Log"
 msgstr "Kernel napló"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:71
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:112
 msgid "Kernel Version"
 msgstr "Rendszermag (kernel) verzió"
 
@@ -6881,7 +7007,7 @@ msgid "LPR"
 msgstr "Hálózati nyomtató (LPR)"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:247
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:353
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:354
 msgid "Label"
 msgstr "Címke"
 
@@ -6910,6 +7036,10 @@ msgstr ""
 msgid "Last Error"
 msgstr "Utolsó hiba"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:153
+msgid "Last checked: %s"
+msgstr ""
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1085
 msgid "Last member interval"
 msgstr "Utolsó tag lekérdezési időköz"
@@ -6922,6 +7052,10 @@ msgstr "Késleltetés"
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:87
 msgid "Latest Handshake"
 msgstr "Utolsó kapcsolatfelvétel"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:91
+msgid "Latest stable version"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:678
 msgid "Layer 2"
@@ -7010,10 +7144,6 @@ msgstr ""
 "lehet szükség, de ennek használatával az átvitel hatékonysága jelentősen "
 "csökkenhet. Lehetőleg ne engedélyezze a 802.11b adatátviteli sebességet."
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:779
-msgid "Legacy rules detected"
-msgstr "Örökölt szabályok észlelve"
-
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5199
 msgid "Legend:"
 msgstr "Jelmagyarázat:"
@@ -7023,7 +7153,11 @@ msgctxt "footstrap"
 msgid "Light"
 msgstr "Világos"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:768
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
+msgid "Light mode"
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:799
 msgid "Limit"
 msgstr "Korlát"
 
@@ -7136,7 +7270,7 @@ msgid "List of domains to allow {rfc_1918_link} responses for."
 msgstr ""
 "Tartományok listája, amelyeknél az {rfc_1918_link} válaszok engedélyezettek."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:309
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:317
 msgid "List of upstream NTP server candidates with which to synchronize."
 msgstr ""
 "Az időszinkronizáláshoz használandó külső NTP-szerver jelöltek listája."
@@ -7200,12 +7334,12 @@ msgstr ""
 "Port figyelése a bejövő <abbr title=\"Tartománynév rendszer (Domain Name "
 "System)\">DNS</abbr>-lekérdezésekhez."
 
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:151
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:167
 #: themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut:45
 msgid "Load"
 msgstr "Terhelés"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:74
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:115
 msgid "Load Average"
 msgstr "Átlagos terhelés"
 
@@ -7231,7 +7365,7 @@ msgstr "Adatbetöltés…"
 msgid "Loading directory contents…"
 msgstr "Könyvtártartalmak betöltése…"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:1956
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:1957
 #: modules/luci-base/ucode/template/view.ut:4
 #: modules/luci-mod-status/ucode/template/admin_status/index.ut:12
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:40
@@ -7318,7 +7452,7 @@ msgstr "Helyi IPv6-cím"
 msgid "Local Startup"
 msgstr "Helyi indítás"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:72
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:113
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:126
 msgid "Local Time"
 msgstr "Helyi idő"
@@ -7401,12 +7535,13 @@ msgid "Log facility"
 msgstr "Napló létesítménykódja"
 
 #: modules/luci-base/ucode/template/sysauth.ut:38
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:55
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:36
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:129
 msgid "Log in"
 msgstr "Bejelentkezés"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2697
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2698
 msgid "Log in…"
 msgstr "Bejelentkezés…"
 
@@ -7455,6 +7590,10 @@ msgstr ""
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/grev6tap.js:62
 msgid "Logical network to which the tunnel will be added (bridged) (optional)."
 msgstr "Logikai hálózat, amelyhez az alagút (hidalt) hozzáadódik (opcionális)."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
+msgid "Login logo"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1166
 msgid "Loose filtering"
@@ -7579,7 +7718,7 @@ msgstr "MX"
 msgid "Mail"
 msgstr "Levelezés (mail)"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:282
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:283
 msgid ""
 "Make sure to clone the root filesystem using something like the commands "
 "below:"
@@ -7928,8 +8067,9 @@ msgid ""
 "Minimum time allowed between sending unsolicited <abbr title=\"Router "
 "Advertisement, ICMPv6 Type 134\">RA</abbr>. Default is 200 seconds."
 msgstr ""
-"Legkisebb kéretlen <abbr title=\"Router hirdetése (Router Advertisement)"
-"\">RA</abbr> (ICMPv6 134-es típus) időköz (alapértelmezetten 200 másodperc)."
+"Legkisebb kéretlen <abbr title=\"Router hirdetése (Router "
+"Advertisement)\">RA</abbr> (ICMPv6 134-es típus) időköz (alapértelmezetten "
+"200 másodperc)."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/switch.js:202
 msgid "Mirror monitor port"
@@ -7976,7 +8116,7 @@ msgctxt "footstrap"
 msgid "Mode"
 msgstr "Mód"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:67
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:108
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/view/modemmanager/status.js:83
 msgid "Model"
 msgstr "Modell"
@@ -8060,7 +8200,7 @@ msgstr "Csatolási pontok"
 msgid "Mount Points - Mount Entry"
 msgstr "Csatolási pontok – csatolási bejegyzés"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:318
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:319
 msgid "Mount Points - Swap Entry"
 msgstr "Csatolási pontok - cserehelybejegyzés"
 
@@ -8080,7 +8220,7 @@ msgstr "Csatlakoztatott eszközök csatolása"
 msgid "Mount filesystems not specifically configured"
 msgstr "A fájlrendszerek csatolása nincs kifejezetten beállítva"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:311
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:312
 msgid "Mount options"
 msgstr "Csatolási lehetőségek"
 
@@ -8141,6 +8281,10 @@ msgstr "Csoport-küldésből<br/>egyedi-küldés"
 msgid "Must be in %s format."
 msgstr "%s formátumban kell lennie."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:77
+msgid "Mute background video"
+msgstr ""
+
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:197
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:197
 msgid "My Peer"
@@ -8154,7 +8298,7 @@ msgstr "NAS-azonosító"
 msgid "NAT"
 msgstr "NAT"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:637
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:659
 msgid "NAT action chain \"%h\""
 msgstr "NAT művelet-lánc \"%h\""
 
@@ -8179,6 +8323,10 @@ msgstr "NCM (Network Control Model)"
 msgid "NDP-Proxy slave"
 msgstr "NDP-Proxy segéd"
 
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:76
+msgid "NFtables Firewall"
+msgstr "NFtables tűzfal"
+
 #: protocols/luci-proto-vpnc/htdocs/luci-static/resources/protocol/vpnc.js:72
 msgid "NT Domain"
 msgstr "NT-tartomány"
@@ -8191,7 +8339,7 @@ msgstr "Időszinkron (NTP)"
 msgid "NTP Servers"
 msgstr "NTP-szerverek"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:308
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:316
 msgid "NTP server candidates"
 msgstr "NTP-szerver jelöltek"
 
@@ -8246,6 +8394,7 @@ msgstr ""
 "Az {etc_hosts} mappában nem szereplő nevekre a válasz: {not_found} (nem "
 "található)."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:44
 #: themes/luci-theme-openwrt-2020/ucode/template/themes/openwrt2020/header.ut:37
 #: themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut:41
 msgid "Navigation"
@@ -8292,6 +8441,10 @@ msgstr "Hálózati regisztráció"
 msgid "Network SSID"
 msgstr "Hálózati SSID"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:15
+msgid "Network Speed"
+msgstr "Hálózati sebesség"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:61
 msgid "Network address"
 msgstr "Hálózati cím"
@@ -8329,7 +8482,7 @@ msgstr "Hálózati eszköz aktivitás (kernel: netdev)"
 msgid "Network device is not present"
 msgstr "A hálózati eszköz nincs jelen"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:746
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:768
 msgid "Network device table \"%h\""
 msgstr "Hálózat eszköztáblája: \"%h\""
 
@@ -8439,6 +8592,10 @@ msgstr "Nincs beállítva a WireGuard interfész."
 msgid "No active leases found"
 msgstr "Nem található aktív bérlet"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
+msgid "No active network interfaces"
+msgstr "Nincsenek aktív hálózati interfészek"
+
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:16
 msgid "No allowed mode configuration found."
 msgstr "Engedélyezett mód beállítás nem található."
@@ -8532,7 +8689,7 @@ msgstr "Nincs egyező előtag használatban"
 msgid "No negative cache"
 msgstr "Nincs negatív gyorsítótár"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:795
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:804
 msgid "No nftables ruleset loaded."
 msgstr "Nincs betöltött nftables szabálykészlet."
 
@@ -8541,6 +8698,7 @@ msgctxt "footstrap"
 msgid "No pages found"
 msgstr "Nem található oldal"
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:70
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:59
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:193
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:70
@@ -8566,7 +8724,11 @@ msgstr "Nem található előnyben részesített mód beállítás."
 msgid "No public keys present yet."
 msgstr "Még nincsenek nyilvános kulcsok."
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:714
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:156
+msgid "No release notes were published."
+msgstr ""
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:736
 msgctxt "nft chain is empty"
 msgid "No rules in this chain"
 msgstr "Nincsenek szabályok ebben a láncban"
@@ -8643,9 +8805,9 @@ msgstr "Normál"
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:257
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:261
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:267
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:256
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:264
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:275
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:316
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:324
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:335
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/routesj.js:159
 msgid "Not"
 msgstr "Negált"
@@ -8663,9 +8825,18 @@ msgstr "Nem tag"
 msgid "Not associated"
 msgstr "Nincs hozzárendelve"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:138
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:166
+msgid "Not checked yet."
+msgstr ""
+
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:60
 msgid "Not connected"
 msgstr "Nincs csatlakoztatva"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:186
+msgid "Not enough free space to install the update."
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:54
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:92
@@ -8923,10 +9094,6 @@ msgid ""
 msgstr ""
 "Egy adott időpontban csak az egyik MAC-cím lehet aktív használatban a "
 "hálózaton."
-
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:784
-msgid "Open iptables rules overview…"
-msgstr "iptables szabályok áttekintésének megnyitása…"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:470
 msgid "Open list..."
@@ -9389,6 +9556,12 @@ msgstr "PIO-könyvtár"
 msgid "PMK R1 Push"
 msgstr "PMK R1 felküldés"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:104
+msgid ""
+"PNG images, 16–1024 pixels per side, up to 1 MiB. Browser icons must be "
+"square."
+msgstr ""
+
 #: modules/luci-compat/luasrc/model/network/proto_ppp.lua:13
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/ppp.js:43
 msgid "PPP"
@@ -9442,6 +9615,10 @@ msgstr "PXE IPv6-on keresztül"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:546
 msgid "PXE/TFTP"
 msgstr "PXE / TFTP"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:185
+msgid "Package verification failed. Check for updates and try again."
+msgstr ""
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/view/modemmanager/status.js:103
 msgid "Packet Service State"
@@ -9508,6 +9685,8 @@ msgstr "Átengedés (Fizikai eszköz tükrözése egyetlen MAC VLAN-hoz)"
 #: protocols/luci-proto-openfortivpn/htdocs/luci-static/resources/protocol/openfortivpn.js:103
 #: protocols/luci-proto-vpnc/htdocs/luci-static/resources/protocol/vpnc.js:58
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:301
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:27
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:28
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:19
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:78
 msgid "Password"
@@ -9609,7 +9788,11 @@ msgctxt "footstrap"
 msgid "Pattern"
 msgstr "Minta"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2745
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
+msgid "Pause background video"
+msgstr ""
+
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2746
 msgid "Paused"
 msgstr "Szüneteltetve"
 
@@ -9691,7 +9874,7 @@ msgstr "Perfect Forward Secrecy (PFS)"
 msgid "Perform outgoing packets serialization (optional)."
 msgstr "Kimenő csomagok szerializálása (opcionális)."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:34
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:53
 msgid "Perform reboot"
 msgstr "Újraindítás végrehajtása"
 
@@ -9737,6 +9920,10 @@ msgstr "Ping"
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:64
 msgid "Pkts."
 msgstr "csom."
+
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
+msgid "Play background video"
+msgstr ""
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-assets.js:15
 msgctxt "footstrap"
@@ -9796,7 +9983,7 @@ msgstr "PoE-állapot"
 msgid "Policy"
 msgstr "Házirend"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:695
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:717
 msgctxt "Chain hook policy"
 msgid "Policy: <strong>%h</strong> (%h)"
 msgstr "Házirend: <strong>%h</strong> (%h)"
@@ -9887,7 +10074,12 @@ msgstr "Előtag használata"
 msgid "Prefix suppressor"
 msgstr "Előtag elnyomása"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:93
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:177
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:193
+msgid "Preparing the update..."
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:113
 msgid "Present"
 msgstr "Van"
 
@@ -9942,11 +10134,12 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:218
 msgid ""
-"Prevents overly broad routes being considered. Setting 16 would consider /"
-"17, /24, /28 or more specific routes yet ignore /16, /8, /0 (default) routes"
+"Prevents overly broad routes being considered. Setting 16 would "
+"consider /17, /24, /28 or more specific routes yet ignore /16, /8, /0 "
+"(default) routes"
 msgstr ""
-"Megakadályozza a túl tág útvonalak figyelembevételét. 16-os érték esetén a /"
-"17, /24, /28 vagy pontosabb útvonalakat figyelembe veszi, a /16, /8, /0 "
+"Megakadályozza a túl tág útvonalak figyelembevételét. 16-os érték esetén "
+"a /17, /24, /28 vagy pontosabb útvonalakat figyelembe veszi, a /16, /8, /0 "
 "(alapértelmezett) útvonalakat viszont figyelmen kívül hagyja"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:667
@@ -10014,9 +10207,13 @@ msgid "PrivateKey setting is missing or invalid"
 msgstr "<emyPrivateKey</em> beállítása hiányzik vagy érvénytelen"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/processes.js:75
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:114
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:130
 msgid "Processes"
 msgstr "Folyamatok"
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:122
+msgid "Project Website"
+msgstr "Projekt webhelye"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:67
 msgid "Prot."
@@ -10038,7 +10235,7 @@ msgstr "Protokoll"
 msgid "Provide DHCPv4 services on this interface."
 msgstr "DHCPv4-szolgáltatások nyújtása ezen az interfészen."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:290
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:298
 msgid "Provide NTP server"
 msgstr "NTP-szerver szolgáltatása"
 
@@ -10054,7 +10251,7 @@ msgstr ""
 msgid "Provide new network"
 msgstr "Új hálózat szolgáltatása"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:296
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:304
 msgid ""
 "Provide the NTP server to the selected interface or, if unspecified, to all "
 "interfaces"
@@ -10086,6 +10283,7 @@ msgid "Public Key"
 msgstr "Nyilvános kulcs"
 
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:235
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-sshkeys.js:47
 msgid "Public key"
 msgstr "Nyilvános kulcs"
 
@@ -10289,6 +10487,10 @@ msgstr ""
 msgid "Read %s to configure the DHCP server."
 msgstr "%s beolvasása a DHCP-szerver beállításához."
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:70
+msgid "Read-only"
+msgstr "Csak olvasható"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:70
 msgid "Really delete the following software repository public key?"
 msgstr "Biztosan törli a következő tároló nyilvános kulcsát?"
@@ -10297,7 +10499,7 @@ msgstr "Biztosan törli a következő tároló nyilvános kulcsát?"
 msgid "Really switch protocol?"
 msgstr "Valóban protokollt cserél?"
 
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:139
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:155
 msgid "Realtime Graphs"
 msgstr "Valós idejű grafikonok"
 
@@ -10316,8 +10518,8 @@ msgstr "Újraindítás"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:153
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:162
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:46
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:51
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:65
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:70
 msgid "Rebooting…"
 msgstr "Újraindítás…"
 
@@ -10342,6 +10544,7 @@ msgid "Received Data"
 msgstr "Fogadott adat"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:292
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-overview.js:39
 msgid "Received bytes"
 msgstr "Fogadott bájtok"
 
@@ -10392,7 +10595,15 @@ msgstr "Hivatkozások"
 msgid "Refresh Channels"
 msgstr "Csatornák frissítése"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2739
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:255
+msgid "Refresh interval"
+msgstr "Frissítési időköz"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:255
+msgid "Refresh interval in seconds"
+msgstr "Frissítési időköz másodpercben"
+
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2740
 msgid "Refreshing"
 msgstr "Frissítés"
 
@@ -10470,10 +10681,23 @@ msgstr "Átjátszás innen"
 msgid "Relay to address"
 msgstr "Átjátszás címre"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:188
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:251
+msgid "Release information has changed or expired. Check for updates again."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:73
+msgid "Release notes"
+msgstr ""
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:100
 msgctxt "daemon reload action"
 msgid "Reload"
 msgstr "Újratöltés"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:80
+msgid "Reload page"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:61
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:82
@@ -10744,8 +10968,8 @@ msgstr "Meghatározott IP-cím lefoglalása ennek az eszköznek"
 msgid "Reserved tag"
 msgstr "Foglalt címke"
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3006
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2220
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3011
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2221
 #: modules/luci-compat/luasrc/view/cbi/delegator.htm:17
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:30
 #: modules/luci-compat/luasrc/view/cbi/simpleform.htm:66
@@ -10846,6 +11070,10 @@ msgstr "Visszaállítás"
 msgid "Restore backup"
 msgstr "Biztonsági mentés visszaállítása"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:98
+msgid "Restore default"
+msgstr ""
+
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:369
 msgid ""
 "Retrieve the listener addresses from the Yggdrasil interface configuration."
@@ -10860,7 +11088,7 @@ msgstr "Jelszó felfedése/elrejtése"
 msgid "Reverse path filter"
 msgstr "Fordított útvonal szűrő"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:271
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:331
 msgid "Reverse sort"
 msgstr "Fordított sorrend"
 
@@ -10955,7 +11183,7 @@ msgstr ""
 "szervert, és a <em>TFTP-szerver gyökere</em> könyvtárból szolgálja ki a "
 "fájlokat."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:277
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:278
 msgid "Root preparation"
 msgstr "Gyökér előkészítés"
 
@@ -10972,7 +11200,7 @@ msgstr "Lekerekítés"
 msgid "Route Allowed IPs"
 msgstr "Engedélyezett IP-k irányítása"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:633
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:655
 msgid "Route action chain \"%h\""
 msgstr "Útvonal művelet-lánc \"%h\""
 
@@ -11051,20 +11279,20 @@ msgstr "Útválasztási tábla a szabálynak megfelelő forgalom illesztéséhez
 msgid "Rule"
 msgstr "Szabály"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:703
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:725
 msgid "Rule actions"
 msgstr "Szabályműveletek"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:557
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:573
 msgctxt "nft comment"
 msgid "Rule comment: %s"
 msgstr "Szabály megjegyzés: %s"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:641
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:663
 msgid "Rule container chain \"%h\""
 msgstr "Szabálytároló-lánc \"%h\""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:702
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:724
 msgid "Rule matches"
 msgstr "Szabályegyezések"
 
@@ -11080,7 +11308,7 @@ msgstr ""
 "A szabályok - olyan feltételek alapján, mint a forráscím vagy az interfész - "
 "határozzák meg, hogy melyik útválasztási táblát kell használni."
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2382
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2383
 msgid "Runtime error"
 msgstr "Futás idejű hiba"
 
@@ -11162,12 +11390,12 @@ msgstr "SSTP-port"
 msgid "SSTP Server"
 msgstr "SSTP-szerver"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:317
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:318
 msgid "SWAP"
 msgstr "SWAP"
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3912
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2215
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3917
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2216
 #: modules/luci-compat/luasrc/view/cbi/error.htm:17
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:26
 #: modules/luci-compat/luasrc/view/cbi/header.htm:20
@@ -11176,7 +11404,7 @@ msgstr "SWAP"
 msgid "Save"
 msgstr "Mentés"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2197
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2198
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5216
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:22
 msgid "Save & Apply"
@@ -11218,6 +11446,10 @@ msgctxt "footstrap"
 msgid "Saving"
 msgstr "Mentés"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:140
+msgid "Saving theme mode…"
+msgstr ""
+
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/view/footstrap/appearance.js:403
 msgctxt "footstrap"
 msgid "Scale"
@@ -11241,13 +11473,13 @@ msgid "Scheduling daemon"
 msgstr "Ütemezési háttérf. (Scheduling)"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:168
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:144
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:194
 msgctxt "scroll to top (the head) of the log file"
 msgid "Scroll to head"
 msgstr "Görgetés felülre"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:158
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:134
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:181
 msgctxt "scroll to bottom (the tail) of the log file"
 msgid "Scroll to tail"
 msgstr "Görgetés alulra"
@@ -11284,7 +11516,7 @@ msgstr "Szakasz hozzáadva"
 msgid "Section removed"
 msgstr "Szakasz eltávolítva"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:311
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:312
 msgid "See \"mount\" manpage for details"
 msgstr "Nézze meg a „mount” kézikönyvoldalt a részletekért"
 
@@ -11404,7 +11636,7 @@ msgstr "Szolgáltatás típusa"
 msgid "Services"
 msgstr "Szolgáltatások"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2687
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2688
 msgid "Session expired"
 msgstr "A munkamenet lejárt"
 
@@ -11626,6 +11858,7 @@ msgstr "Kihagyás"
 msgid "Skip from backup files that are equal to those in /rom"
 msgstr "A '/rom'-ban található fájlok kihagyása"
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:38
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:88
 #: themes/luci-theme-openwrt-2020/ucode/template/themes/openwrt2020/header.ut:33
 #: themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut:37
@@ -11948,8 +12181,8 @@ msgstr ""
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/grev6tap.js:84
 msgid ""
 "Specify a Traffic Class. Can be <code>inherit</code> (the outer header "
-"inherits the value of the inner header) or an hexadecimal value "
-"<code>00..FF</code> (optional)."
+"inherits the value of the inner header) or an hexadecimal value <code>00.."
+"FF</code> (optional)."
 msgstr ""
 "Forgalmi osztály megadása. Lehet <code>inherit</code> (a külső fejléc örökli "
 "a belső fejléc értékét) vagy egy <code>00..FF</code> hexadecimális érték "
@@ -11971,8 +12204,8 @@ msgid ""
 "Specify an MTU (Maximum Transmission Unit) other than the default (1280 "
 "bytes)."
 msgstr ""
-"Egy <abbr title=\"Legnagyobb átviteli egység (Maximum Transmission Unit)"
-"\">MTU</abbr> megadása az alapértelmezettől (1280 bájt) eltérően."
+"Egy <abbr title=\"Legnagyobb átviteli egység (Maximum Transmission "
+"Unit)\">MTU</abbr> megadása az alapértelmezettől (1280 bájt) eltérően."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:806
 msgid ""
@@ -12121,7 +12354,7 @@ msgstr "WPS leállítása"
 msgid "Stop refresh"
 msgstr "Frissítés leállítása"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:38
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:40
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:16
 msgid "Storage"
 msgstr "Tárolás"
@@ -12265,7 +12498,7 @@ msgid "Syslog"
 msgstr "Rendszernapló (syslog)"
 
 #: modules/luci-base/root/usr/share/luci/menu.d/luci-base.json:26
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:29
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:39
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:108
 #: modules/luci-mod-system/root/usr/share/luci/menu.d/luci-mod-system.json:3
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:16
@@ -12274,8 +12507,8 @@ msgstr "Rendszer"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:29
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/syslog.js:4
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:84
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:96
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:100
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:112
 msgid "System Log"
 msgstr "Rendszernapló"
 
@@ -12398,7 +12631,7 @@ msgstr "Címkék"
 msgid "Target"
 msgstr "Célcím"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:69
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:110
 msgid "Target Platform"
 msgstr "Célplatform"
 
@@ -12406,9 +12639,13 @@ msgstr "Célplatform"
 msgid "Target network"
 msgstr "Célhálózat"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:60
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:62
 msgid "Temp space"
 msgstr "Átmeneti tárterület"
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:129
+msgid "Temperature"
+msgstr "Hőmérséklet"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/processes.js:50
 msgid "Terminate"
@@ -12718,7 +12955,7 @@ msgstr ""
 "beállítási állapot megtartásához."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:260
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:369
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:370
 msgid ""
 "The device file of the memory or partition (<abbr title=\"for example\">e.g."
 "</abbr> <code>/dev/sda1</code>)"
@@ -12827,6 +13064,15 @@ msgstr "Ennek az eszköznek a megjelenő gépneve (opcionális)."
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:583
 msgid "The hostname of the boot server"
 msgstr "A rendszerindító-szerver gépneve"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:187
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:252
+msgid "The installed version has changed. Check for updates again."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
+msgid "The installed version is newer than the latest stable release."
+msgstr ""
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:28
 msgid "The interface could not be found"
@@ -12957,7 +13203,7 @@ msgstr ""
 "időköz értékének"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:158
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:42
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:61
 msgid "The reboot command failed with code %d"
 msgstr "Az újraindítási parancs %d kóddal meghiúsult"
 
@@ -13084,6 +13330,17 @@ msgstr ""
 "figyelembe, hogy a mac, a duid vagy a gépnév egyikét továbbra is meg kell "
 "adni (lehet helyettesítő karakter)."
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:282
+msgid ""
+"The theme will be updated using the system package manager. Your Argon "
+"settings will be preserved."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:189
+msgid ""
+"The update was interrupted. Check the installed version before trying again."
+msgstr ""
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:120
 msgid ""
 "The uploaded backup archive appears to be valid and contains the files "
@@ -13130,14 +13387,19 @@ msgctxt "footstrap"
 msgid "Theme"
 msgstr "Téma"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:780
-msgid ""
-"There are legacy iptables rules present on the system. Mixing iptables and "
-"nftables rules is discouraged and may lead to incomplete traffic filtering."
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:46
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:61
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:114
+msgid "Theme mode"
 msgstr ""
-"A rendszerben régi típusú iptables-szabályok vannak. Az iptables- és az "
-"nftables-szabályok vegyes használata nem ajánlott, mert hiányos "
-"forgalomszűréshez vezethet."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:166
+msgid "Theme mode saved."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:330
+msgid "Theme updates"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:300
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:338
@@ -13148,6 +13410,7 @@ msgstr "Nincsenek aktív bérletek"
 msgid "There are no changes to apply"
 msgstr "Nincsenek alkalmazandó változtatások"
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:71
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:60
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:194
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:71
@@ -13475,7 +13738,11 @@ msgstr "ToS"
 msgid "Toggle IPv6 PD via DHCPv6."
 msgstr "IPv6-előtagdelegálás (PD) be- és kikapcsolása DHCPv6-on keresztül."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1841
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:55
+msgid "Toggle navigation"
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1902
 msgid "Tone"
 msgstr "Tónus"
 
@@ -13489,7 +13756,7 @@ msgctxt "footstrap"
 msgid "Top"
 msgstr "Felül"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:35
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:36
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:24
 msgid "Total Available"
 msgstr "Összes elérhető"
@@ -13518,11 +13785,11 @@ msgstr "Forgalom"
 msgid "Traffic Class"
 msgstr "Forgalmi osztály"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:629
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:651
 msgid "Traffic filter chain \"%h\""
 msgstr "Forgalomszűrő-lánc \"%h\""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:548
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:564
 msgctxt "nft counter"
 msgid "Traffic matched by rule: %.1000mPackets, %.1024mBytes"
 msgstr "Szabálynak megfelelő forgalom: %.1000mPackets, %.1024mBytes"
@@ -13568,6 +13835,7 @@ msgid "Transmitted Data"
 msgstr "Küldött adat"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:298
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-overview.js:38
 msgid "Transmitted bytes"
 msgstr "Küldött bájtok"
 
@@ -13602,6 +13870,10 @@ msgstr "Aktiváló"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/led-trigger/netdev.js:20
 msgid "Trigger Mode"
 msgstr "Aktiváló mód"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:111
+msgid "Try again after %s."
+msgstr ""
 
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/6in4.js:69
 msgid "Tunnel ID"
@@ -13710,9 +13982,19 @@ msgid "UUCP"
 msgstr "UUCP"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:234
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:338
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:339
 msgid "UUID"
 msgstr "UUID"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:109
+msgid ""
+"Unable to check for updates. Check the router's network connection and try "
+"again."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:168
+msgid "Unable to compare this version. View the release for details."
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:16
 #: modules/luci-base/htdocs/luci-static/resources/network.js:17
@@ -13735,8 +14017,13 @@ msgstr "Nem lehet meghatározni a külső interfészt"
 msgid "Unable to dispatch"
 msgstr "Nem lehet elküldeni"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:110
+msgid ""
+"Unable to load custom branding. Reload this page or reinstall the theme."
+msgstr ""
+
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:130
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:111
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:159
 msgid "Unable to load log data:"
 msgstr "Nem lehet betölteni a naplóadatokat:"
 
@@ -13749,6 +14036,11 @@ msgstr "Nem lehet beszerezni a kliens-azonosítót"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:200
 msgid "Unable to obtain mount information"
 msgstr "Nem lehet beszerezni a csatolási információkat"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:228
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:271
+msgid "Unable to read update progress. Reconnecting..."
+msgstr ""
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:310
 msgid "Unable to reset ip6tables counters: %s"
@@ -13778,6 +14070,14 @@ msgstr "Nem lehet visszaállítani a tűzfalat: %s"
 msgid "Unable to save contents: %s"
 msgstr "Nem lehet elmenteni a tartalmat: %s"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:64
+msgid "Unable to save custom branding."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:155
+msgid "Unable to save theme mode. Please try again."
+msgstr ""
+
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:14
 msgid "Unable to set allowed mode list."
 msgstr "Nem lehet beállítani az engedélyezett módok listáját."
@@ -13785,6 +14085,10 @@ msgstr "Nem lehet beállítani az engedélyezett módok listáját."
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:17
 msgid "Unable to set preferred mode."
 msgstr "Nem lehet beállítani az előnyben részesített módot."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:253
+msgid "Unable to start the update. Check for updates and try again."
+msgstr ""
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:29
 msgid "Unable to verify PIN"
@@ -13850,6 +14154,10 @@ msgstr "Ismeretlen hiba (%s)"
 msgid "Unknown error code"
 msgstr "Ismeretlen hibakód"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:137
+msgid "Unknown version"
+msgstr ""
+
 #: modules/luci-base/htdocs/luci-static/resources/network.js:2097
 #: modules/luci-base/htdocs/luci-static/resources/protocol/none.js:6
 #: modules/luci-compat/luasrc/model/network.lua:965
@@ -13911,13 +14219,35 @@ msgstr "Címkézetlen"
 msgid "Untitled peer"
 msgstr "Névtelen peer"
 
-#: modules/luci-compat/luasrc/view/cbi/tblsection.htm:151
-msgid "Up"
-msgstr "Fel"
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:281
+msgid "Update Argon to %s?"
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:170
+msgid "Update available."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:181
+msgid "Update installed. Reload the page to use the new version."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:78
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:294
+msgid "Update now"
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5027
 msgid "Upload"
 msgstr "Feltöltés"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:97
+msgid "Upload PNG..."
+msgstr ""
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:33
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
+msgid "Upload Rate (TX)"
+msgstr "Feltöltési sebesség (TX)"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:439
 msgid ""
@@ -13944,6 +14274,10 @@ msgstr "Fájl feltöltése"
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3423
 msgid "Upload file…"
 msgstr "Fájl feltöltése…"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:106
+msgid "Upload for both..."
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4973
 msgid "Upload has been cancelled"
@@ -13990,8 +14324,8 @@ msgstr ""
 "A „Folytatás” megnyomására az <em>ifname</em> lehetőségek új nevet kapnak, "
 "és a hálózat újraindul a frissített beállítás alkalmazásához."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:94
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:73
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:114
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:114
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:142
 msgid "Uptime"
 msgstr "Futási idő"
@@ -14016,7 +14350,7 @@ msgstr "Vivőjel használata"
 msgid "Use DHCP"
 msgstr "DHCP használata"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:303
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:311
 msgid "Use DHCP advertised servers"
 msgstr "DHCP által meghirdetett szerverek használata"
 
@@ -14055,6 +14389,10 @@ msgstr "MTU használata az alagút interfészen"
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/map.js:80
 msgid "Use TTL on tunnel interface"
 msgstr "TTL használata alagút interfészen"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:275
+msgid "Use as docker root directory (/opt)"
+msgstr "Használja docker gyökérkönyvtárként (/opt)"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:274
 msgid "Use as external overlay (/overlay)"
@@ -14153,7 +14491,7 @@ msgctxt "footstrap"
 msgid "Use the palette's"
 msgstr "A paletta színeinek használata"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:36
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:35
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:173
 msgid "Used"
 msgstr "Használt"
@@ -14168,12 +14506,12 @@ msgid ""
 "needed with normal WPA(2)-PSK."
 msgstr ""
 "Két különböző célra használják: <abbr title=\"Távoli hitelesítési hívás "
-"felhasználói szolgáltatáshoz (Remote Authentication Dial In User Service)"
-"\">RADIUS</abbr> <abbr title=\"Hálózati hozzáférési szerver (Network Access "
-"Server)\">NAS</abbr>-azonosító és 802.11r R0KH-azonosító. Nem szükséges "
-"normál <abbr title=\"Wi-Fi védett hozzáférés (Wi-fi Protected Access)\">WPA</"
-"abbr>2-<abbr title=\"Fáziseltolásos kulcsolás (Phase-Shift Keying)\">PSK</"
-"abbr> esetén."
+"felhasználói szolgáltatáshoz (Remote Authentication Dial In User "
+"Service)\">RADIUS</abbr> <abbr title=\"Hálózati hozzáférési szerver (Network "
+"Access Server)\">NAS</abbr>-azonosító és 802.11r R0KH-azonosító. Nem "
+"szükséges normál <abbr title=\"Wi-Fi védett hozzáférés (Wi-fi Protected "
+"Access)\">WPA</abbr>2-<abbr title=\"Fáziseltolásos kulcsolás (Phase-Shift "
+"Keying)\">PSK</abbr> esetén."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:307
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:315
@@ -14202,6 +14540,8 @@ msgstr "Felhasználói kulcs (PEM-kódolású)"
 #: protocols/luci-proto-openconnect/htdocs/luci-static/resources/protocol/openconnect.js:143
 #: protocols/luci-proto-openfortivpn/htdocs/luci-static/resources/protocol/openfortivpn.js:101
 #: protocols/luci-proto-vpnc/htdocs/luci-static/resources/protocol/vpnc.js:56
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:22
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:23
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:13
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:72
 msgid "Username"
@@ -14349,7 +14689,7 @@ msgstr "Gyártó"
 msgid "Vendor Class to send when requesting DHCP"
 msgstr "DHCP-kérésekor küldendő gyártóosztály"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:313
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:329
 msgid "Verdict map: <var>%h</var> is"
 msgstr "Döntéstábla: <var>%h</var> értéke"
 
@@ -14357,6 +14697,10 @@ msgstr "Döntéstábla: <var>%h</var> értéke"
 msgid "Verify unsigned domain responses really come from unsigned domains."
 msgstr ""
 "Ellenőrizze, hogy az aláíratlan tartományválaszok valóban aláíratlanok."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:179
+msgid "Verifying the package..."
+msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:198
 msgid "Verifying the uploaded image file."
@@ -14375,6 +14719,10 @@ msgstr "Via (kimenő interfész)"
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:241
 msgid "Via shall be specified when %s is a multicast address"
 msgstr "Ha a(z) %s csoportos (multicast) cím, a Via mezőt is meg kell adni"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:75
+msgid "View release"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:457
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1707
@@ -14435,14 +14783,14 @@ msgid ""
 "WPA-Encryption requires wpa_supplicant (for client mode) or hostapd (for AP "
 "and ad-hoc mode) to be installed."
 msgstr ""
-"A WPA-titkosításához „wpa_supplicant” (kliens módnál) vagy „hostapd” "
-"(hozzáférési pontnál és eseti módban) telepítése szükséges."
+"A WPA-titkosításához „wpa_supplicant” (kliens módnál) vagy "
+"„hostapd” (hozzáférési pontnál és eseti módban) telepítése szükséges."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:159
 msgid "WPS status"
 msgstr "WPS állapot"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:47
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:66
 msgid "Waiting for device..."
 msgstr "Várakozás a készülékre..."
 
@@ -14622,7 +14970,7 @@ msgstr "WireGuard peer letiltva"
 #: modules/luci-mod-network/root/usr/share/luci/menu.d/luci-mod-network.json:17
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:11
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:341
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:169
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:185
 msgid "Wireless"
 msgstr "Vezeték nélküli kapcsolat"
 
@@ -14725,6 +15073,7 @@ msgid "You may add multiple unique Relay To on the same Listen addr."
 msgstr ""
 "Több egyedi átjátszási címet is hozzáadhat ugyanahhoz a figyelési címhez."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:81
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:80
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:212
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:91
@@ -14739,6 +15088,10 @@ msgstr ""
 msgctxt "footstrap"
 msgid "Your own surface colours on the Colours tab override the palette."
 msgstr "A Színek lapon megadott saját felületszínek felülbírálják a palettát."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
+msgid "Your theme is up to date."
+msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:215
 msgid "ZRam Compression Algorithm"
@@ -14765,11 +15118,11 @@ msgstr ""
 "_http lehetséges, egyetlen böngésző sem támogatja az SRV (Server) "
 "bejegyzéseket.)"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:268
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:328
 msgid "and above"
 msgstr "és felette"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:260
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:320
 msgid "and:"
 msgstr "és:"
 
@@ -14824,7 +15177,7 @@ msgstr "automatikusan az SSID-ből származtatva"
 msgid "baseT"
 msgstr "baseT"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:258
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:318
 msgid "between:"
 msgstr "Közötte:"
 
@@ -15037,7 +15390,7 @@ msgid "in the sidebar"
 msgstr "az oldalsávban"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:269
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:277
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:337
 msgid "including:"
 msgstr "Szűrés:"
 
@@ -15189,7 +15542,7 @@ msgstr "a háttéren"
 msgid "open network"
 msgstr "nyitott hálózat"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:345
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:361
 msgid "or"
 msgstr "vagy"
 
@@ -15356,7 +15709,7 @@ msgstr "egyedi érték"
 msgid "unknown"
 msgstr "ismeretlen"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:35
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:47
 msgid "unknown version"
 msgstr "ismeretlen verzió"
 
@@ -15655,3 +16008,24 @@ msgstr "{example_nx} visszaad: {nxdomain}."
 #: modules/luci-compat/luasrc/view/cbi/delegator.htm:20
 msgid "« Back"
 msgstr "« Vissza"
+
+#~ msgid "Down"
+#~ msgstr "Le"
+
+#~ msgid "Legacy rules detected"
+#~ msgstr "Örökölt szabályok észlelve"
+
+#~ msgid "Open iptables rules overview…"
+#~ msgstr "iptables szabályok áttekintésének megnyitása…"
+
+#~ msgid ""
+#~ "There are legacy iptables rules present on the system. Mixing iptables "
+#~ "and nftables rules is discouraged and may lead to incomplete traffic "
+#~ "filtering."
+#~ msgstr ""
+#~ "A rendszerben régi típusú iptables-szabályok vannak. Az iptables- és az "
+#~ "nftables-szabályok vegyes használata nem ajánlott, mert hiányos "
+#~ "forgalomszűréshez vezethet."
+
+#~ msgid "Up"
+#~ msgstr "Fel"

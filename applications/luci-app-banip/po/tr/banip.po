@@ -952,10 +952,6 @@ msgstr "İşlem Günlüğü"
 msgid "Profile used by 'msmtp' for banIP notification E-Mails."
 msgstr "BanIP bildirim e-postaları için 'msmtp' tarafından kullanılan profil."
 
-#: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "Protokol/URL biçimi desteklenmiyor"
-
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:1061
 msgid "RIPE - serving Europe, Middle East and Central Asia"
 msgstr "RIPE - Avrupa, Orta Doğu ve Orta Asya'ya hizmet vermektedir"
@@ -1565,3 +1561,6 @@ msgstr "udp-flood"
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:863
 msgid "warn"
 msgstr "uyar"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "Protokol/URL biçimi desteklenmiyor"

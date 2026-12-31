@@ -243,7 +243,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:533
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:765
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:813
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:863
 msgid "Changes on this tab needs an adblock service restart to take effect."
 msgstr ""
 "Perubahan pada tab ini memerlukan mulai ulang layanan adblock agar "
@@ -494,13 +493,6 @@ msgstr "Aktifkan Penelusuran Aman"
 msgid "Enable Unfiltered DNS Routing"
 msgstr "Aktifkan Perutean DNS Tanpa Penyaringan"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid ""
-"Enable a GeoIP map that shows the geographical location of the blocked "
-"domains."
-msgstr ""
-"Aktifkan peta GeoIP yang menampilkan lokasi geografis domain yang diblokir."
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:417
 msgid "Enable the adblock service."
 msgstr "Aktifkan layanan pemblokir iklan."
@@ -704,10 +696,6 @@ msgstr ""
 msgid "General Settings"
 msgstr "Setelan Umum"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid "GeoIP Map"
-msgstr "Peta GeoIP"
-
 #: applications/luci-app-adblock/root/usr/share/rpcd/acl.d/luci-app-adblock.json:3
 msgid "Grant access to LuCI app adblock"
 msgstr "Berikan akses ke aplikasi LuCI adblock"
@@ -764,10 +752,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:231
 msgid "Invalid characters"
 msgstr "Karakter tidak valid"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:848
-msgid "Invalid characters in the tcpdump filter expression!"
-msgstr ""
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:43
 msgid "Invalid feed entry: %s"
@@ -969,10 +953,6 @@ msgstr ""
 "Profil yang digunakan oleh 'msmtp' untuk email pemberitahuan pemblokiran "
 "iklan."
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "Format Protokol/URL tidak didukung"
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:711
 msgid "QRCode for Remote Access"
 msgstr "Kode QR untuk Akses Jarak Jauh"
@@ -1046,14 +1026,6 @@ msgstr "Laporkan jumlah chunk yang digunakan oleh tcpdump."
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:828
 msgid "Report chunk size used by tcpdump in MByte."
 msgstr "Laporkan ukuran chunk yang digunakan oleh tcpdump dalam MByte."
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve IPs"
-msgstr "Selesaikan IP"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
-msgstr ""
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:138
 msgid "Result"
@@ -1433,3 +1405,19 @@ msgstr "smartdns"
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:769
 msgid "unbound"
 msgstr "tak terbatas"
+
+#~ msgid ""
+#~ "Enable a GeoIP map that shows the geographical location of the blocked "
+#~ "domains."
+#~ msgstr ""
+#~ "Aktifkan peta GeoIP yang menampilkan lokasi geografis domain yang "
+#~ "diblokir."
+
+#~ msgid "GeoIP Map"
+#~ msgstr "Peta GeoIP"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "Format Protokol/URL tidak didukung"
+
+#~ msgid "Resolve IPs"
+#~ msgstr "Selesaikan IP"

@@ -11,15 +11,15 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 5.15.1\n"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:108
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:122
 msgid "Allocation bind ports randomly instead of sequentially."
 msgstr "随机而非按顺序分配绑定端口。"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:103
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:117
 msgid "Bind port"
 msgstr "绑定端口"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:134
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:148
 msgid "Congestion control"
 msgstr "拥堵控制"
 
@@ -27,16 +27,16 @@ msgstr "拥堵控制"
 msgid "Enable"
 msgstr "启用"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:143
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:157
 msgid "External IP"
 msgstr "外部 IP"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:150
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:164
 msgid "External Port"
 msgstr "外部端口"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:93
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:134
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:100
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:148
 msgid "For TCP mode"
 msgstr "用于 TCP 模式"
 
@@ -44,23 +44,23 @@ msgstr "用于 TCP 模式"
 msgid "For UDP mode"
 msgstr "用于 UDP 模式"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:111
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:125
 msgid "Forward mode"
 msgstr "转发模式"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:119
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:133
 msgid "Forward target"
 msgstr "转发目标"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:124
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:138
 msgid "Forward target port"
 msgstr "转发目标端口"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:129
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:143
 msgid "Forward timeout"
 msgstr "转发超时"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:98
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:112
 msgid "Fwmark"
 msgstr "防火墙标记"
 
@@ -68,7 +68,7 @@ msgstr "防火墙标记"
 msgid "Grant access to LuCI app natmap"
 msgstr "允许 LuCI 应用 natmap 访问相关资源"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:93
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:100
 msgid "HTTP server"
 msgstr "HTTP 服务器"
 
@@ -92,7 +92,7 @@ msgstr "接口"
 msgid "Keep-alive interval"
 msgstr "Keep-alive 间隔"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:99
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:113
 msgid "Mark fwmark for STUN/HTTP outbound traffic"
 msgstr "标记 STUN/HTTP 出站流量的 fwmark"
 
@@ -101,7 +101,7 @@ msgstr "标记 STUN/HTTP 出站流量的 fwmark"
 msgid "NATMap"
 msgstr "NATMap"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:139
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:153
 msgid "Notify script"
 msgstr "通知脚本"
 
@@ -109,7 +109,7 @@ msgstr "通知脚本"
 msgid "Protocol"
 msgstr "协议"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:107
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:121
 msgid "Randomly allocation ports"
 msgstr "随机分配端口"
 

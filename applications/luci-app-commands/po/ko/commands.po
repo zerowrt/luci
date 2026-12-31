@@ -28,11 +28,11 @@ msgstr ""
 msgid "Allow the user to provide additional command line arguments"
 msgstr "사용자가 추가 명령줄 인수를 입력할 수 있도록 허용합니다"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:145
+#: applications/luci-app-commands/ucode/template/commands.ut:162
 msgid "Arguments:"
 msgstr "인수:"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:163
+#: applications/luci-app-commands/ucode/template/commands.ut:180
 msgid "Collecting data..."
 msgstr "데이터 수집 중..."
 
@@ -52,7 +52,7 @@ msgstr "명령이 종료되었습니다. (상태 코드 %d)"
 msgid "Command line to execute"
 msgstr "실행할 명령줄입니다"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:143
+#: applications/luci-app-commands/ucode/template/commands.ut:160
 msgid "Command:"
 msgstr "명령:"
 
@@ -62,7 +62,7 @@ msgstr "설정"
 
 #: applications/luci-app-commands/htdocs/luci-static/resources/view/commands.js:10
 #: applications/luci-app-commands/root/usr/share/luci/menu.d/luci-app-commands.json:3
-#: applications/luci-app-commands/ucode/template/commands.ut:126
+#: applications/luci-app-commands/ucode/template/commands.ut:143
 msgid "Custom Commands"
 msgstr "사용자 정의 명령"
 
@@ -78,7 +78,7 @@ msgstr "대시보드"
 msgid "Description"
 msgstr "설명"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:149
+#: applications/luci-app-commands/ucode/template/commands.ut:166
 msgid "Download"
 msgstr "다운로드"
 
@@ -86,7 +86,7 @@ msgstr "다운로드"
 msgid "Grant UCI access for luci-app-commands"
 msgstr "luci-app-commands의 UCI 접근 권한 부여"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:151
+#: applications/luci-app-commands/ucode/template/commands.ut:168
 msgid "Link"
 msgstr "링크"
 
@@ -98,7 +98,7 @@ msgstr "불러오는 중"
 msgid "Public access"
 msgstr "공개 접근"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:148
+#: applications/luci-app-commands/ucode/template/commands.ut:165
 msgid "Run"
 msgstr "실행"
 
@@ -118,6 +118,6 @@ msgstr ""
 "이 페이지에서는 웹 인터페이스에서 간편하게 실행할 수 있는 사용자 정의 셸 명령"
 "을 설정할 수 있습니다."
 
-#: applications/luci-app-commands/ucode/template/commands.ut:133
+#: applications/luci-app-commands/ucode/template/commands.ut:150
 msgid "This section contains no values yet"
 msgstr "등록된 명령 없음"

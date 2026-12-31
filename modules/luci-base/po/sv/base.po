@@ -17,7 +17,7 @@ msgstr ""
 msgid "!known (not known)"
 msgstr "!känd (icke känd)"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:750
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:772
 msgctxt "Yet unknown nftables table family (\"family\" table \"name\")"
 msgid "\"%h\" table \"%h\""
 msgstr "\"%h\" tabell \"%h\""
@@ -165,12 +165,12 @@ msgid "-- custom --"
 msgstr "-- anpassad --"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:250
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:356
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:357
 msgid "-- match by label --"
 msgstr "-- matcha enligt märke --"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:236
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:340
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:341
 msgid "-- match by uuid --"
 msgstr "-- matcha enligt uuid --"
 
@@ -214,7 +214,7 @@ msgstr "1"
 msgid "1 Minute Load:"
 msgstr "Belastning senaste minuten:"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:386
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:402
 msgctxt "nft amount of flags"
 msgid "1 flag"
 msgid_plural "%d flags"
@@ -702,7 +702,7 @@ msgstr ""
 msgid "A directory with the same name already exists."
 msgstr "En katalog med samma namn finns redan."
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2689
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2690
 msgid "A new login is required since the authentication session expired."
 msgstr "En ny inloggning krävs då autentiseringssessionen har upphört."
 
@@ -840,7 +840,7 @@ msgstr "ARP-proxy"
 msgid "ARP retry threshold"
 msgstr "ARP-tröskel för nya försök"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:738
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:760
 msgid "ARP traffic table \"%h\""
 msgstr "Trafik-tabell \"%h\" för ARP"
 
@@ -1551,12 +1551,16 @@ msgstr "Anonym montering"
 msgid "Anonymous Swap"
 msgstr "Anonym Swap"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:62
+msgid "Another update is running. Please try again."
+msgstr ""
+
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:33
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:61
 msgid "Any"
 msgstr "Valfri"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:619
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:641
 msgctxt "nft match any traffic"
 msgid "Any packet"
 msgstr "Vilket paket som helst"
@@ -1585,7 +1589,7 @@ msgstr ""
 msgid "Apply these DHCP Options"
 msgstr "Tillämpa dessa DHCP-alternativ"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2198
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2199
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5217
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5348
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5489
@@ -1597,9 +1601,13 @@ msgid "Applying configuration changes… %ds"
 msgstr "Verkställer ändringar i konfigurationen... %ds"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:875
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:68
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:109
 msgid "Architecture"
 msgstr "Arkitektur"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:35
+msgid "Are you sure you want to reboot the system?"
+msgstr "Är du säker på att du vill starta om systemet?"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:147
 msgid "Arp-scan"
@@ -1741,6 +1749,12 @@ msgid ""
 "DFS channels, no channel is found then."
 msgstr ""
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:82
+msgid ""
+"Automatic installation is unavailable. Download the package to update "
+"manually."
+msgstr ""
+
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:97
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:97
 msgid ""
@@ -1866,7 +1880,7 @@ msgstr "Band"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:730
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/bandwidth.js:311
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:160
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:176
 msgid "Bandwidth"
 msgstr "Bandbredd"
 
@@ -1937,7 +1951,7 @@ msgstr ""
 msgid "Better"
 msgstr "Bättre"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:295
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:303
 msgid "Bind NTP server"
 msgstr "Bind NTP-server"
 
@@ -2051,7 +2065,7 @@ msgstr "Port-specifika alternativ för brygga"
 msgid "Bridge ports"
 msgstr "Portar för brygga"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:742
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:764
 msgid "Bridge traffic table \"%h\""
 msgstr "Trafiktabell för brygga ”%h”"
 
@@ -2075,6 +2089,10 @@ msgstr "Aktivera brygggränssnittet även om inga portar är anslutna"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1110
 msgid "Broadcast"
 msgstr "Broadcast"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
+msgid "Browser icon"
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3442
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4966
@@ -2117,6 +2135,7 @@ msgstr "CNAME"
 msgid "CNAME or fqdn"
 msgstr "CNAME eller FQDN"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:120
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/processes.js:68
 msgid "CPU usage (%)"
 msgstr "CPU-användning (%)"
@@ -2133,6 +2152,11 @@ msgstr "Cacha godtyckliga resursposter"
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:25
 msgid "Cached"
 msgstr "Cachad"
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
+msgid "Calculating..."
+msgstr "Beräknar..."
 
 #: modules/luci-compat/luasrc/model/network/proto_modemmanager.lua:53
 #: modules/luci-compat/luasrc/model/network/proto_qmi.lua:53
@@ -2162,9 +2186,11 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2562
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:128
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:297
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:50
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:73
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:209
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:457
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:288
 msgid "Cancel"
 msgstr "Avbryt"
 
@@ -2172,32 +2198,32 @@ msgstr "Avbryt"
 msgid "Cannot parse configuration: %s"
 msgstr "Det går inte att tolka konfigurationen: %s"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:669
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:691
 msgctxt "Chain hook: forward"
 msgid "Capture incoming packets addressed to other hosts"
 msgstr "Fånga inkommande paket adresserade till andra värdar"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:661
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:683
 msgctxt "Chain hook: prerouting"
 msgid "Capture incoming packets before any routing decision"
 msgstr "Fånga inkommande paket före routningsbeslut"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:665
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:687
 msgctxt "Chain hook: input"
 msgid "Capture incoming packets routed to the local system"
 msgstr "Fånga inkommande paket som routas till det lokala systemet"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:677
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:699
 msgctxt "Chain hook: postrouting"
 msgid "Capture outgoing packets after any routing decision"
 msgstr "Fånga utgående paket efter routningsbeslut"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:673
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:695
 msgctxt "Chain hook: output"
 msgid "Capture outgoing packets originating from the local system"
 msgstr "Fånga utgående paket som kommer från det lokala systemet"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:657
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:679
 msgctxt "Chain hook: ingress"
 msgid "Capture packets directly after the NIC received them"
 msgstr "Fånga paket direkt efter att nätverkskortet har tagit emot dem"
@@ -2291,7 +2317,7 @@ msgstr ""
 msgid "Chain"
 msgstr "Kedja"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:681
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:703
 msgctxt "Yet unknown nftables chain hook"
 msgid "Chain hook \"%h\""
 msgstr "Kedjehook ”%h”"
@@ -2299,6 +2325,10 @@ msgstr "Kedjehook ”%h”"
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5197
 msgid "Changes"
 msgstr "Ändringar"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:107
+msgid "Changes apply immediately. Reload open pages to update their icons."
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5476
 msgid ""
@@ -2317,7 +2347,7 @@ msgstr "Ändringar har återställts."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:46
 msgid "Changes the administrator password for accessing the device"
-msgstr "Ändrar administratörens lösenord för att få tillgång till enheten"
+msgstr "Ändrar administratörslösenordet för åtkomst till enheten"
 
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:190
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:136
@@ -2330,7 +2360,7 @@ msgid "Channel"
 msgstr "Kanal"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:428
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:126
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:142
 msgid "Channel Analysis"
 msgstr "Analys för kanaler"
 
@@ -2342,6 +2372,11 @@ msgstr "Räckvidd för kanal"
 msgid "Check filesystems before mount"
 msgstr "Kontrollera filsystemen innan de monteras"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:77
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
+msgid "Check for updates"
+msgstr ""
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2522
 msgid "Check this option to delete the existing networks from this radio."
 msgstr ""
@@ -2351,6 +2386,11 @@ msgstr ""
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:110
 msgid "Checking archive…"
 msgstr "Kontrollerar arkivet…"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:162
+msgid "Checking for updates..."
+msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:195
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:197
@@ -2449,6 +2489,7 @@ msgstr "Klona"
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5214
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:173
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:179
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:47
 msgid "Close"
 msgstr "Stäng"
 
@@ -2637,7 +2678,15 @@ msgstr "Konfigurerar driftläget för NDP-proxytjänsten på det här gränssnit
 msgid "Configure…"
 msgstr "Konfigurera…"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:173
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:43
+msgid "Confirm"
+msgstr "Bekräfta"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:34
+msgid "Confirm Reboot"
+msgstr "Bekräfta omstart"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:193
 msgid "Confirm disconnect"
 msgstr "Bekräfta frånkoppling"
 
@@ -2676,7 +2725,7 @@ msgid "Connection lost"
 msgstr "Anslutning förlorad"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/connections.js:421
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:181
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:197
 msgid "Connections"
 msgstr "Anslutningar"
 
@@ -2722,7 +2771,7 @@ msgstr "Fortsätt i <strong><a href=\"#%q.%q\">%h</a></strong>"
 msgid "Continue in calling chain"
 msgstr "Fortsätt i anropande kedja"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:651
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:673
 msgctxt "Chain policy: accept"
 msgid "Continue processing unmatched packets"
 msgstr "Fortsätt bearbeta omatchade paket"
@@ -2834,6 +2883,10 @@ msgctxt "nft meta hour"
 msgid "Current time"
 msgstr "Nuvarande tid"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:90
+msgid "Current version"
+msgstr ""
+
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:29
 msgctxt "nft meta day"
 msgid "Current weekday"
@@ -2847,6 +2900,10 @@ msgstr "Nuvarande veckodag"
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:83
 msgid "Custom Interface"
 msgstr "Anpassat gränssnitt"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:113
+msgid "Custom branding"
+msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:408
 msgid ""
@@ -3066,6 +3123,10 @@ msgctxt "footstrap"
 msgid "Dark"
 msgstr "Mörk"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
+msgid "Dark mode"
+msgstr ""
+
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/50_dsl.js:29
 msgid "Data Rate"
 msgstr "Datahastighet"
@@ -3179,6 +3240,7 @@ msgstr "Delegera IPv6-prefix"
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:162
 #: modules/luci-compat/luasrc/view/cbi/tsection.htm:16
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:253
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-sshkeys.js:33
 msgid "Delete"
 msgstr "Ta bort"
 
@@ -3186,6 +3248,7 @@ msgstr "Ta bort"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:83
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:205
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:211
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-sshkeys.js:34
 msgid "Delete key"
 msgstr "Radera nyckel"
 
@@ -3287,8 +3350,8 @@ msgstr "Destinationens zon"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/led-trigger/netdev.js:13
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:227
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:260
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:334
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:369
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:335
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:370
 #: protocols/luci-proto-batman-adv/htdocs/luci-static/resources/protocol/batadv_vlan.js:48
 #: protocols/luci-proto-external/htdocs/luci-static/resources/protocol/external.js:29
 msgid "Device"
@@ -3331,7 +3394,7 @@ msgstr "Typ av enhet"
 msgid "Device unreachable!"
 msgstr "Enheten kan inte nås!"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:53
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:72
 msgid "Device unreachable! Still waiting for device..."
 msgstr "Enheten kan inte nås! Väntar fortfarande på enheten…"
 
@@ -3509,7 +3572,7 @@ msgstr "Frånkopplingsförsöket misslyckades"
 msgid "Disconnection attempt failed."
 msgstr "Frånkopplingsförsöket misslyckades."
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:59
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:61
 msgid "Disk space"
 msgstr "diskutrymme"
 
@@ -3652,17 +3715,26 @@ msgstr "Tillåtelselista för domäner"
 msgid "Don't Fragment"
 msgstr "Fragmentera inte"
 
-#: modules/luci-compat/luasrc/view/cbi/tblsection.htm:152
-msgid "Down"
-msgstr "Nere"
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:124
+msgid "Donation Address"
+msgstr "Donationsadress"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3511
 msgid "Download"
 msgstr "Hämta"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:32
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
+msgid "Download Rate (RX)"
+msgstr "Nedladdningshastighet (RX)"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:392
 msgid "Download backup"
 msgstr "Ladda ner säkerhetskopia"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:184
+msgid "Download failed. Check the router's connection to GitHub and try again."
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3603
 msgid "Download failed: %s"
@@ -3672,11 +3744,19 @@ msgstr "Hämtningen misslyckades: %s"
 msgid "Download mtdblock"
 msgstr "Hämta mtdblock"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:76
+msgid "Download package"
+msgstr ""
+
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:830
 msgid "Download peer configuration file"
 msgstr "Hämta konfigurationsfil för jämlike"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1859
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:178
+msgid "Downloading the update..."
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1920
 msgid "Downstream SNR offset"
 msgstr "SNR-förskjutning nedströms"
 
@@ -3738,7 +3818,7 @@ msgctxt "nft drop action"
 msgid "Drop packet"
 msgstr "Kassera paket"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:647
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:669
 msgctxt "Chain policy: drop"
 msgid "Drop unmatched packets"
 msgstr "Kassera omatchade paket"
@@ -4044,7 +4124,7 @@ msgstr "Aktivera genomsläpp av jumboramar"
 msgid "Enable MAC address learning"
 msgstr "Aktivera inlärning av MAC-adresser"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:265
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:273
 msgid "Enable NTP client"
 msgstr "Aktivera NTP-klient"
 
@@ -4194,7 +4274,7 @@ msgstr "Aktivera unicast-flooding"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1991
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2173
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:222
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:330
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:331
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:65
 #: protocols/luci-proto-mbim/htdocs/luci-static/resources/protocol/mbim.js:109
 #: protocols/luci-proto-mbim/htdocs/luci-static/resources/protocol/mbim.js:118
@@ -4661,7 +4741,7 @@ msgid "Files"
 msgstr "Filer"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:170
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:294
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:295
 msgid "Filesystem"
 msgstr "filsystem"
 
@@ -4754,7 +4834,7 @@ msgstr "Brandväggsmarkering"
 msgid "Firmware File"
 msgstr "Fil för inbyggd programvara"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:70
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:111
 msgid "Firmware Version"
 msgstr "Firmwareversion"
 
@@ -4796,6 +4876,10 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:843
 msgid "Follow"
 msgstr "Följ"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
+msgid "Follow system"
+msgstr ""
 
 #: themes/luci-theme-footstrap/root/usr/share/luci/menu.d/luci-theme-footstrap.json:3
 msgid "Footstrap"
@@ -5191,6 +5275,7 @@ msgstr "Globala nätverksalternativ"
 msgid "Go to firmware upgrade..."
 msgstr "Gå till firmwareuppgradering…"
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:73
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:62
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:196
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:73
@@ -5215,6 +5300,10 @@ msgstr "Bra"
 msgctxt "nft goto action"
 msgid "Goto chain <strong><a href=\"#%q.%q\">%h</a></strong>"
 msgstr "Gå till kedjan <strong><a href=\"#%q.%q\">%h</a></strong>"
+
+#: themes/luci-theme-argon/root/usr/share/rpcd/acl.d/luci-theme-argon.json:3
+msgid "Grant UCI access for luci-theme-argon"
+msgstr ""
 
 #: modules/luci-mod-network/root/usr/share/rpcd/acl.d/luci-mod-network.json:51
 msgid "Grant access to DHCP configuration"
@@ -5296,11 +5385,15 @@ msgstr "Ge åtkomst till nätverkskonfiguration"
 msgid "Grant access to network diagnostic tools"
 msgstr "Ge åtkomst till nätverksdiagnostikverktyg"
 
+#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
+msgid "Grant access to network speed display"
+msgstr ""
+
 #: modules/luci-base/root/usr/share/rpcd/acl.d/luci-base.json:37
 msgid "Grant access to network status information"
 msgstr "Ge åtkomst till nätverksstatusinformation"
 
-#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
+#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:61
 msgid "Grant access to port status display"
 msgstr "Ge åtkomst till visning av portstatus"
 
@@ -5337,7 +5430,7 @@ msgstr "Ge åtkomst till uHTTPd-konfiguration"
 msgid "Grant access to wireless channel status"
 msgstr "Ge åtkomst till status för trådlösa kanaler"
 
-#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:61
+#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:70
 msgid "Grant access to wireless status display"
 msgstr "Ge åtkomst till visning av trådlös status"
 
@@ -5401,6 +5494,10 @@ msgstr "Heartbeat-intervall (kärna: heartbeat)"
 msgid "Hello interval"
 msgstr "Hello-intervall"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:121
+msgid "Help & Feedback"
+msgstr "Hjälp & feedback"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:109
 msgid ""
 "Here you can configure the basic aspects of your device like its hostname or "
@@ -5441,7 +5538,7 @@ msgstr "Högt"
 msgid "Honor gratuitous ARP"
 msgstr "Respektera gratuitous ARP"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:694
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:716
 msgctxt "Chain hook description"
 msgid "Hook: <strong>%h</strong> (%h), Priority: <strong>%d</strong>"
 msgstr "Hook: <strong>%h</strong> (%h), prioritet: <strong>%d</strong>"
@@ -5479,7 +5576,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:78
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:938
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:432
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:66
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:107
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:110
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:169
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:130
@@ -5666,6 +5763,10 @@ msgstr "IP-adresser som ska åsidosättas med {nxdomain}"
 msgid "IPsec XFRM"
 msgstr "IPsec XFRM"
 
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:88
+msgid "IPtables Firewall"
+msgstr "IPtables-brandvägg"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:82
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:105
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:858
@@ -5753,7 +5854,7 @@ msgstr "IPv4-prefix"
 msgid "IPv4 prefix length"
 msgstr "IPv4-prefixlängd"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:726
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:748
 msgid "IPv4 traffic table \"%h\""
 msgstr "IPv4-trafiktabell ”%h”"
 
@@ -5779,7 +5880,7 @@ msgstr "IPv4/IPv6"
 msgid "IPv4/IPv6 (both - defaults to IPv4)"
 msgstr "IPv4/IPv6 (båda – standard är IPv4)"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:734
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:756
 msgid "IPv4/IPv6 traffic table \"%h\""
 msgstr "IPv4/IPv6-trafiktabell ”%h”"
 
@@ -5917,7 +6018,7 @@ msgstr "IPv6-suffix"
 msgid "IPv6 support"
 msgstr "Stöd för IPv6"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:730
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:752
 msgid "IPv6 traffic table \"%h\""
 msgstr "IPv6-trafiktabell ”%h”"
 
@@ -6020,14 +6121,14 @@ msgid "If set, the meaning of the match options is inverted"
 msgstr "Om detta anges inverteras innebörden av matchningsalternativen"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:234
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:338
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:339
 msgid ""
 "If specified, mount the device by its UUID instead of a fixed device node"
 msgstr ""
 "Om detta anges monteras enheten med dess UUID i stället för en fast enhetsnod"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:247
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:353
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:354
 msgid ""
 "If specified, mount the device by the partition label instead of a fixed "
 "device node"
@@ -6050,7 +6151,7 @@ msgstr "Om avmarkerat konfigureras ingen standardrutt"
 msgid "If unchecked, the advertised DNS server addresses are ignored"
 msgstr "Om avmarkerat ignoreras de annonserade DNS-serveradresserna"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:317
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:318
 msgid ""
 "If your physical memory is insufficient unused data can be temporarily "
 "swapped to a swap-device resulting in a higher amount of usable <abbr "
@@ -6300,6 +6401,18 @@ msgstr "Installera %s"
 msgid "Install protocol extensions..."
 msgstr "Installera protokoll-förlängningar..."
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:190
+msgid "Installation failed. See the installation log for details."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:85
+msgid "Installation log"
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:180
+msgid "Installing the update. Please wait..."
+msgstr ""
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:612
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1101
 msgid "Instance"
@@ -6339,6 +6452,8 @@ msgstr "Integrated Circuit Card Identifier"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:55
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:77
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:44
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:31
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:66
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:109
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:168
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/routes.js:178
@@ -6481,6 +6596,10 @@ msgstr ""
 msgid "Invalid IPv6 address"
 msgstr "Ogiltig IPv6-adress"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:60
+msgid "Invalid PNG image or dimensions."
+msgstr ""
+
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gre.js:78
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gretap.js:83
 msgid "Invalid TOS value, expected 00..FF or inherit"
@@ -6548,6 +6667,7 @@ msgid "Invalid server URL"
 msgstr "Ogiltig server-URL"
 
 #: modules/luci-base/ucode/template/sysauth.ut:12
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:13
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:32
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:53
 msgid "Invalid username and/or password! Please try again."
@@ -6574,6 +6694,10 @@ msgstr "Isolera bryggport"
 msgid "Isolate Clients"
 msgstr "Isolera klienter"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:123
+msgid "Issue Feedback"
+msgstr "Feedback om problem"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:238
 msgid ""
 "It appears that you are trying to flash an image that does not fit into the "
@@ -6592,6 +6716,7 @@ msgstr ""
 "direkta jämlikanslutningar över internet till fjärrnoder som kör Yggdrasil "
 "Jumper utan att brandväggs- eller portkonfiguration krävs."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:80
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:79
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:211
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:90
@@ -6640,12 +6765,12 @@ msgstr "Upprätthåll"
 msgid "Kernel"
 msgstr "Kärna"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:253
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:105
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:313
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:121
 msgid "Kernel Log"
 msgstr "Kernel-logg"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:71
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:112
 msgid "Kernel Version"
 msgstr "Kärnversion"
 
@@ -6759,7 +6884,7 @@ msgid "LPR"
 msgstr "LPR"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:247
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:353
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:354
 msgid "Label"
 msgstr "Märke"
 
@@ -6788,6 +6913,10 @@ msgstr ""
 msgid "Last Error"
 msgstr "Senaste fel"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:153
+msgid "Last checked: %s"
+msgstr ""
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1085
 msgid "Last member interval"
 msgstr "Intervall för sista medlem"
@@ -6800,6 +6929,10 @@ msgstr "Latens"
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:87
 msgid "Latest Handshake"
 msgstr "Senaste handskakning"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:91
+msgid "Latest stable version"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:678
 msgid "Layer 2"
@@ -6889,10 +7022,6 @@ msgstr ""
 "dessa används. Det rekommenderas att inte tillåta 802.11b-hastigheter där "
 "det är möjligt."
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:779
-msgid "Legacy rules detected"
-msgstr "Äldre regler upptäcktes"
-
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5199
 msgid "Legend:"
 msgstr "Legend:"
@@ -6902,7 +7031,11 @@ msgctxt "footstrap"
 msgid "Light"
 msgstr "Ljus"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:768
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
+msgid "Light mode"
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:799
 msgid "Limit"
 msgstr "Gräns"
 
@@ -7011,7 +7144,7 @@ msgstr "Lista över SSH-nyckelfiler för auth"
 msgid "List of domains to allow {rfc_1918_link} responses for."
 msgstr "Lista över domäner där {rfc_1918_link}-svar ska tillåtas."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:309
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:317
 msgid "List of upstream NTP server candidates with which to synchronize."
 msgstr ""
 "Lista över kandidater till uppströms NTP-servrar som synkronisering kan ske "
@@ -7076,12 +7209,12 @@ msgstr "Inställningen ListenPort är ogiltig"
 msgid "Listening port for inbound DNS queries."
 msgstr "Lyssningsportar för ankommande DNS-förfrågningar."
 
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:151
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:167
 #: themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut:45
 msgid "Load"
 msgstr "Last"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:74
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:115
 msgid "Load Average"
 msgstr "Snitt-belastning"
 
@@ -7107,7 +7240,7 @@ msgstr "Laddar data…"
 msgid "Loading directory contents…"
 msgstr "Läser in kataloginnehåll…"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:1956
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:1957
 #: modules/luci-base/ucode/template/view.ut:4
 #: modules/luci-mod-status/ucode/template/admin_status/index.ut:12
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:40
@@ -7194,7 +7327,7 @@ msgstr "Lokal IPv6-adress"
 msgid "Local Startup"
 msgstr "Lokal uppstart"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:72
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:113
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:126
 msgid "Local Time"
 msgstr "Lokal tid"
@@ -7275,12 +7408,13 @@ msgid "Log facility"
 msgstr "Loggfacilitet"
 
 #: modules/luci-base/ucode/template/sysauth.ut:38
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:55
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:36
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:129
 msgid "Log in"
 msgstr "Logga in"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2697
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2698
 msgid "Log in…"
 msgstr "Logga in…"
 
@@ -7329,6 +7463,10 @@ msgstr ""
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/grev6tap.js:62
 msgid "Logical network to which the tunnel will be added (bridged) (optional)."
 msgstr "Logiskt nätverk som tunneln ska läggas till i (bryggat) (valfritt)."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
+msgid "Login logo"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1166
 msgid "Loose filtering"
@@ -7453,7 +7591,7 @@ msgstr "MX"
 msgid "Mail"
 msgstr "E-post"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:282
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:283
 msgid ""
 "Make sure to clone the root filesystem using something like the commands "
 "below:"
@@ -7839,7 +7977,7 @@ msgctxt "footstrap"
 msgid "Mode"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:67
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:108
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/view/modemmanager/status.js:83
 msgid "Model"
 msgstr "Modell"
@@ -7921,7 +8059,7 @@ msgstr "Monteringspunkter"
 msgid "Mount Points - Mount Entry"
 msgstr "Monteringspunkter – monteringspost"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:318
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:319
 msgid "Mount Points - Swap Entry"
 msgstr "Monteringspunkter – växlingspost"
 
@@ -7940,7 +8078,7 @@ msgstr "Montera anslutna enheter"
 msgid "Mount filesystems not specifically configured"
 msgstr "Montera filsystem som inte har konfigurerats särskilt"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:311
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:312
 msgid "Mount options"
 msgstr "Monteringsalternativ"
 
@@ -8001,6 +8139,10 @@ msgstr "Multicast till unicast"
 msgid "Must be in %s format."
 msgstr "Måste vara i formatet %s."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:77
+msgid "Mute background video"
+msgstr ""
+
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:197
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:197
 msgid "My Peer"
@@ -8014,7 +8156,7 @@ msgstr "ID för NAS"
 msgid "NAT"
 msgstr "NAT"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:637
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:659
 msgid "NAT action chain \"%h\""
 msgstr "NAT-åtgärdskedja ”%h”"
 
@@ -8039,6 +8181,10 @@ msgstr "NCM"
 msgid "NDP-Proxy slave"
 msgstr "NDP-proxy-slav"
 
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:76
+msgid "NFtables Firewall"
+msgstr "NFtables-brandvägg"
+
 #: protocols/luci-proto-vpnc/htdocs/luci-static/resources/protocol/vpnc.js:72
 msgid "NT Domain"
 msgstr "NT-domän"
@@ -8051,7 +8197,7 @@ msgstr "NTP"
 msgid "NTP Servers"
 msgstr "NTP-servrar"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:308
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:316
 msgid "NTP server candidates"
 msgstr "NTP-serverkandidater"
 
@@ -8106,6 +8252,7 @@ msgstr "Namn på tunnelenheten"
 msgid "Names not in {etc_hosts} are answered {not_found}."
 msgstr "Namn som inte finns i {etc_hosts} besvaras med {not_found}."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:44
 #: themes/luci-theme-openwrt-2020/ucode/template/themes/openwrt2020/header.ut:37
 #: themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut:41
 msgid "Navigation"
@@ -8152,6 +8299,10 @@ msgstr "Nätverksregistrering"
 msgid "Network SSID"
 msgstr "SSID för nätverket"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:15
+msgid "Network Speed"
+msgstr "Nätverkshastighet"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:61
 msgid "Network address"
 msgstr "Nätverksadress"
@@ -8190,7 +8341,7 @@ msgstr "Nätverksenhetsaktivitet (kärna: netdev)"
 msgid "Network device is not present"
 msgstr "Nätverksenheten finns inte"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:746
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:768
 msgid "Network device table \"%h\""
 msgstr "Tabell för nätverksenhet ”%h”"
 
@@ -8296,6 +8447,10 @@ msgstr "Inga WireGuard-gränssnitt har konfigurerats."
 msgid "No active leases found"
 msgstr "Inga aktiva leasingavtal hittades"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
+msgid "No active network interfaces"
+msgstr "Inga aktiva nätverksgränssnitt"
+
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:16
 msgid "No allowed mode configuration found."
 msgstr "Ingen konfiguration för tillåtet läge hittades."
@@ -8389,7 +8544,7 @@ msgstr "Ingen matchande prefixdelegering"
 msgid "No negative cache"
 msgstr "Ingen negativ cache"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:795
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:804
 msgid "No nftables ruleset loaded."
 msgstr "Ingen nftables-regeluppsättning har lästs in."
 
@@ -8398,6 +8553,7 @@ msgctxt "footstrap"
 msgid "No pages found"
 msgstr "Inga sidor hittades"
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:70
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:59
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:193
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:70
@@ -8423,7 +8579,11 @@ msgstr "Ingen konfiguration för föredraget läge hittades."
 msgid "No public keys present yet."
 msgstr "Inga publika nycklar finns ännu."
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:714
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:156
+msgid "No release notes were published."
+msgstr ""
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:736
 msgctxt "nft chain is empty"
 msgid "No rules in this chain"
 msgstr "Inga regler i den här kedjan"
@@ -8500,9 +8660,9 @@ msgstr "Normal"
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:257
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:261
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:267
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:256
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:264
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:275
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:316
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:324
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:335
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/routesj.js:159
 msgid "Not"
 msgstr "Inte"
@@ -8520,9 +8680,18 @@ msgstr "Inte medlem"
 msgid "Not associated"
 msgstr "Inte associerad"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:138
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:166
+msgid "Not checked yet."
+msgstr ""
+
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:60
 msgid "Not connected"
 msgstr "Inte ansluten"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:186
+msgid "Not enough free space to install the update."
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:54
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:92
@@ -8665,8 +8834,8 @@ msgstr "Av"
 msgid ""
 "Off means VRF traffic will be handled exclusively by sockets bound to VRFs."
 msgstr ""
-"Av innebär att VRF-trafik enbart hanteras av sockets som är bundna till "
-"VRF:er."
+"Av innebär att VRF-trafik enbart hanteras av sockets som är bundna till VRF:"
+"er."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/led-trigger/timer.js:18
 msgid "Off-State Delay"
@@ -8777,10 +8946,6 @@ msgid ""
 msgstr ""
 "Endast en av MAC-adresserna förväntas vara aktiv i nätverket vid en given "
 "tidpunkt."
-
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:784
-msgid "Open iptables rules overview…"
-msgstr "Öppna översikt över iptables-regler…"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:470
 msgid "Open list..."
@@ -9229,6 +9394,12 @@ msgstr "PIO-katalog"
 msgid "PMK R1 Push"
 msgstr "PMK R1 Push"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:104
+msgid ""
+"PNG images, 16–1024 pixels per side, up to 1 MiB. Browser icons must be "
+"square."
+msgstr ""
+
 #: modules/luci-compat/luasrc/model/network/proto_ppp.lua:13
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/ppp.js:43
 msgid "PPP"
@@ -9282,6 +9453,10 @@ msgstr "PXE över IPv6"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:546
 msgid "PXE/TFTP"
 msgstr "PXE/TFTP"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:185
+msgid "Package verification failed. Check for updates and try again."
+msgstr ""
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/view/modemmanager/status.js:103
 msgid "Packet Service State"
@@ -9348,6 +9523,8 @@ msgstr "Genomsläpp (spegla fysisk enhet till ett enda MAC-VLAN)"
 #: protocols/luci-proto-openfortivpn/htdocs/luci-static/resources/protocol/openfortivpn.js:103
 #: protocols/luci-proto-vpnc/htdocs/luci-static/resources/protocol/vpnc.js:58
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:301
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:27
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:28
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:19
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:78
 msgid "Password"
@@ -9445,7 +9622,11 @@ msgctxt "footstrap"
 msgid "Pattern"
 msgstr "Mönster"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2745
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
+msgid "Pause background video"
+msgstr ""
+
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2746
 msgid "Paused"
 msgstr "Pausad"
 
@@ -9527,7 +9708,7 @@ msgstr "Perfect Forward Secrecy"
 msgid "Perform outgoing packets serialization (optional)."
 msgstr "Serialisera utgående paket (valfritt)."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:34
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:53
 msgid "Perform reboot"
 msgstr "Utför omstart"
 
@@ -9573,6 +9754,10 @@ msgstr "Ping"
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:64
 msgid "Pkts."
 msgstr "Pkt."
+
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
+msgid "Play background video"
+msgstr ""
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-assets.js:15
 msgctxt "footstrap"
@@ -9631,7 +9816,7 @@ msgstr "PoE-status"
 msgid "Policy"
 msgstr "Bestämmelse"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:695
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:717
 msgctxt "Chain hook policy"
 msgid "Policy: <strong>%h</strong> (%h)"
 msgstr "Policy: <strong>%h</strong> (%h)"
@@ -9723,7 +9908,12 @@ msgstr "Prefix delegerat"
 msgid "Prefix suppressor"
 msgstr "Prefixundertryckning"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:93
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:177
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:193
+msgid "Preparing the update..."
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:113
 msgid "Present"
 msgstr "Nuvarande"
 
@@ -9778,8 +9968,9 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:218
 msgid ""
-"Prevents overly broad routes being considered. Setting 16 would consider /"
-"17, /24, /28 or more specific routes yet ignore /16, /8, /0 (default) routes"
+"Prevents overly broad routes being considered. Setting 16 would "
+"consider /17, /24, /28 or more specific routes yet ignore /16, /8, /0 "
+"(default) routes"
 msgstr ""
 "Förhindrar att alltför breda rutter beaktas. Värdet 16 beaktar /17, /24, /28 "
 "eller mer specifika rutter men ignorerar /16-, /8- och /0-rutter (standard)"
@@ -9849,9 +10040,13 @@ msgid "PrivateKey setting is missing or invalid"
 msgstr "Inställningen PrivateKey saknas eller är ogiltig"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/processes.js:75
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:114
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:130
 msgid "Processes"
 msgstr "Processer"
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:122
+msgid "Project Website"
+msgstr "Projektwebbplats"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:67
 msgid "Prot."
@@ -9873,7 +10068,7 @@ msgstr "Protokoll"
 msgid "Provide DHCPv4 services on this interface."
 msgstr "Tillhandahåll DHCPv4-tjänster på det här gränssnittet."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:290
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:298
 msgid "Provide NTP server"
 msgstr "Tillhandahåll NTP-server"
 
@@ -9889,7 +10084,7 @@ msgstr ""
 msgid "Provide new network"
 msgstr "Tillhandahåll nytt nätverk"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:296
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:304
 msgid ""
 "Provide the NTP server to the selected interface or, if unspecified, to all "
 "interfaces"
@@ -9921,6 +10116,7 @@ msgid "Public Key"
 msgstr "Offentlig nyckel"
 
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:235
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-sshkeys.js:47
 msgid "Public key"
 msgstr "Publik nyckel"
 
@@ -10125,6 +10321,10 @@ msgstr ""
 msgid "Read %s to configure the DHCP server."
 msgstr "Läs %s för att konfigurera DHCP-servern."
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:70
+msgid "Read-only"
+msgstr "Skrivskyddad"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:70
 msgid "Really delete the following software repository public key?"
 msgstr "Vill du verkligen ta bort följande publika nyckel för programförråd?"
@@ -10133,7 +10333,7 @@ msgstr "Vill du verkligen ta bort följande publika nyckel för programförråd?
 msgid "Really switch protocol?"
 msgstr "Verkligen byta protokoll?"
 
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:139
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:155
 msgid "Realtime Graphs"
 msgstr "Realtidsgrafer"
 
@@ -10152,8 +10352,8 @@ msgstr "Starta om"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:153
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:162
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:46
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:51
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:65
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:70
 msgid "Rebooting…"
 msgstr "Startar om…"
 
@@ -10178,6 +10378,7 @@ msgid "Received Data"
 msgstr "Data som har tagits emot"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:292
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-overview.js:39
 msgid "Received bytes"
 msgstr "Mottagna bytes"
 
@@ -10228,7 +10429,15 @@ msgstr "Referens"
 msgid "Refresh Channels"
 msgstr "Uppdatera kanaler"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2739
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:255
+msgid "Refresh interval"
+msgstr "Uppdateringsintervall"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:255
+msgid "Refresh interval in seconds"
+msgstr "Uppdateringsintervall i sekunder"
+
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2740
 msgid "Refreshing"
 msgstr "Uppdaterande"
 
@@ -10307,10 +10516,23 @@ msgstr "Relä från"
 msgid "Relay to address"
 msgstr "Relä till adress"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:188
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:251
+msgid "Release information has changed or expired. Check for updates again."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:73
+msgid "Release notes"
+msgstr ""
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:100
 msgctxt "daemon reload action"
 msgid "Reload"
 msgstr "Ladda om"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:80
+msgid "Reload page"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:61
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:82
@@ -10578,8 +10800,8 @@ msgstr "Reservera en specifik IP-adress för den här enheten"
 msgid "Reserved tag"
 msgstr "Reserverad tagg"
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3006
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2220
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3011
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2221
 #: modules/luci-compat/luasrc/view/cbi/delegator.htm:17
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:30
 #: modules/luci-compat/luasrc/view/cbi/simpleform.htm:66
@@ -10680,6 +10902,10 @@ msgstr "Återställ"
 msgid "Restore backup"
 msgstr "Återställ säkerhetskopian"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:98
+msgid "Restore default"
+msgstr ""
+
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:369
 msgid ""
 "Retrieve the listener addresses from the Yggdrasil interface configuration."
@@ -10694,7 +10920,7 @@ msgstr "Visa/dölj lösenordet"
 msgid "Reverse path filter"
 msgstr "Filter för omvänd sökväg"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:271
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:331
 msgid "Reverse sort"
 msgstr "Omvänd sortering"
 
@@ -10789,7 +11015,7 @@ msgstr ""
 "em> och <em>TFTP-serverrot</em> aktiverar TFTP-servern och tillhandahåller "
 "filer från <em>TFTP-serverrot</em>."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:277
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:278
 msgid "Root preparation"
 msgstr "Root-förberedelse"
 
@@ -10806,7 +11032,7 @@ msgstr "Avrundning"
 msgid "Route Allowed IPs"
 msgstr "Routa tillåtna IP-adresser"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:633
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:655
 msgid "Route action chain \"%h\""
 msgstr "Ruttåtgärdskedja ”%h”"
 
@@ -10886,20 +11112,20 @@ msgstr ""
 msgid "Rule"
 msgstr "Regel"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:703
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:725
 msgid "Rule actions"
 msgstr "Regelåtgärder"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:557
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:573
 msgctxt "nft comment"
 msgid "Rule comment: %s"
 msgstr "Regelkommentar: %s"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:641
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:663
 msgid "Rule container chain \"%h\""
 msgstr "Regelbehållarkedja ”%h”"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:702
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:724
 msgid "Rule matches"
 msgstr "Regelmatchningar"
 
@@ -10915,7 +11141,7 @@ msgstr ""
 "Regler avgör vilken routningstabell som ska användas utifrån villkor som "
 "källadress eller gränssnitt."
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2382
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2383
 msgid "Runtime error"
 msgstr "Körningsfel"
 
@@ -10996,12 +11222,12 @@ msgstr "SSTP-port"
 msgid "SSTP Server"
 msgstr "SSTP-server"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:317
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:318
 msgid "SWAP"
 msgstr "SWAP"
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3912
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2215
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3917
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2216
 #: modules/luci-compat/luasrc/view/cbi/error.htm:17
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:26
 #: modules/luci-compat/luasrc/view/cbi/header.htm:20
@@ -11010,7 +11236,7 @@ msgstr "SWAP"
 msgid "Save"
 msgstr "Spara"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2197
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2198
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5216
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:22
 msgid "Save & Apply"
@@ -11052,6 +11278,10 @@ msgctxt "footstrap"
 msgid "Saving"
 msgstr "Sparar"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:140
+msgid "Saving theme mode…"
+msgstr ""
+
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/view/footstrap/appearance.js:403
 msgctxt "footstrap"
 msgid "Scale"
@@ -11075,13 +11305,13 @@ msgid "Scheduling daemon"
 msgstr "Schemaläggningsdaemon"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:168
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:144
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:194
 msgctxt "scroll to top (the head) of the log file"
 msgid "Scroll to head"
 msgstr "Rulla till början"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:158
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:134
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:181
 msgctxt "scroll to bottom (the tail) of the log file"
 msgid "Scroll to tail"
 msgstr "Rulla till slutet"
@@ -11118,7 +11348,7 @@ msgstr "Sektionen lades till"
 msgid "Section removed"
 msgstr "Sektionen togs bort"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:311
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:312
 msgid "See \"mount\" manpage for details"
 msgstr "Se manualsidan för ”mount” för mer information"
 
@@ -11235,7 +11465,7 @@ msgstr "Typ av tjänst"
 msgid "Services"
 msgstr "Tjänster"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2687
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2688
 msgid "Session expired"
 msgstr "Sessionen upphörde"
 
@@ -11447,6 +11677,7 @@ msgstr "Hoppa över"
 msgid "Skip from backup files that are equal to those in /rom"
 msgstr "Hoppa över filer i säkerhetskopian som är identiska med dem i /rom"
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:38
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:88
 #: themes/luci-theme-openwrt-2020/ucode/template/themes/openwrt2020/header.ut:33
 #: themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut:37
@@ -11730,8 +11961,8 @@ msgid ""
 "<code>00..FF</code> (optional)."
 msgstr ""
 "Ange TOS (Type of Service). Kan vara <code>inherit</code> (det yttre huvudet "
-"ärver värdet från det inre huvudet) eller ett hexadecimalt värde "
-"<code>00..FF</code> (valfritt)."
+"ärver värdet från det inre huvudet) eller ett hexadecimalt värde <code>00.."
+"FF</code> (valfritt)."
 
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gretap.js:74
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/grev6.js:74
@@ -11757,12 +11988,12 @@ msgstr ""
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/grev6tap.js:84
 msgid ""
 "Specify a Traffic Class. Can be <code>inherit</code> (the outer header "
-"inherits the value of the inner header) or an hexadecimal value "
-"<code>00..FF</code> (optional)."
+"inherits the value of the inner header) or an hexadecimal value <code>00.."
+"FF</code> (optional)."
 msgstr ""
 "Ange en Traffic Class. Kan vara <code>inherit</code> (det yttre huvudet "
-"ärver värdet från det inre huvudet) eller ett hexadecimalt värde "
-"<code>00..FF</code> (valfritt)."
+"ärver värdet från det inre huvudet) eller ett hexadecimalt värde <code>00.."
+"FF</code> (valfritt)."
 
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gre.js:64
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gretap.js:69
@@ -11926,7 +12157,7 @@ msgstr "Stoppa WPS"
 msgid "Stop refresh"
 msgstr "Stoppa uppdatering"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:38
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:40
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:16
 msgid "Storage"
 msgstr "Lagring"
@@ -12068,7 +12299,7 @@ msgid "Syslog"
 msgstr "Syslog"
 
 #: modules/luci-base/root/usr/share/luci/menu.d/luci-base.json:26
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:29
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:39
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:108
 #: modules/luci-mod-system/root/usr/share/luci/menu.d/luci-mod-system.json:3
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:16
@@ -12077,8 +12308,8 @@ msgstr "System"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:29
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/syslog.js:4
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:84
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:96
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:100
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:112
 msgid "System Log"
 msgstr "Systemlogg"
 
@@ -12199,7 +12430,7 @@ msgstr "Taggar"
 msgid "Target"
 msgstr "Mål"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:69
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:110
 msgid "Target Platform"
 msgstr "Mål-plattform"
 
@@ -12207,9 +12438,13 @@ msgstr "Mål-plattform"
 msgid "Target network"
 msgstr "Målnätverk"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:60
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:62
 msgid "Temp space"
 msgstr "Tillfälligt utrymme"
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:129
+msgid "Temperature"
+msgstr "Temperatur"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/processes.js:50
 msgid "Terminate"
@@ -12258,8 +12493,8 @@ msgid ""
 msgstr ""
 "Den här värdens <abbr title=\"Dynamic Host Configuration Protocol for "
 "IPv6\">DHCPv6</abbr>-<abbr title=\"DHCP Unique Identifier\">DUID</abbr>:er "
-"och, valfritt, <abbr title=\"Identity Association Identifier\">IAID</"
-"abbr>:er."
+"och, valfritt, <abbr title=\"Identity Association Identifier\">IAID</abbr>:"
+"er."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1024
 msgid ""
@@ -12516,7 +12751,7 @@ msgstr ""
 "för att behålla den nu fungerande konfigurationen."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:260
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:369
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:370
 msgid ""
 "The device file of the memory or partition (<abbr title=\"for example\">e.g."
 "</abbr> <code>/dev/sda1</code>)"
@@ -12626,6 +12861,15 @@ msgstr "Värdnamnet för den här värden (valfritt)."
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:583
 msgid "The hostname of the boot server"
 msgstr "Startserverns värdnamn"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:187
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:252
+msgid "The installed version has changed. Check for updates again."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
+msgid "The installed version is newer than the latest stable release."
+msgstr ""
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:28
 msgid "The interface could not be found"
@@ -12750,7 +12994,7 @@ msgid "The query response interval must be lower than the query interval value"
 msgstr "Frågesvarsintervallet måste vara kortare än frågeintervallet"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:158
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:42
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:61
 msgid "The reboot command failed with code %d"
 msgstr "Omstartskommandot misslyckades med kod %d"
 
@@ -12870,6 +13114,17 @@ msgstr ""
 "föredras framför otaggade. Observera att något av mac, duid eller hostname "
 "fortfarande måste anges (kan vara ett jokertecken)."
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:282
+msgid ""
+"The theme will be updated using the system package manager. Your Argon "
+"settings will be preserved."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:189
+msgid ""
+"The update was interrupted. Check the installed version before trying again."
+msgstr ""
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:120
 msgid ""
 "The uploaded backup archive appears to be valid and contains the files "
@@ -12916,13 +13171,19 @@ msgctxt "footstrap"
 msgid "Theme"
 msgstr "Tema"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:780
-msgid ""
-"There are legacy iptables rules present on the system. Mixing iptables and "
-"nftables rules is discouraged and may lead to incomplete traffic filtering."
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:46
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:61
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:114
+msgid "Theme mode"
 msgstr ""
-"Det finns äldre iptables-regler på systemet. Att blanda iptables- och "
-"nftables-regler avråds och kan leda till ofullständig trafikfiltrering."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:166
+msgid "Theme mode saved."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:330
+msgid "Theme updates"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:300
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:338
@@ -12933,6 +13194,7 @@ msgstr "Det finns inga aktiva leasingavtal"
 msgid "There are no changes to apply"
 msgstr "Det finns inga ändringar att tillämpa"
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:71
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:60
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:194
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:71
@@ -13238,7 +13500,11 @@ msgstr "ToS"
 msgid "Toggle IPv6 PD via DHCPv6."
 msgstr "Växla IPv6-PD via DHCPv6."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1841
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:55
+msgid "Toggle navigation"
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1902
 msgid "Tone"
 msgstr "Ton"
 
@@ -13252,7 +13518,7 @@ msgctxt "footstrap"
 msgid "Top"
 msgstr "Överst"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:35
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:36
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:24
 msgid "Total Available"
 msgstr "Totalt tillgängligt"
@@ -13281,11 +13547,11 @@ msgstr "Trafik"
 msgid "Traffic Class"
 msgstr "Trafikklass"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:629
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:651
 msgid "Traffic filter chain \"%h\""
 msgstr "Trafikfilterkedja ”%h”"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:548
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:564
 msgctxt "nft counter"
 msgid "Traffic matched by rule: %.1000mPackets, %.1024mBytes"
 msgstr "Trafik som matchas av regel: %.1000mPaket, %.1024mByte"
@@ -13331,6 +13597,7 @@ msgid "Transmitted Data"
 msgstr "Data som har överförts"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:298
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-overview.js:38
 msgid "Transmitted bytes"
 msgstr "Överförda bytes"
 
@@ -13365,6 +13632,10 @@ msgstr "Utlösare"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/led-trigger/netdev.js:20
 msgid "Trigger Mode"
 msgstr "Utlösningsläge"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:111
+msgid "Try again after %s."
+msgstr ""
 
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/6in4.js:69
 msgid "Tunnel ID"
@@ -13470,9 +13741,19 @@ msgid "UUCP"
 msgstr "UUCP"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:234
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:338
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:339
 msgid "UUID"
 msgstr "UUID"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:109
+msgid ""
+"Unable to check for updates. Check the router's network connection and try "
+"again."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:168
+msgid "Unable to compare this version. View the release for details."
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:16
 #: modules/luci-base/htdocs/luci-static/resources/network.js:17
@@ -13495,8 +13776,13 @@ msgstr "Det gick inte att fastställa uppströmsgränssnittet"
 msgid "Unable to dispatch"
 msgstr "Det går inte att skicka"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:110
+msgid ""
+"Unable to load custom branding. Reload this page or reinstall the theme."
+msgstr ""
+
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:130
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:111
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:159
 msgid "Unable to load log data:"
 msgstr "Det gick inte att läsa in loggdata:"
 
@@ -13509,6 +13795,11 @@ msgstr "Det gick inte att hämta klient-ID"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:200
 msgid "Unable to obtain mount information"
 msgstr "Det gick inte att hämta monteringsinformation"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:228
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:271
+msgid "Unable to read update progress. Reconnecting..."
+msgstr ""
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:310
 msgid "Unable to reset ip6tables counters: %s"
@@ -13538,6 +13829,14 @@ msgstr "Det gick inte att starta om brandväggen: %s"
 msgid "Unable to save contents: %s"
 msgstr "Det går inte att spara innehållet: %s"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:64
+msgid "Unable to save custom branding."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:155
+msgid "Unable to save theme mode. Please try again."
+msgstr ""
+
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:14
 msgid "Unable to set allowed mode list."
 msgstr "Det gick inte att ange listan över tillåtna lägen."
@@ -13545,6 +13844,10 @@ msgstr "Det gick inte att ange listan över tillåtna lägen."
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:17
 msgid "Unable to set preferred mode."
 msgstr "Det gick inte att ange föredraget läge."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:253
+msgid "Unable to start the update. Check for updates and try again."
+msgstr ""
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:29
 msgid "Unable to verify PIN"
@@ -13611,6 +13914,10 @@ msgstr "Okänt fel (%s)"
 msgid "Unknown error code"
 msgstr "Okänd felkod"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:137
+msgid "Unknown version"
+msgstr ""
+
 #: modules/luci-base/htdocs/luci-static/resources/network.js:2097
 #: modules/luci-base/htdocs/luci-static/resources/protocol/none.js:6
 #: modules/luci-compat/luasrc/model/network.lua:965
@@ -13672,13 +13979,35 @@ msgstr "Tog bort taggning"
 msgid "Untitled peer"
 msgstr "Namnlös jämlike"
 
-#: modules/luci-compat/luasrc/view/cbi/tblsection.htm:151
-msgid "Up"
-msgstr "Uppe"
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:281
+msgid "Update Argon to %s?"
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:170
+msgid "Update available."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:181
+msgid "Update installed. Reload the page to use the new version."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:78
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:294
+msgid "Update now"
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5027
 msgid "Upload"
 msgstr "Ladda upp"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:97
+msgid "Upload PNG..."
+msgstr ""
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:33
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
+msgid "Upload Rate (TX)"
+msgstr "Uppladdningshastighet (TX)"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:439
 msgid ""
@@ -13705,6 +14034,10 @@ msgstr "Ladda upp fil"
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3423
 msgid "Upload file…"
 msgstr "Ladda upp fil…"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:106
+msgid "Upload for both..."
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4973
 msgid "Upload has been cancelled"
@@ -13751,8 +14084,8 @@ msgstr ""
 "När du trycker på ”Fortsätt” byter ifname-alternativen namn och nätverket "
 "startas om för att tillämpa den uppdaterade konfigurationen."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:94
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:73
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:114
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:114
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:142
 msgid "Uptime"
 msgstr "Drifttid"
@@ -13777,7 +14110,7 @@ msgstr "Använd carrier"
 msgid "Use DHCP"
 msgstr "Använd DHCP"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:303
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:311
 msgid "Use DHCP advertised servers"
 msgstr "Använd servrar som annonseras via DHCP"
 
@@ -13816,6 +14149,10 @@ msgstr "Använd MTU på tunnelgränssnitt"
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/map.js:80
 msgid "Use TTL on tunnel interface"
 msgstr "Använd TTL på tunnelgränssnitt"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:275
+msgid "Use as docker root directory (/opt)"
+msgstr "Använd som docker-rotkatalog (/opt)"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:274
 msgid "Use as external overlay (/overlay)"
@@ -13914,7 +14251,7 @@ msgctxt "footstrap"
 msgid "Use the palette's"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:36
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:35
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:173
 msgid "Used"
 msgstr "Används"
@@ -13958,6 +14295,8 @@ msgstr "Användarnyckel (PEM-krypterad)"
 #: protocols/luci-proto-openconnect/htdocs/luci-static/resources/protocol/openconnect.js:143
 #: protocols/luci-proto-openfortivpn/htdocs/luci-static/resources/protocol/openfortivpn.js:101
 #: protocols/luci-proto-vpnc/htdocs/luci-static/resources/protocol/vpnc.js:56
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:22
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:23
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:13
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:72
 msgid "Username"
@@ -14104,7 +14443,7 @@ msgstr "Tillverkare"
 msgid "Vendor Class to send when requesting DHCP"
 msgstr "Leverantörsklass som ska skickas vid DHCP-begäran"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:313
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:329
 msgid "Verdict map: <var>%h</var> is"
 msgstr "Verdict-karta: <var>%h</var> är"
 
@@ -14113,6 +14452,10 @@ msgid "Verify unsigned domain responses really come from unsigned domains."
 msgstr ""
 "Verifiera att svar för osignerade domäner verkligen kommer från osignerade "
 "domäner."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:179
+msgid "Verifying the package..."
+msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:198
 msgid "Verifying the uploaded image file."
@@ -14131,6 +14474,10 @@ msgstr "Genom"
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:241
 msgid "Via shall be specified when %s is a multicast address"
 msgstr "Via måste anges när %s är en multicast-adress"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:75
+msgid "View release"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:457
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1707
@@ -14198,7 +14545,7 @@ msgstr ""
 msgid "WPS status"
 msgstr "Status för WPS"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:47
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:66
 msgid "Waiting for device..."
 msgstr "Väntar på enheten…"
 
@@ -14367,7 +14714,7 @@ msgstr "WireGuard-jämliken är inaktiverad"
 #: modules/luci-mod-network/root/usr/share/luci/menu.d/luci-mod-network.json:17
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:11
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:341
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:169
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:185
 msgid "Wireless"
 msgstr "Trådlöst"
 
@@ -14468,6 +14815,7 @@ msgstr "Du kan lägga till flera poster för samma domän."
 msgid "You may add multiple unique Relay To on the same Listen addr."
 msgstr "Du kan lägga till flera unika \"Relay To\" för samma lyssningsadress."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:81
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:80
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:212
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:91
@@ -14481,6 +14829,10 @@ msgstr ""
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/view/footstrap/appearance.js:282
 msgctxt "footstrap"
 msgid "Your own surface colours on the Colours tab override the palette."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
+msgid "Your theme is up to date."
 msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:215
@@ -14507,11 +14859,11 @@ msgstr ""
 "_service: _sip, _ldap, _imap, _stun, _xmpp-client, … . (Obs! Även om _http "
 "är möjligt stöder inga webbläsare SRV-poster.)"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:268
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:328
 msgid "and above"
 msgstr "och högre"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:260
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:320
 msgid "and:"
 msgstr "och:"
 
@@ -14566,7 +14918,7 @@ msgstr "automatiskt beräknat från SSID"
 msgid "baseT"
 msgstr "baseT"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:258
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:318
 msgid "between:"
 msgstr "mellan:"
 
@@ -14777,7 +15129,7 @@ msgid "in the sidebar"
 msgstr "i sidofältet"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:269
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:277
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:337
 msgid "including:"
 msgstr "inkludera:"
 
@@ -14929,7 +15281,7 @@ msgstr "på arbetsytan"
 msgid "open network"
 msgstr "öppet nätverk"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:345
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:361
 msgid "or"
 msgstr "eller"
 
@@ -15095,7 +15447,7 @@ msgstr "unikt värde"
 msgid "unknown"
 msgstr "okänd"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:35
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:47
 msgid "unknown version"
 msgstr "okänd version"
 
@@ -15394,3 +15746,23 @@ msgstr "{example_nx} returnerar {nxdomain}."
 #: modules/luci-compat/luasrc/view/cbi/delegator.htm:20
 msgid "« Back"
 msgstr "« Bakåt"
+
+#~ msgid "Down"
+#~ msgstr "Nere"
+
+#~ msgid "Legacy rules detected"
+#~ msgstr "Äldre regler upptäcktes"
+
+#~ msgid "Open iptables rules overview…"
+#~ msgstr "Öppna översikt över iptables-regler…"
+
+#~ msgid ""
+#~ "There are legacy iptables rules present on the system. Mixing iptables "
+#~ "and nftables rules is discouraged and may lead to incomplete traffic "
+#~ "filtering."
+#~ msgstr ""
+#~ "Det finns äldre iptables-regler på systemet. Att blanda iptables- och "
+#~ "nftables-regler avråds och kan leda till ofullständig trafikfiltrering."
+
+#~ msgid "Up"
+#~ msgstr "Uppe"

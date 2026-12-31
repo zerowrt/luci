@@ -251,7 +251,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:533
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:765
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:813
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:863
 msgid "Changes on this tab needs an adblock service restart to take effect."
 msgstr ""
 "Для применения изменений на этой вкладке требуется полный перезапуск службы "
@@ -513,14 +512,6 @@ msgstr ""
 "Включить маршрутизацию через обычный <abbr title=\"Domain Name System\">DNS</"
 "abbr> (без фильтрации)"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid ""
-"Enable a GeoIP map that shows the geographical location of the blocked "
-"domains."
-msgstr ""
-"Включить карту <abbr title=\"Geographic IP\">GeoIP</abbr> для отображения "
-"географического местоположения заблокированных доменов."
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:417
 msgid "Enable the adblock service."
 msgstr "Включить службу Adblock."
@@ -727,10 +718,6 @@ msgstr ""
 msgid "General Settings"
 msgstr "Основные настройки"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid "GeoIP Map"
-msgstr "Карта <abbr title=\"Geographic IP\">GeoIP</abbr>"
-
 #: applications/luci-app-adblock/root/usr/share/rpcd/acl.d/luci-app-adblock.json:3
 msgid "Grant access to LuCI app adblock"
 msgstr "Предоставить доступ к LuCI-приложению Adblock"
@@ -787,10 +774,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:231
 msgid "Invalid characters"
 msgstr "Недопустимые символы"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:848
-msgid "Invalid characters in the tcpdump filter expression!"
-msgstr "Недопустимые символы в выражении фильтра tcpdump!"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:43
 msgid "Invalid feed entry: %s"
@@ -994,10 +977,6 @@ msgstr ""
 msgid "Profile used by 'msmtp' for adblock notification E-Mails."
 msgstr "Профиль, используемый «msmtp» при отправке почтовых уведомлений."
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "Неподдерживаемый формат протокола/URL"
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:711
 msgid "QRCode for Remote Access"
 msgstr "QR-код для удалённого доступа"
@@ -1074,17 +1053,6 @@ msgstr "Количество фрагментов отчёта, использу
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:828
 msgid "Report chunk size used by tcpdump in MByte."
 msgstr "Размер фрагментов отчёта, используемых «tcpdump», в мегабайтах."
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve IPs"
-msgstr "Обратный <abbr title=\"Domain Name System\">DNS</abbr>-поиск"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
-msgstr ""
-"Определять доменные имена по IP-адресам в отчётах с помощью обратных <abbr "
-"title=\"Domain Name System\">DNS</abbr>-запросов (<abbr title=\"Pointer "
-"Records\">PTR</abbr>)."
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:138
 msgid "Result"
@@ -1476,3 +1444,28 @@ msgstr "SmartDNS"
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:769
 msgid "unbound"
 msgstr "Unbound"
+
+#~ msgid ""
+#~ "Enable a GeoIP map that shows the geographical location of the blocked "
+#~ "domains."
+#~ msgstr ""
+#~ "Включить карту <abbr title=\"Geographic IP\">GeoIP</abbr> для отображения "
+#~ "географического местоположения заблокированных доменов."
+
+#~ msgid "GeoIP Map"
+#~ msgstr "Карта <abbr title=\"Geographic IP\">GeoIP</abbr>"
+
+#~ msgid "Invalid characters in the tcpdump filter expression!"
+#~ msgstr "Недопустимые символы в выражении фильтра tcpdump!"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "Неподдерживаемый формат протокола/URL"
+
+#~ msgid "Resolve IPs"
+#~ msgstr "Обратный <abbr title=\"Domain Name System\">DNS</abbr>-поиск"
+
+#~ msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
+#~ msgstr ""
+#~ "Определять доменные имена по IP-адресам в отчётах с помощью обратных "
+#~ "<abbr title=\"Domain Name System\">DNS</abbr>-запросов (<abbr "
+#~ "title=\"Pointer Records\">PTR</abbr>)."

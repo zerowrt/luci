@@ -10,15 +10,15 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.12.1.dev0\n"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:108
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:122
 msgid "Allocation bind ports randomly instead of sequentially."
 msgstr "Bağlantı noktalarını sıralı olarak değil rastgele atayın."
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:103
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:117
 msgid "Bind port"
 msgstr "Porta bağla"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:134
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:148
 msgid "Congestion control"
 msgstr "Tıkanıklık denetimi"
 
@@ -26,16 +26,16 @@ msgstr "Tıkanıklık denetimi"
 msgid "Enable"
 msgstr "Etkinleştir"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:143
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:157
 msgid "External IP"
 msgstr "Harici IP"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:150
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:164
 msgid "External Port"
 msgstr "Harici Bağlantı Noktası"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:93
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:134
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:100
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:148
 msgid "For TCP mode"
 msgstr "TCP modu için"
 
@@ -43,23 +43,23 @@ msgstr "TCP modu için"
 msgid "For UDP mode"
 msgstr "UDP modu için"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:111
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:125
 msgid "Forward mode"
 msgstr "İletme modu"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:119
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:133
 msgid "Forward target"
 msgstr "İletilen hedef"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:124
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:138
 msgid "Forward target port"
 msgstr "Hedef bağlantı noktasını ilet"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:129
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:143
 msgid "Forward timeout"
 msgstr "Yönlendirme zaman aşımına uğradı"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:98
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:112
 msgid "Fwmark"
 msgstr "Fwmark"
 
@@ -67,7 +67,7 @@ msgstr "Fwmark"
 msgid "Grant access to LuCI app natmap"
 msgstr "LuCI uygulaması natmap'e erişim izni ver"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:93
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:100
 msgid "HTTP server"
 msgstr "HTTP sunucusu"
 
@@ -91,7 +91,7 @@ msgstr "Arayüz"
 msgid "Keep-alive interval"
 msgstr "Canlı tutma aralığı"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:99
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:113
 msgid "Mark fwmark for STUN/HTTP outbound traffic"
 msgstr "STUN/HTTP giden trafiğini fwmark ile işaretle"
 
@@ -100,7 +100,7 @@ msgstr "STUN/HTTP giden trafiğini fwmark ile işaretle"
 msgid "NATMap"
 msgstr "NATMap"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:139
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:153
 msgid "Notify script"
 msgstr "Bildirim komut dosyası"
 
@@ -108,7 +108,7 @@ msgstr "Bildirim komut dosyası"
 msgid "Protocol"
 msgstr "Protokol"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:107
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:121
 msgid "Randomly allocation ports"
 msgstr "Bağlantı noktalarını rastgele ayır"
 

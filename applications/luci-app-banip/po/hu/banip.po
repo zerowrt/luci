@@ -952,10 +952,6 @@ msgstr "Feldolgozási napló"
 msgid "Profile used by 'msmtp' for banIP notification E-Mails."
 msgstr "Az 'msmtp' által a banIP értesítő E-Mailjeihez használt profil."
 
-#: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "A protokoll/URL formátuma nem támogatott"
-
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:1061
 msgid "RIPE - serving Europe, Middle East and Central Asia"
 msgstr "RIPE - Európa, a Közel-Kelet és Közép-Ázsia"
@@ -1567,3 +1563,6 @@ msgstr "udp-flood"
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:863
 msgid "warn"
 msgstr "warn"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "A protokoll/URL formátuma nem támogatott"

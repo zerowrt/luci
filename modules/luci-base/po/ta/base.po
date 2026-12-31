@@ -13,7 +13,7 @@ msgstr ""
 msgid "!known (not known)"
 msgstr "! அறியப்பட்ட (தெரியவில்லை)"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:750
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:772
 msgctxt "Yet unknown nftables table family (\"family\" table \"name\")"
 msgid "\"%h\" table \"%h\""
 msgstr "\"%h\" அட்டவணை \"%h\""
@@ -87,8 +87,8 @@ msgid ""
 "%s services running on this device in the default VRF context (ie., not "
 "bound to any VRF device) shall work across all VRF domains."
 msgstr ""
-"இயல்புநிலை வி.ஆர்.எஃப் சூழலில் இந்த சாதனத்தில் இயங்கும் %s சேவைகள் (அதாவது, எந்த "
-"வி.ஆர்.எஃப் சாதனத்துடனும் பிணைக்கப்படவில்லை) அனைத்து வி.ஆர்.எஃப் களங்களிலும் வேலை செய்யும்."
+"இயல்புநிலை வி.ஆர்.எஃப் சூழலில் இந்த சாதனத்தில் இயங்கும் %s சேவைகள் (அதாவது, எந்த வி.ஆர்."
+"எஃப் சாதனத்துடனும் பிணைக்கப்படவில்லை) அனைத்து வி.ஆர்.எஃப் களங்களிலும் வேலை செய்யும்."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:692
 msgid "%s uses a human-readable encoding of hex-and-colons"
@@ -162,12 +162,12 @@ msgid "-- custom --"
 msgstr "-தனிப்பயன்-"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:250
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:356
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:357
 msgid "-- match by label --"
 msgstr "-லேபிள் மூலம் பொருந்தவும்-"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:236
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:340
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:341
 msgid "-- match by uuid --"
 msgstr "-UUID ஆல் பொருந்தும்-"
 
@@ -211,7 +211,7 @@ msgstr "1"
 msgid "1 Minute Load:"
 msgstr "1 நிமிட சுமை:"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:386
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:402
 msgctxt "nft amount of flags"
 msgid "1 flag"
 msgid_plural "%d flags"
@@ -685,7 +685,7 @@ msgstr ""
 msgid "A directory with the same name already exists."
 msgstr "அதே பெயருடன் ஒரு அடைவு ஏற்கனவே உள்ளது."
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2689
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2690
 msgid "A new login is required since the authentication session expired."
 msgstr "அங்கீகார அமர்வு காலாவதியானதால் புதிய உள்நுழைவு தேவைப்படுகிறது."
 
@@ -822,7 +822,7 @@ msgstr "ARP பதிலாள்"
 msgid "ARP retry threshold"
 msgstr "ARP மீண்டும் நுழைவாயிலை"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:738
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:760
 msgid "ARP traffic table \"%h\""
 msgstr "ARP போக்குவரத்து அட்டவணை \"%h\""
 
@@ -1518,12 +1518,16 @@ msgstr "அநாமதேய மவுண்ட்"
 msgid "Anonymous Swap"
 msgstr "அநாமதேய இடமாற்று"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:62
+msgid "Another update is running. Please try again."
+msgstr ""
+
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:33
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:61
 msgid "Any"
 msgstr "ஏதேனும்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:619
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:641
 msgctxt "nft match any traffic"
 msgid "Any packet"
 msgstr "எந்த பாக்கெட்"
@@ -1551,7 +1555,7 @@ msgstr "நிலை <code>%h</code> உடன் கோரிக்கையை
 msgid "Apply these DHCP Options"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2198
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2199
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5217
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5348
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5489
@@ -1563,9 +1567,13 @@ msgid "Applying configuration changes… %ds"
 msgstr "உள்ளமைவு மாற்றங்களைப் பயன்படுத்துதல்… %d.எச்"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:875
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:68
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:109
 msgid "Architecture"
 msgstr "கட்டிடக்கலை"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:35
+msgid "Are you sure you want to reboot the system?"
+msgstr "கணினியை மறுதொடக்கம் செய்ய விரும்புகிறீர்களா என்பதில் உறுதியாக இருக்கிறீர்களா?"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:147
 msgid "Arp-scan"
@@ -1707,6 +1715,12 @@ msgid ""
 "DFS channels, no channel is found then."
 msgstr ""
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:82
+msgid ""
+"Automatic installation is unavailable. Download the package to update "
+"manually."
+msgstr ""
+
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:97
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:97
 msgid ""
@@ -1833,7 +1847,7 @@ msgstr "பட்டை"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:730
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/bandwidth.js:311
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:160
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:176
 msgid "Bandwidth"
 msgstr "பட்டை அகலம்"
 
@@ -1903,7 +1917,7 @@ msgstr ""
 msgid "Better"
 msgstr "சிறந்தது"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:295
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:303
 msgid "Bind NTP server"
 msgstr "NTP சேவையகத்தை பிணைக்கவும்"
 
@@ -2017,7 +2031,7 @@ msgstr "பிரிட்ச் துறைமுகம் குறிப்�
 msgid "Bridge ports"
 msgstr "பாலம் துறைமுகங்கள்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:742
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:764
 msgid "Bridge traffic table \"%h\""
 msgstr "பாலம் போக்குவரத்து அட்டவணை \"%h\""
 
@@ -2041,6 +2055,10 @@ msgstr "துறைமுகங்கள் எதுவும் இணைக�
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1110
 msgid "Broadcast"
 msgstr "ஒளிபரப்பு"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
+msgid "Browser icon"
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3442
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4966
@@ -2085,6 +2103,7 @@ msgstr "Cname"
 msgid "CNAME or fqdn"
 msgstr "Cname அல்லது fqdn"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:120
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/processes.js:68
 msgid "CPU usage (%)"
 msgstr "சிபியு பயன்பாடு (%)"
@@ -2101,6 +2120,11 @@ msgstr "கேச் தன்னிச்சையான ஆர்.ஆர்"
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:25
 msgid "Cached"
 msgstr "தற்காலிகமாக"
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
+msgid "Calculating..."
+msgstr "கணக்கிடுகிறது..."
 
 #: modules/luci-compat/luasrc/model/network/proto_modemmanager.lua:53
 #: modules/luci-compat/luasrc/model/network/proto_qmi.lua:53
@@ -2130,9 +2154,11 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2562
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:128
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:297
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:50
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:73
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:209
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:457
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:288
 msgid "Cancel"
 msgstr "ரத்துசெய்"
 
@@ -2140,32 +2166,32 @@ msgstr "ரத்துசெய்"
 msgid "Cannot parse configuration: %s"
 msgstr "உள்ளமைவை அலச முடியாது: %s"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:669
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:691
 msgctxt "Chain hook: forward"
 msgid "Capture incoming packets addressed to other hosts"
 msgstr "பிற புரவலர்களுக்கு உரையாற்றப்பட்ட உள்வரும் பாக்கெட்டுகளைப் பிடிக்கவும்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:661
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:683
 msgctxt "Chain hook: prerouting"
 msgid "Capture incoming packets before any routing decision"
 msgstr "எந்தவொரு ரூட்டிங் முடிவிற்கும் முன் உள்வரும் பாக்கெட்டுகளைப் பிடிக்கவும்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:665
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:687
 msgctxt "Chain hook: input"
 msgid "Capture incoming packets routed to the local system"
 msgstr "உள்ளக அமைப்புக்கு அனுப்பப்பட்ட உள்வரும் பாக்கெட்டுகளைப் பிடிக்கவும்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:677
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:699
 msgctxt "Chain hook: postrouting"
 msgid "Capture outgoing packets after any routing decision"
 msgstr "எந்தவொரு ரூட்டிங் முடிவிற்கும் பிறகு வெளிச்செல்லும் பாக்கெட்டுகளைப் பிடிக்கவும்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:673
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:695
 msgctxt "Chain hook: output"
 msgid "Capture outgoing packets originating from the local system"
 msgstr "உள்ளக அமைப்பிலிருந்து தோன்றும் வெளிச்செல்லும் பாக்கெட்டுகளைப் பிடிக்கவும்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:657
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:679
 msgctxt "Chain hook: ingress"
 msgid "Capture packets directly after the NIC received them"
 msgstr "என்.ஐ.சி அவற்றைப் பெற்ற பிறகு நேரடியாக பாக்கெட்டுகளைப் பிடிக்கவும்"
@@ -2259,7 +2285,7 @@ msgstr ""
 msgid "Chain"
 msgstr "சங்கிலி"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:681
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:703
 msgctxt "Yet unknown nftables chain hook"
 msgid "Chain hook \"%h\""
 msgstr "சங்கிலி ஊக் \"%எச்\""
@@ -2267,6 +2293,10 @@ msgstr "சங்கிலி ஊக் \"%எச்\""
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5197
 msgid "Changes"
 msgstr "மாற்றங்கள்"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:107
+msgid "Changes apply immediately. Reload open pages to update their icons."
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5476
 msgid ""
@@ -2284,7 +2314,7 @@ msgstr "மாற்றங்கள் மாற்றப்பட்டுள�
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:46
 msgid "Changes the administrator password for accessing the device"
-msgstr "சாதனத்தை அணுக நிர்வாகி கடவுச்சொல்லை மாற்றுகிறது"
+msgstr "சாதனத்தை அணுகுவதற்கான நிர்வாகி கடவுச்சொல்லை மாற்றுகிறது"
 
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:190
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:136
@@ -2297,7 +2327,7 @@ msgid "Channel"
 msgstr "வாய்க்கால்"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:428
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:126
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:142
 msgid "Channel Analysis"
 msgstr "சேனல் பகுப்பாய்வு"
 
@@ -2309,6 +2339,11 @@ msgstr "சேனல் அகலம்"
 msgid "Check filesystems before mount"
 msgstr "மவுண்டிற்கு முன் கோப்பு முறைமைகளை சரிபார்க்கவும்"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:77
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
+msgid "Check for updates"
+msgstr ""
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2522
 msgid "Check this option to delete the existing networks from this radio."
 msgstr ""
@@ -2317,6 +2352,11 @@ msgstr ""
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:110
 msgid "Checking archive…"
 msgstr "காப்பகத்தை சரிபார்க்கிறது…"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:145
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:162
+msgid "Checking for updates..."
+msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:195
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:197
@@ -2413,6 +2453,7 @@ msgstr "நகலி"
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5214
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:173
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:179
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:47
 msgid "Close"
 msgstr "மூடு"
 
@@ -2597,7 +2638,15 @@ msgstr "இந்த இடைமுகத்தில் என்டிபி 
 msgid "Configure…"
 msgstr "உள்ளமைக்கவும்…"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:173
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:43
+msgid "Confirm"
+msgstr "உறுதிப்படுத்தவும்"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:34
+msgid "Confirm Reboot"
+msgstr "மறுதொடக்கத்தை உறுதிப்படுத்தவும்"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:193
 msgid "Confirm disconnect"
 msgstr "துண்டிக்கப்படுவதை உறுதிப்படுத்தவும்"
 
@@ -2636,7 +2685,7 @@ msgid "Connection lost"
 msgstr "இணைப்பு இழந்தது"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/connections.js:421
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:181
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:197
 msgid "Connections"
 msgstr "இணைப்புகள்"
 
@@ -2682,7 +2731,7 @@ msgstr "<strong> <a href = \"#%q.%Q\">%h </a> </strong> இல் தொடர�
 msgid "Continue in calling chain"
 msgstr "அழைப்பு சங்கிலியில் தொடரவும்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:651
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:673
 msgctxt "Chain policy: accept"
 msgid "Continue processing unmatched packets"
 msgstr "ஒப்பிடமுடியாத பாக்கெட்டுகளை செயலாக்குவதைத் தொடரவும்"
@@ -2791,6 +2840,10 @@ msgctxt "nft meta hour"
 msgid "Current time"
 msgstr "தற்போதைய நேரம்"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:90
+msgid "Current version"
+msgstr ""
+
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:29
 msgctxt "nft meta day"
 msgid "Current weekday"
@@ -2804,6 +2857,10 @@ msgstr "தற்போதைய வார நாள்"
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:83
 msgid "Custom Interface"
 msgstr "தனிப்பயன் இடைமுகம்"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:113
+msgid "Custom branding"
+msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:408
 msgid ""
@@ -3023,6 +3080,10 @@ msgctxt "footstrap"
 msgid "Dark"
 msgstr ""
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
+msgid "Dark mode"
+msgstr ""
+
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/50_dsl.js:29
 msgid "Data Rate"
 msgstr "தரவு வீதம்"
@@ -3134,6 +3195,7 @@ msgstr "ஐபிவி 6 முன்னொட்டுகளை பிரத�
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:162
 #: modules/luci-compat/luasrc/view/cbi/tsection.htm:16
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:253
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-sshkeys.js:33
 msgid "Delete"
 msgstr "நீக்கு"
 
@@ -3141,6 +3203,7 @@ msgstr "நீக்கு"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:83
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:205
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:211
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-sshkeys.js:34
 msgid "Delete key"
 msgstr "விசையை நீக்கு"
 
@@ -3242,8 +3305,8 @@ msgstr "இலக்கு மண்டலம்"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/led-trigger/netdev.js:13
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:227
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:260
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:334
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:369
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:335
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:370
 #: protocols/luci-proto-batman-adv/htdocs/luci-static/resources/protocol/batadv_vlan.js:48
 #: protocols/luci-proto-external/htdocs/luci-static/resources/protocol/external.js:29
 msgid "Device"
@@ -3286,7 +3349,7 @@ msgstr "சாதன வகை"
 msgid "Device unreachable!"
 msgstr "சாதனம் அணுக முடியாதது!"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:53
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:72
 msgid "Device unreachable! Still waiting for device..."
 msgstr "சாதனம் அணுக முடியாதது! சாதனத்திற்காக இன்னும் காத்திருக்கிறது ..."
 
@@ -3455,7 +3518,7 @@ msgstr "துண்டிப்பு முயற்சி தோல்வி�
 msgid "Disconnection attempt failed."
 msgstr "துண்டிப்பு முயற்சி தோல்வியடைந்தது."
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:59
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:61
 msgid "Disk space"
 msgstr "வட்டு இடம்"
 
@@ -3598,17 +3661,26 @@ msgstr "டொமைன் அனுமதிப்பட்டியலாள�
 msgid "Don't Fragment"
 msgstr "துண்டு துண்டாக வேண்டாம்"
 
-#: modules/luci-compat/luasrc/view/cbi/tblsection.htm:152
-msgid "Down"
-msgstr "கீழே"
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:124
+msgid "Donation Address"
+msgstr "நன்கொடை முகவரி"
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3511
 msgid "Download"
 msgstr "பதிவிறக்கம்"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:32
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:67
+msgid "Download Rate (RX)"
+msgstr "பதிவிறக்க விகிதம் (RX)"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:392
 msgid "Download backup"
 msgstr "காப்புப்பிரதியைப் பதிவிறக்கவும்"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:184
+msgid "Download failed. Check the router's connection to GitHub and try again."
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3603
 msgid "Download failed: %s"
@@ -3618,11 +3690,19 @@ msgstr "பதிவிறக்கம் தோல்வியுற்றத�
 msgid "Download mtdblock"
 msgstr "MTDBlock ஐ பதிவிறக்கவும்"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:76
+msgid "Download package"
+msgstr ""
+
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:830
 msgid "Download peer configuration file"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1859
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:178
+msgid "Downloading the update..."
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1920
 msgid "Downstream SNR offset"
 msgstr "கீழ்நிலை SNR ஆஃப்செட்"
 
@@ -3683,7 +3763,7 @@ msgctxt "nft drop action"
 msgid "Drop packet"
 msgstr "டிராப் பாக்கெட்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:647
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:669
 msgctxt "Chain policy: drop"
 msgid "Drop unmatched packets"
 msgstr "ஒப்பிடமுடியாத பாக்கெட்டுகளை கைவிடவும்"
@@ -3979,7 +4059,7 @@ msgstr "சம்போ ஃபிரேம் பாச்ட்ரூவை இ
 msgid "Enable MAC address learning"
 msgstr "MAC முகவரி கற்றலை இயக்கவும்"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:265
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:273
 msgid "Enable NTP client"
 msgstr "NTP கிளையண்டை இயக்கவும்"
 
@@ -4128,7 +4208,7 @@ msgstr "யூனிகாச்ட் வெள்ளத்தை இயக்�
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1991
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2173
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:222
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:330
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:331
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:65
 #: protocols/luci-proto-mbim/htdocs/luci-static/resources/protocol/mbim.js:109
 #: protocols/luci-proto-mbim/htdocs/luci-static/resources/protocol/mbim.js:118
@@ -4591,7 +4671,7 @@ msgid "Files"
 msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:170
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:294
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:295
 msgid "Filesystem"
 msgstr "கோப்பு முறைமை"
 
@@ -4684,7 +4764,7 @@ msgstr "ஃபயர்வால் குறி"
 msgid "Firmware File"
 msgstr "ஃபார்ம்வேர் கோப்பு"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:70
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:111
 msgid "Firmware Version"
 msgstr "ஃபார்ம்வேர் பதிப்பு"
 
@@ -4726,6 +4806,10 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:843
 msgid "Follow"
 msgstr "பின்தொடர்"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
+msgid "Follow system"
+msgstr ""
 
 #: themes/luci-theme-footstrap/root/usr/share/luci/menu.d/luci-theme-footstrap.json:3
 msgid "Footstrap"
@@ -5110,6 +5194,7 @@ msgstr "உலகளாவிய பிணைய விருப்பங்க�
 msgid "Go to firmware upgrade..."
 msgstr "ஃபார்ம்வேர் மேம்படுத்தலுக்குச் செல்லவும் ..."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:73
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:62
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:196
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:73
@@ -5133,6 +5218,10 @@ msgstr ""
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:105
 msgctxt "nft goto action"
 msgid "Goto chain <strong><a href=\"#%q.%q\">%h</a></strong>"
+msgstr ""
+
+#: themes/luci-theme-argon/root/usr/share/rpcd/acl.d/luci-theme-argon.json:3
+msgid "Grant UCI access for luci-theme-argon"
 msgstr ""
 
 #: modules/luci-mod-network/root/usr/share/rpcd/acl.d/luci-mod-network.json:51
@@ -5215,11 +5304,15 @@ msgstr "பிணைய உள்ளமைவுக்கு அணுகலை 
 msgid "Grant access to network diagnostic tools"
 msgstr "பிணையம் கண்டறியும் கருவிகளுக்கு அணுகலை வழங்கவும்"
 
+#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
+msgid "Grant access to network speed display"
+msgstr ""
+
 #: modules/luci-base/root/usr/share/rpcd/acl.d/luci-base.json:37
 msgid "Grant access to network status information"
 msgstr "பிணைய நிலை தகவல்களுக்கு அணுகலை வழங்கவும்"
 
-#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:52
+#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:61
 msgid "Grant access to port status display"
 msgstr "துறைமுகம் நிலை காட்சிக்கு அணுகலை வழங்கவும்"
 
@@ -5256,7 +5349,7 @@ msgstr "UHTTPD உள்ளமைவுக்கு அணுகலை வழங
 msgid "Grant access to wireless channel status"
 msgstr "வயர்லெச் சேனல் நிலைக்கு அணுகலை வழங்கவும்"
 
-#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:61
+#: modules/luci-mod-status/root/usr/share/rpcd/acl.d/luci-mod-status-index.json:70
 msgid "Grant access to wireless status display"
 msgstr "வயர்லெச் நிலை காட்சிக்கு அணுகலை வழங்கவும்"
 
@@ -5320,6 +5413,10 @@ msgstr "இதய துடிப்பு இடைவெளி (கர்ன�
 msgid "Hello interval"
 msgstr "வணக்கம் இடைவெளி"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:121
+msgid "Help & Feedback"
+msgstr "உதவி & கருத்து"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:109
 msgid ""
 "Here you can configure the basic aspects of your device like its hostname or "
@@ -5360,7 +5457,7 @@ msgstr "உயர்ந்த"
 msgid "Honor gratuitous ARP"
 msgstr "மரியாதை நன்றியற்ற ஆர்ப்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:694
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:716
 msgctxt "Chain hook description"
 msgid "Hook: <strong>%h</strong> (%h), Priority: <strong>%d</strong>"
 msgstr "கொக்கி: <strong>%எச் </strong> (%எச்), முன்னுரிமை: <strong>%d </strong>"
@@ -5398,7 +5495,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:78
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:938
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:432
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:66
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:107
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:110
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:169
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:130
@@ -5583,6 +5680,10 @@ msgstr "{Nxdomain with உடன் மேலெழுத ஐபிஎச்"
 msgid "IPsec XFRM"
 msgstr "Ipsec xfrm"
 
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:88
+msgid "IPtables Firewall"
+msgstr "IPtables ஃபயர்வால்"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:82
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:105
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:858
@@ -5669,7 +5770,7 @@ msgstr "ஐபிவி 4 முன்னொட்டு"
 msgid "IPv4 prefix length"
 msgstr "IPv4 முன்னொட்டு நீளம்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:726
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:748
 msgid "IPv4 traffic table \"%h\""
 msgstr "IPv4 போக்குவரத்து அட்டவணை \"%h\""
 
@@ -5695,7 +5796,7 @@ msgstr "IPVCH/IPVSH"
 msgid "IPv4/IPv6 (both - defaults to IPv4)"
 msgstr "IPv4/IPv6 (இரண்டும் - IPv4 க்கு இயல்புநிலை)"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:734
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:756
 msgid "IPv4/IPv6 traffic table \"%h\""
 msgstr "IPv4/IPv6 போக்குவரத்து அட்டவணை \"%h\""
 
@@ -5833,7 +5934,7 @@ msgstr "ஐபிவி 6 பின்னொட்டு"
 msgid "IPv6 support"
 msgstr "ஐபிவி 6 உதவி"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:730
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:752
 msgid "IPv6 traffic table \"%h\""
 msgstr "IPv6 போக்குவரத்து அட்டவணை \"%h\""
 
@@ -5932,14 +6033,14 @@ msgid "If set, the meaning of the match options is inverted"
 msgstr "அமைக்கப்பட்டால், போட்டி விருப்பங்களின் பொருள் தலைகீழாக இருக்கும்"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:234
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:338
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:339
 msgid ""
 "If specified, mount the device by its UUID instead of a fixed device node"
 msgstr ""
 "குறிப்பிடப்பட்டால், நிலையான சாதன முனைக்கு பதிலாக சாதனத்தை அதன் UUID மூலம் ஏற்றவும்"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:247
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:353
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:354
 msgid ""
 "If specified, mount the device by the partition label instead of a fixed "
 "device node"
@@ -5962,7 +6063,7 @@ msgid "If unchecked, the advertised DNS server addresses are ignored"
 msgstr ""
 "தேர்வு செய்யப்படாவிட்டால், விளம்பரப்படுத்தப்பட்ட டிஎன்எச் சேவையக முகவரிகள் புறக்கணிக்கப்படும்"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:317
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:318
 msgid ""
 "If your physical memory is insufficient unused data can be temporarily "
 "swapped to a swap-device resulting in a higher amount of usable <abbr "
@@ -6211,6 +6312,18 @@ msgstr "%s நிறுவவும்"
 msgid "Install protocol extensions..."
 msgstr "நெறிமுறை நீட்டிப்புகளை நிறுவவும் ..."
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:190
+msgid "Installation failed. See the installation log for details."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:85
+msgid "Installation log"
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:180
+msgid "Installing the update. Please wait..."
+msgstr ""
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:612
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1101
 msgid "Instance"
@@ -6250,6 +6363,8 @@ msgstr "ஒருங்கிணைந்த சர்க்யூட் அட�
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:55
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:77
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:44
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:31
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:66
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:109
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:168
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/routes.js:178
@@ -6392,6 +6507,10 @@ msgstr ""
 msgid "Invalid IPv6 address"
 msgstr "தவறான IPv6 முகவரி"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:60
+msgid "Invalid PNG image or dimensions."
+msgstr ""
+
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gre.js:78
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gretap.js:83
 msgid "Invalid TOS value, expected 00..FF or inherit"
@@ -6462,6 +6581,7 @@ msgid "Invalid server URL"
 msgstr "தவறான சேவையக முகவரி"
 
 #: modules/luci-base/ucode/template/sysauth.ut:12
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:13
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:32
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:53
 msgid "Invalid username and/or password! Please try again."
@@ -6488,6 +6608,10 @@ msgstr "பிரிட்ச் துறைமுகம் தனிமைப�
 msgid "Isolate Clients"
 msgstr "வாடிக்கையாளர்களை தனிமைப்படுத்தவும்"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:123
+msgid "Issue Feedback"
+msgstr "சிக்கல் கருத்து"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:238
 msgid ""
 "It appears that you are trying to flash an image that does not fit into the "
@@ -6506,6 +6630,7 @@ msgstr ""
 "உள்ளமைவு தேவையில்லாமல் Yggdrasil சம்பரை இயக்கும் தொலை முனைகளுடன் இணையத்தில் நேரடி "
 "சகிப்புத்தன்மையை தானாகவே நிறுவுகிறது."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:80
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:79
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:211
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:90
@@ -6554,12 +6679,12 @@ msgstr "வைத்திருங்கள்"
 msgid "Kernel"
 msgstr "கர்னல்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:253
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:105
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:313
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:121
 msgid "Kernel Log"
 msgstr "கர்னல் பதிவு"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:71
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:112
 msgid "Kernel Version"
 msgstr "கர்னல் பதிப்பு"
 
@@ -6674,7 +6799,7 @@ msgid "LPR"
 msgstr "எல்.பி.ஆர்"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:247
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:353
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:354
 msgid "Label"
 msgstr "சிட்டை"
 
@@ -6703,6 +6828,10 @@ msgstr ""
 msgid "Last Error"
 msgstr "கடைசி பிழை"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:153
+msgid "Last checked: %s"
+msgstr ""
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1085
 msgid "Last member interval"
 msgstr "கடைசி உறுப்பினர் இடைவெளி"
@@ -6715,6 +6844,10 @@ msgstr "சுணக்கம்"
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:87
 msgid "Latest Handshake"
 msgstr "அண்மைக் கால ஏண்ட்சேக்"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:91
+msgid "Latest stable version"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:678
 msgid "Layer 2"
@@ -6804,10 +6937,6 @@ msgstr ""
 "கணிசமாகக் குறைக்கப்படலாம். 802.11 பி விகிதங்களை முடிந்தவரை அனுமதிக்க வேண்டாம் என்று "
 "பரிந்துரைக்கப்படுகிறது."
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:779
-msgid "Legacy rules detected"
-msgstr "மரபு விதிகள் கண்டறியப்பட்டன"
-
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5199
 msgid "Legend:"
 msgstr "புராணக்கதை:"
@@ -6817,7 +6946,11 @@ msgctxt "footstrap"
 msgid "Light"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:768
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:43
+msgid "Light mode"
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:799
 msgid "Limit"
 msgstr "வரம்பு"
 
@@ -6925,7 +7058,7 @@ msgstr "அங்கீகாரத்திற்கான பாஓடு வ�
 msgid "List of domains to allow {rfc_1918_link} responses for."
 msgstr "{rfc_1918_link} பதில்களை அனுமதிக்க களங்களின் பட்டியல்."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:309
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:317
 msgid "List of upstream NTP server candidates with which to synchronize."
 msgstr "ஒத்திசைக்க வேண்டிய மேலோடை என்டிபி சேவையக வேட்பாளர்களின் பட்டியல்."
 
@@ -6986,12 +7119,12 @@ msgstr "கயின்போர்ட் அமைப்பு தவறான�
 msgid "Listening port for inbound DNS queries."
 msgstr "உள்வரும் டி.என்.எச் வினவல்களுக்கான துறைமுகம்."
 
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:151
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:167
 #: themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut:45
 msgid "Load"
 msgstr "சுமை"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:74
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:115
 msgid "Load Average"
 msgstr "சுமை சராசரி"
 
@@ -7017,7 +7150,7 @@ msgstr "தரவை ஏற்றுகிறது…"
 msgid "Loading directory contents…"
 msgstr "அடைவு உள்ளடக்கங்களை ஏற்றுகிறது…"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:1956
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:1957
 #: modules/luci-base/ucode/template/view.ut:4
 #: modules/luci-mod-status/ucode/template/admin_status/index.ut:12
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:40
@@ -7104,7 +7237,7 @@ msgstr "உள்ளக ஐபிவி 6 முகவரி"
 msgid "Local Startup"
 msgstr "உள்ளக தொடக்க"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:72
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:113
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:126
 msgid "Local Time"
 msgstr "உள்ளக நேரம்"
@@ -7185,12 +7318,13 @@ msgid "Log facility"
 msgstr "பதிவு வசதி"
 
 #: modules/luci-base/ucode/template/sysauth.ut:38
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:55
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:36
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:129
 msgid "Log in"
 msgstr "புகுபதிகை"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2697
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2698
 msgid "Log in…"
 msgstr "உள்நுழைக…"
 
@@ -7239,6 +7373,10 @@ msgstr ""
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/grev6tap.js:62
 msgid "Logical network to which the tunnel will be added (bridged) (optional)."
 msgstr "சுரங்கப்பாதை சேர்க்கப்படும் தருக்க பிணையம் (பாலம்) (விரும்பினால்)."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:24
+msgid "Login logo"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1166
 msgid "Loose filtering"
@@ -7363,7 +7501,7 @@ msgstr "எம்.எக்ச்"
 msgid "Mail"
 msgstr "அஞ்சல்"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:282
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:283
 msgid ""
 "Make sure to clone the root filesystem using something like the commands "
 "below:"
@@ -7744,7 +7882,7 @@ msgctxt "footstrap"
 msgid "Mode"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:67
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:108
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/view/modemmanager/status.js:83
 msgid "Model"
 msgstr "மாதிரியுரு"
@@ -7828,7 +7966,7 @@ msgstr "மவுண்ட் புள்ளிகள்"
 msgid "Mount Points - Mount Entry"
 msgstr "மவுண்ட் புள்ளிகள் - மவுண்ட் நுழைவு"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:318
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:319
 msgid "Mount Points - Swap Entry"
 msgstr "மவுண்ட் புள்ளிகள் - இடமாற்று நுழைவு"
 
@@ -7848,7 +7986,7 @@ msgstr "இணைக்கப்பட்ட சாதனங்கள்"
 msgid "Mount filesystems not specifically configured"
 msgstr "மவுண்ட் கோப்பு முறைமைகள் குறிப்பாக கட்டமைக்கப்படவில்லை"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:311
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:312
 msgid "Mount options"
 msgstr "மவுண்ட் விருப்பங்கள்"
 
@@ -7909,6 +8047,10 @@ msgstr "யூனிகாச்டுக்கு மல்டிகாச்�
 msgid "Must be in %s format."
 msgstr "%s வடிவத்தில் இருக்க வேண்டும்."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:77
+msgid "Mute background video"
+msgstr ""
+
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:197
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:197
 msgid "My Peer"
@@ -7922,7 +8064,7 @@ msgstr "NAS ஐடி"
 msgid "NAT"
 msgstr "NAT"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:637
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:659
 msgid "NAT action chain \"%h\""
 msgstr "நாட் அதிரடி சங்கிலி \"%எச்\""
 
@@ -7947,6 +8089,10 @@ msgstr "என்.சி.எம்"
 msgid "NDP-Proxy slave"
 msgstr "என்டிபி-பிராக்சி அடிமை"
 
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:76
+msgid "NFtables Firewall"
+msgstr "NFtables ஃபயர்வால்"
+
 #: protocols/luci-proto-vpnc/htdocs/luci-static/resources/protocol/vpnc.js:72
 msgid "NT Domain"
 msgstr "என்.டி டொமைன்"
@@ -7959,7 +8105,7 @@ msgstr "என்.டி.பி."
 msgid "NTP Servers"
 msgstr "என்.டி.பி சேவையகங்கள்"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:308
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:316
 msgid "NTP server candidates"
 msgstr "என்டிபி சேவையக வேட்பாளர்கள்"
 
@@ -8013,6 +8159,7 @@ msgstr "சுரங்கப்பாதை சாதனத்தின் ப�
 msgid "Names not in {etc_hosts} are answered {not_found}."
 msgstr "{Etc_hosts on இல் இல்லாத பெயர்கள் பதிலளிக்கப்படுகின்றன {etc_hosts}."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:44
 #: themes/luci-theme-openwrt-2020/ucode/template/themes/openwrt2020/header.ut:37
 #: themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut:41
 msgid "Navigation"
@@ -8060,6 +8207,10 @@ msgstr "பிணைய பதிவு"
 msgid "Network SSID"
 msgstr "பிணையம் எச்.எச்.ஐ.டி"
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:15
+msgid "Network Speed"
+msgstr "பிணைய வேகம்"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:61
 msgid "Network address"
 msgstr "பிணைய முகவரி"
@@ -8098,7 +8249,7 @@ msgstr "பிணைய சாதன செயல்பாடு (கர்ன�
 msgid "Network device is not present"
 msgstr "பிணைய சாதனம் இல்லை"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:746
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:768
 msgid "Network device table \"%h\""
 msgstr "பிணைய சாதன அட்டவணை \"%h\""
 
@@ -8204,6 +8355,10 @@ msgstr "வயர் கார்ட் இடைமுகங்கள் கட
 msgid "No active leases found"
 msgstr ""
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:74
+msgid "No active network interfaces"
+msgstr "செயலில் உள்ள பிணைய இடைமுகங்கள் இல்லை"
+
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:16
 msgid "No allowed mode configuration found."
 msgstr "அனுமதிக்கப்பட்ட பயன்முறை உள்ளமைவு இல்லை."
@@ -8298,7 +8453,7 @@ msgstr "பொருந்தக்கூடிய முன்னொட்ட�
 msgid "No negative cache"
 msgstr "எதிர்மறை தற்காலிக சேமிப்பு இல்லை"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:795
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:804
 msgid "No nftables ruleset loaded."
 msgstr "Nftables விதிகள் ஏற்றப்படவில்லை."
 
@@ -8307,6 +8462,7 @@ msgctxt "footstrap"
 msgid "No pages found"
 msgstr ""
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:70
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:59
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:193
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:70
@@ -8332,7 +8488,11 @@ msgstr "விருப்பமான பயன்முறை உள்ளம�
 msgid "No public keys present yet."
 msgstr "பொது விசைகள் இதுவரை இல்லை."
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:714
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:156
+msgid "No release notes were published."
+msgstr ""
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:736
 msgctxt "nft chain is empty"
 msgid "No rules in this chain"
 msgstr "இந்த சங்கிலியில் விதிகள் இல்லை"
@@ -8409,9 +8569,9 @@ msgstr ""
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:257
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:261
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:267
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:256
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:264
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:275
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:316
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:324
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:335
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/routesj.js:159
 msgid "Not"
 msgstr "இல்லை"
@@ -8429,9 +8589,18 @@ msgstr "உறுப்பினர் அல்ல"
 msgid "Not associated"
 msgstr "தொடர்புபடுத்தப்படவில்லை"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:138
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:166
+msgid "Not checked yet."
+msgstr ""
+
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:60
 msgid "Not connected"
 msgstr "இணைக்கப்படவில்லை"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:186
+msgid "Not enough free space to install the update."
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:54
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:92
@@ -8680,10 +8849,6 @@ msgid ""
 "Only one of the MAC addresses is expected to be in active use on the network "
 "at any given time."
 msgstr ""
-
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:784
-msgid "Open iptables rules overview…"
-msgstr "திறந்திருக்கும் iptables விதிகள் கண்ணோட்டம்…"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:470
 msgid "Open list..."
@@ -9133,6 +9298,12 @@ msgstr ""
 msgid "PMK R1 Push"
 msgstr "PMK R1 புச்"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:104
+msgid ""
+"PNG images, 16–1024 pixels per side, up to 1 MiB. Browser icons must be "
+"square."
+msgstr ""
+
 #: modules/luci-compat/luasrc/model/network/proto_ppp.lua:13
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/ppp.js:43
 msgid "PPP"
@@ -9186,6 +9357,10 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:546
 msgid "PXE/TFTP"
 msgstr "Pxe/tftp"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:185
+msgid "Package verification failed. Check for updates and try again."
+msgstr ""
 
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/view/modemmanager/status.js:103
 msgid "Packet Service State"
@@ -9252,6 +9427,8 @@ msgstr "பாச்-த்ரூ (ஒற்றை மேக் VLAN க்க�
 #: protocols/luci-proto-openfortivpn/htdocs/luci-static/resources/protocol/openfortivpn.js:103
 #: protocols/luci-proto-vpnc/htdocs/luci-static/resources/protocol/vpnc.js:58
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:301
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:27
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:28
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:19
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:78
 msgid "Password"
@@ -9346,7 +9523,11 @@ msgctxt "footstrap"
 msgid "Pattern"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2745
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
+msgid "Pause background video"
+msgstr ""
+
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2746
 msgid "Paused"
 msgstr "இடைநிறுத்தப்பட்டது"
 
@@ -9428,7 +9609,7 @@ msgstr "சரியான முன்னோக்கி மறைபொரு�
 msgid "Perform outgoing packets serialization (optional)."
 msgstr "வெளிச்செல்லும் பாக்கெட்டுகள் சீரியலைசேசன் (விரும்பினால்) செய்யுங்கள்."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:34
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:53
 msgid "Perform reboot"
 msgstr "மறுதொடக்கம் செய்யுங்கள்"
 
@@ -9474,6 +9655,10 @@ msgstr "பிங்"
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:64
 msgid "Pkts."
 msgstr "பி.கே.டி.எச்."
+
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_background.ut:76
+msgid "Play background video"
+msgstr ""
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-assets.js:15
 msgctxt "footstrap"
@@ -9531,7 +9716,7 @@ msgstr ""
 msgid "Policy"
 msgstr "கொள்கை"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:695
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:717
 msgctxt "Chain hook policy"
 msgid "Policy: <strong>%h</strong> (%h)"
 msgstr "கொள்கை: <strong>%எச் </strong> (%எச்)"
@@ -9620,7 +9805,12 @@ msgstr "முன்னொட்டு சார்பாளர்"
 msgid "Prefix suppressor"
 msgstr "முன்னொட்டு அடக்கி"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:93
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:177
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:193
+msgid "Preparing the update..."
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:113
 msgid "Present"
 msgstr ""
 
@@ -9675,8 +9865,9 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:218
 msgid ""
-"Prevents overly broad routes being considered. Setting 16 would consider /"
-"17, /24, /28 or more specific routes yet ignore /16, /8, /0 (default) routes"
+"Prevents overly broad routes being considered. Setting 16 would "
+"consider /17, /24, /28 or more specific routes yet ignore /16, /8, /0 "
+"(default) routes"
 msgstr ""
 "அதிகப்படியான பரந்த வழிகளை பரிசீலிக்கத் தடுக்கிறது. 16 அமைப்பது /17, /24, /28 அல்லது "
 "அதற்கு மேற்பட்ட குறிப்பிட்ட வழித்தடங்களை இன்னும் புறக்கணிக்கும் /16, /8, /0 (இயல்புநிலை) "
@@ -9745,9 +9936,13 @@ msgid "PrivateKey setting is missing or invalid"
 msgstr "பிரைவேசி அமைப்பு காணவில்லை அல்லது தவறானது"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/processes.js:75
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:114
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:130
 msgid "Processes"
 msgstr "செயல்முறைகள்"
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:122
+msgid "Project Website"
+msgstr "திட்ட இணையதளம்"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:67
 msgid "Prot."
@@ -9769,7 +9964,7 @@ msgstr "நெறிமுறை"
 msgid "Provide DHCPv4 services on this interface."
 msgstr ""
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:290
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:298
 msgid "Provide NTP server"
 msgstr "NTP சேவையகத்தை வழங்கவும்"
 
@@ -9785,7 +9980,7 @@ msgstr ""
 msgid "Provide new network"
 msgstr "புதிய பிணையத்தை வழங்கவும்"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:296
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:304
 msgid ""
 "Provide the NTP server to the selected interface or, if unspecified, to all "
 "interfaces"
@@ -9817,6 +10012,7 @@ msgid "Public Key"
 msgstr "பொது விசை"
 
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:235
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-sshkeys.js:47
 msgid "Public key"
 msgstr "பொது விசை"
 
@@ -10018,6 +10214,10 @@ msgstr ""
 msgid "Read %s to configure the DHCP server."
 msgstr ""
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:70
+msgid "Read-only"
+msgstr "படிக்க மட்டும்"
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:70
 msgid "Really delete the following software repository public key?"
 msgstr "பின்வரும் மென்பொருள் களஞ்சிய பொது விசையை உண்மையில் நீக்கவா?"
@@ -10026,7 +10226,7 @@ msgstr "பின்வரும் மென்பொருள் களஞ்�
 msgid "Really switch protocol?"
 msgstr "உண்மையில் நெறிமுறையை மாற்றவா?"
 
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:139
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:155
 msgid "Realtime Graphs"
 msgstr "நிகழ்நேர வரைபடங்கள்"
 
@@ -10045,8 +10245,8 @@ msgstr "மறுதொடக்கம் செய்யுங்கள்"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:153
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:162
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:46
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:51
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:65
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:70
 msgid "Rebooting…"
 msgstr "மறுதொடக்கம்…"
 
@@ -10071,6 +10271,7 @@ msgid "Received Data"
 msgstr "பெறப்பட்ட தரவு"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:292
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-overview.js:39
 msgid "Received bytes"
 msgstr "பெறப்பட்ட பைட்டுகள்"
 
@@ -10121,7 +10322,15 @@ msgstr "குறிப்புகள்"
 msgid "Refresh Channels"
 msgstr "சேனல்களை புதுப்பிக்கவும்"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2739
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:255
+msgid "Refresh interval"
+msgstr "புதுப்பிப்பு இடைவெளி"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:255
+msgid "Refresh interval in seconds"
+msgstr "வினாடிகளில் புதுப்பிப்பு இடைவெளி"
+
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2740
 msgid "Refreshing"
 msgstr "புத்துணர்ச்சி"
 
@@ -10200,10 +10409,23 @@ msgstr "இருந்து ரிலே"
 msgid "Relay to address"
 msgstr "முகவரிக்கு ரிலே"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:188
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:251
+msgid "Release information has changed or expired. Check for updates again."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:73
+msgid "Release notes"
+msgstr ""
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:100
 msgctxt "daemon reload action"
 msgid "Reload"
 msgstr "ஏற்றவும்"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:80
+msgid "Reload page"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:61
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:82
@@ -10472,8 +10694,8 @@ msgstr "இந்த சாதனத்திற்கு ஒரு குறி
 msgid "Reserved tag"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3006
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2220
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3011
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2221
 #: modules/luci-compat/luasrc/view/cbi/delegator.htm:17
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:30
 #: modules/luci-compat/luasrc/view/cbi/simpleform.htm:66
@@ -10570,6 +10792,10 @@ msgstr "மீட்டமை"
 msgid "Restore backup"
 msgstr "காப்புப்பிரதியை மீட்டமைக்கவும்"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:98
+msgid "Restore default"
+msgstr ""
+
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:369
 msgid ""
 "Retrieve the listener addresses from the Yggdrasil interface configuration."
@@ -10584,7 +10810,7 @@ msgstr "கடவுச்சொல்லை வெளிப்படுத்�
 msgid "Reverse path filter"
 msgstr "தலைகீழ் பாதை வடிகட்டி"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:271
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:331
 msgid "Reverse sort"
 msgstr "தலைகீழ் வரிசை"
 
@@ -10683,7 +10909,7 @@ msgstr ""
 "em> மற்றும் <em> TFTP சர்வர் ரூட் </em> TFTP சேவையகத்தை இயக்கி <em> TFTP சேவையக ரூட் "
 "</em> இலிருந்து கோப்புகளை பரிமாறவும்."
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:277
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:278
 msgid "Root preparation"
 msgstr "வேர் தயாரிப்பு"
 
@@ -10700,7 +10926,7 @@ msgstr ""
 msgid "Route Allowed IPs"
 msgstr "பாதை அனுமதிக்கப்பட்ட ஐ.பி.எச்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:633
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:655
 msgid "Route action chain \"%h\""
 msgstr "பாதை நடவடிக்கை சங்கிலி \"%எச்\""
 
@@ -10778,20 +11004,20 @@ msgstr "இந்த விதியுடன் பொருந்தக்க�
 msgid "Rule"
 msgstr "விதி"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:703
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:725
 msgid "Rule actions"
 msgstr "ஆட்சி செயல்கள்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:557
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:573
 msgctxt "nft comment"
 msgid "Rule comment: %s"
 msgstr "கருத்துரைகள்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:641
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:663
 msgid "Rule container chain \"%h\""
 msgstr "விதி கொள்கலன் சங்கிலி \"%h\""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:702
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:724
 msgid "Rule matches"
 msgstr "விதி போட்டிகள்"
 
@@ -10807,7 +11033,7 @@ msgstr ""
 "மூல முகவரி அல்லது இடைமுகம் போன்ற நிபந்தனைகளின் அடிப்படையில் எந்த ரூட்டிங் அட்டவணையைப் "
 "பயன்படுத்த வேண்டும் என்பதை விதிகள் தீர்மானிக்கின்றன."
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2382
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2383
 msgid "Runtime error"
 msgstr "இயக்க நேர பிழை"
 
@@ -10887,12 +11113,12 @@ msgstr "எச்.எச்.டி.பி துறைமுகம்"
 msgid "SSTP Server"
 msgstr "SSTP சேவையகம்"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:317
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:318
 msgid "SWAP"
 msgstr "இடமாற்றம்"
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3912
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2215
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3917
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2216
 #: modules/luci-compat/luasrc/view/cbi/error.htm:17
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:26
 #: modules/luci-compat/luasrc/view/cbi/header.htm:20
@@ -10901,7 +11127,7 @@ msgstr "இடமாற்றம்"
 msgid "Save"
 msgstr "சேமி"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2197
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2198
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5216
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:22
 msgid "Save & Apply"
@@ -10941,6 +11167,10 @@ msgctxt "footstrap"
 msgid "Saving"
 msgstr ""
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:140
+msgid "Saving theme mode…"
+msgstr ""
+
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/view/footstrap/appearance.js:403
 msgctxt "footstrap"
 msgid "Scale"
@@ -10964,13 +11194,13 @@ msgid "Scheduling daemon"
 msgstr "டீமான் திட்டமிடல்"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:168
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:144
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:194
 msgctxt "scroll to top (the head) of the log file"
 msgid "Scroll to head"
 msgstr "தலையில் உருட்டவும்"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:158
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:134
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:181
 msgctxt "scroll to bottom (the tail) of the log file"
 msgid "Scroll to tail"
 msgstr "வால் உருட்டவும்"
@@ -11007,7 +11237,7 @@ msgstr "பிரிவு சேர்க்கப்பட்டது"
 msgid "Section removed"
 msgstr "பிரிவு அகற்றப்பட்டது"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:311
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:312
 msgid "See \"mount\" manpage for details"
 msgstr "விவரங்களுக்கு \"மவுண்ட்\" மன்பேசைப் பார்க்கவும்"
 
@@ -11120,7 +11350,7 @@ msgstr "பணி வகை"
 msgid "Services"
 msgstr "சேவைகள்"
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2687
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2688
 msgid "Session expired"
 msgstr "அமர்வு காலாவதியானது"
 
@@ -11328,6 +11558,7 @@ msgstr "தவிர்"
 msgid "Skip from backup files that are equal to those in /rom"
 msgstr "/ரோம் உள்ளவர்களுக்கு சமமான காப்பு கோப்புகளிலிருந்து தவிர்க்கவும்"
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:38
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:88
 #: themes/luci-theme-openwrt-2020/ucode/template/themes/openwrt2020/header.ut:33
 #: themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut:37
@@ -11628,8 +11859,8 @@ msgstr "இயல்புநிலை (64) தவிர வேறு பாக�
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/grev6tap.js:84
 msgid ""
 "Specify a Traffic Class. Can be <code>inherit</code> (the outer header "
-"inherits the value of the inner header) or an hexadecimal value "
-"<code>00..FF</code> (optional)."
+"inherits the value of the inner header) or an hexadecimal value <code>00.."
+"FF</code> (optional)."
 msgstr ""
 "போக்குவரத்து வகுப்பைக் குறிப்பிடவும். <code>inherit</code> (வெளிப்புற தலைப்பு உள் "
 "தலைப்பின் மதிப்பைப் பெறுகிறது) அல்லது ஒரு எக்சாடெசிமல் மதிப்பு <code>00..FF</code> "
@@ -11797,7 +12028,7 @@ msgstr "WPS ஐ நிறுத்துங்கள்"
 msgid "Stop refresh"
 msgstr "புதுப்பிப்பதை நிறுத்துங்கள்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:38
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:40
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:16
 msgid "Storage"
 msgstr "சேமிப்பு"
@@ -11933,7 +12164,7 @@ msgid "Syslog"
 msgstr "சிச்லாக்"
 
 #: modules/luci-base/root/usr/share/luci/menu.d/luci-base.json:26
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:29
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:39
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:108
 #: modules/luci-mod-system/root/usr/share/luci/menu.d/luci-mod-system.json:3
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:16
@@ -11942,8 +12173,8 @@ msgstr "மண்டலம்"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:29
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/syslog.js:4
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:84
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:96
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:100
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:112
 msgid "System Log"
 msgstr "கணினி பதிவு"
 
@@ -12064,7 +12295,7 @@ msgstr ""
 msgid "Target"
 msgstr "இலக்கு"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:69
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:110
 msgid "Target Platform"
 msgstr "இலக்கு தளம்"
 
@@ -12072,9 +12303,13 @@ msgstr "இலக்கு தளம்"
 msgid "Target network"
 msgstr "இலக்கு பிணையம்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:60
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/25_storage.js:62
 msgid "Temp space"
 msgstr "தற்காலிக இடம்"
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:129
+msgid "Temperature"
+msgstr "வெப்பநிலை"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/processes.js:50
 msgid "Terminate"
@@ -12361,7 +12596,7 @@ msgstr ""
 "நிலுவையில் உள்ள அனைத்து மாற்றங்களையும் மாற்றலாம்."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:260
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:369
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:370
 msgid ""
 "The device file of the memory or partition (<abbr title=\"for example\">e.g."
 "</abbr> <code>/dev/sda1</code>)"
@@ -12462,6 +12697,15 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:583
 msgid "The hostname of the boot server"
 msgstr "துவக்க சேவையகத்தின் ஓச்ட்பெயர்"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:187
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:252
+msgid "The installed version has changed. Check for updates again."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
+msgid "The installed version is newer than the latest stable release."
+msgstr ""
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:28
 msgid "The interface could not be found"
@@ -12580,7 +12824,7 @@ msgid "The query response interval must be lower than the query interval value"
 msgstr "வினவல் மறுமொழி இடைவெளி வினவல் இடைவெளி மதிப்பை விட குறைவாக இருக்க வேண்டும்"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:158
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:42
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:61
 msgid "The reboot command failed with code %d"
 msgstr "மறுதொடக்கம் கட்டளை குறியீடு %d உடன் தோல்வியடைந்தது"
 
@@ -12693,6 +12937,17 @@ msgstr ""
 "அல்லது புரவலன்பெயர் இல் ஒன்று இன்னும் குறிப்பிடப்பட வேண்டும் என்பதை நினைவில் கொள்க (வைல்டு "
 "கார்டாக இருக்கலாம்)."
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:282
+msgid ""
+"The theme will be updated using the system package manager. Your Argon "
+"settings will be preserved."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:189
+msgid ""
+"The update was interrupted. Check the installed version before trying again."
+msgstr ""
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:120
 msgid ""
 "The uploaded backup archive appears to be valid and contains the files "
@@ -12738,13 +12993,19 @@ msgctxt "footstrap"
 msgid "Theme"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:780
-msgid ""
-"There are legacy iptables rules present on the system. Mixing iptables and "
-"nftables rules is discouraged and may lead to incomplete traffic filtering."
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:46
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:61
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:114
+msgid "Theme mode"
 msgstr ""
-"கணினியில் மரபு iptables விதிகள் உள்ளன. IPTABLES மற்றும் Nftables விதிகளை கலப்பது "
-"ஊக்கமளிக்கிறது மற்றும் முழுமையற்ற போக்குவரத்து வடிகட்டலுக்கு வழிவகுக்கும்."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:166
+msgid "Theme mode saved."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:330
+msgid "Theme updates"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:300
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:338
@@ -12755,6 +13016,7 @@ msgstr "செயலில் குத்தகைகள் இல்லை"
 msgid "There are no changes to apply"
 msgstr "விண்ணப்பிக்க எந்த மாற்றங்களும் இல்லை"
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:71
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:60
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:194
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:71
@@ -13058,7 +13320,11 @@ msgstr ""
 msgid "Toggle IPv6 PD via DHCPv6."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1841
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:55
+msgid "Toggle navigation"
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1902
 msgid "Tone"
 msgstr "தொனி"
 
@@ -13072,7 +13338,7 @@ msgctxt "footstrap"
 msgid "Top"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:35
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:36
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/fs-overview.js:24
 msgid "Total Available"
 msgstr "மொத்தம் கிடைக்கிறது"
@@ -13101,11 +13367,11 @@ msgstr "போக்குவரத்து"
 msgid "Traffic Class"
 msgstr "போக்குவரத்து வகுப்பு"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:629
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:651
 msgid "Traffic filter chain \"%h\""
 msgstr "போக்குவரத்து வடிகட்டி சங்கிலி \"%எச்\""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:548
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:564
 msgctxt "nft counter"
 msgid "Traffic matched by rule: %.1000mPackets, %.1024mBytes"
 msgstr "விதியால் பொருந்தக்கூடிய போக்குவரத்து: %.1000 மெம்பாகெட்டுகள், %.1024mbytes"
@@ -13151,6 +13417,7 @@ msgid "Transmitted Data"
 msgstr "கடத்தப்பட்ட தரவு"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:298
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-overview.js:38
 msgid "Transmitted bytes"
 msgstr "பரவும் பைட்டுகள்"
 
@@ -13185,6 +13452,10 @@ msgstr "தூண்டுதல்"
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/led-trigger/netdev.js:20
 msgid "Trigger Mode"
 msgstr "தூண்டுதல் பயன்முறை"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:111
+msgid "Try again after %s."
+msgstr ""
 
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/6in4.js:69
 msgid "Tunnel ID"
@@ -13290,9 +13561,19 @@ msgid "UUCP"
 msgstr "யு.சி.பி."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:234
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:338
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:339
 msgid "UUID"
 msgstr "Uuid"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:109
+msgid ""
+"Unable to check for updates. Check the router's network connection and try "
+"again."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:168
+msgid "Unable to compare this version. View the release for details."
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:16
 #: modules/luci-base/htdocs/luci-static/resources/network.js:17
@@ -13315,8 +13596,13 @@ msgstr "மேலோடை இடைமுகத்தை தீர்மான�
 msgid "Unable to dispatch"
 msgstr "அனுப்ப முடியவில்லை"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:110
+msgid ""
+"Unable to load custom branding. Reload this page or reinstall the theme."
+msgstr ""
+
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:130
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:111
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:159
 msgid "Unable to load log data:"
 msgstr "பதிவு தரவை ஏற்ற முடியவில்லை:"
 
@@ -13329,6 +13615,11 @@ msgstr "கிளையன்ட் ஐடியைப் பெற முடி
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:200
 msgid "Unable to obtain mount information"
 msgstr "மவுண்ட் தகவல்களைப் பெற முடியவில்லை"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:228
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:271
+msgid "Unable to read update progress. Reconnecting..."
+msgstr ""
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:310
 msgid "Unable to reset ip6tables counters: %s"
@@ -13358,6 +13649,14 @@ msgstr "ஃபயர்வாலை மறுதொடக்கம் செய�
 msgid "Unable to save contents: %s"
 msgstr "உள்ளடக்கங்களை சேமிக்க முடியவில்லை: %s"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:64
+msgid "Unable to save custom branding."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon-appearance.js:155
+msgid "Unable to save theme mode. Please try again."
+msgstr ""
+
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:14
 msgid "Unable to set allowed mode list."
 msgstr "அனுமதிக்கப்பட்ட பயன்முறை பட்டியலை அமைக்க முடியவில்லை."
@@ -13365,6 +13664,10 @@ msgstr "அனுமதிக்கப்பட்ட பயன்முறை �
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:17
 msgid "Unable to set preferred mode."
 msgstr "விருப்பமான பயன்முறையை அமைக்க முடியவில்லை."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:253
+msgid "Unable to start the update. Check for updates and try again."
+msgstr ""
 
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:29
 msgid "Unable to verify PIN"
@@ -13432,6 +13735,10 @@ msgstr "அறியப்படாத பிழை (%s)"
 msgid "Unknown error code"
 msgstr "அறியப்படாத பிழைக் குறியீடு"
 
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:137
+msgid "Unknown version"
+msgstr ""
+
 #: modules/luci-base/htdocs/luci-static/resources/network.js:2097
 #: modules/luci-base/htdocs/luci-static/resources/protocol/none.js:6
 #: modules/luci-compat/luasrc/model/network.lua:965
@@ -13493,13 +13800,35 @@ msgstr "அவிழ்க்கப்படாதது"
 msgid "Untitled peer"
 msgstr "பெயரிடப்படாத பியர்"
 
-#: modules/luci-compat/luasrc/view/cbi/tblsection.htm:151
-msgid "Up"
-msgstr "மேலே"
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:281
+msgid "Update Argon to %s?"
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:170
+msgid "Update available."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:181
+msgid "Update installed. Reload the page to use the new version."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:78
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:294
+msgid "Update now"
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5027
 msgid "Upload"
 msgstr "பதிவேற்றும்"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:97
+msgid "Upload PNG..."
+msgstr ""
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:33
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/35_network_speed.js:68
+msgid "Upload Rate (TX)"
+msgstr "பதிவேற்ற விகிதம் (TX)"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:439
 msgid ""
@@ -13524,6 +13853,10 @@ msgstr "கோப்பைப் பதிவேற்றவும்"
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3423
 msgid "Upload file…"
 msgstr "கோப்பைப் பதிவேற்றவும்…"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/branding.js:106
+msgid "Upload for both..."
+msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4973
 msgid "Upload has been cancelled"
@@ -13570,8 +13903,8 @@ msgstr ""
 "\"தொடரவும்\" என்பதை அழுத்தும்போது, IFNAME விருப்பங்கள் மறுபெயரிடப்படும் மற்றும் "
 "புதுப்பிக்கப்பட்ட உள்ளமைவைப் பயன்படுத்த பிணையம் மறுதொடக்கம் செய்யப்படும்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:94
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:73
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:114
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:114
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:142
 msgid "Uptime"
 msgstr "நேரம்"
@@ -13594,7 +13927,7 @@ msgstr "கேரியரைப் பயன்படுத்துங்க�
 msgid "Use DHCP"
 msgstr "DHCP ஐப் பயன்படுத்தவும்"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:303
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:311
 msgid "Use DHCP advertised servers"
 msgstr "DHCP விளம்பரப்படுத்தப்பட்ட சேவையகங்களைப் பயன்படுத்தவும்"
 
@@ -13633,6 +13966,10 @@ msgstr "சுரங்கப்பாதை இடைமுகத்தில�
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/map.js:80
 msgid "Use TTL on tunnel interface"
 msgstr "சுரங்கப்பாதை இடைமுகத்தில் TTL ஐப் பயன்படுத்தவும்"
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:275
+msgid "Use as docker root directory (/opt)"
+msgstr "docker மூலக் கோப்பகமாகப் பயன்படுத்தவும் (/opt)"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:274
 msgid "Use as external overlay (/overlay)"
@@ -13731,7 +14068,7 @@ msgctxt "footstrap"
 msgid "Use the palette's"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:36
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/20_memory.js:35
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:173
 msgid "Used"
 msgstr "பயன்படுத்தப்பட்டது"
@@ -13775,6 +14112,8 @@ msgstr "பயனர் விசை (PEM குறியாக்கம் ச�
 #: protocols/luci-proto-openconnect/htdocs/luci-static/resources/protocol/openconnect.js:143
 #: protocols/luci-proto-openfortivpn/htdocs/luci-static/resources/protocol/openfortivpn.js:101
 #: protocols/luci-proto-vpnc/htdocs/luci-static/resources/protocol/vpnc.js:56
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:22
+#: themes/luci-theme-argon/ucode/template/themes/argon/login_form.ut:23
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut:13
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut:72
 msgid "Username"
@@ -13921,7 +14260,7 @@ msgstr "விற்பனையாளர்"
 msgid "Vendor Class to send when requesting DHCP"
 msgstr "டி.எச்.சி.பி கோரும்போது அனுப்ப வேண்டிய விற்பனையாளர் வகுப்பு"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:313
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:329
 msgid "Verdict map: <var>%h</var> is"
 msgstr ""
 
@@ -13929,6 +14268,10 @@ msgstr ""
 msgid "Verify unsigned domain responses really come from unsigned domains."
 msgstr ""
 "கையொப்பமிடப்படாத களங்களிலிருந்து வந்த கையொப்பமிடப்படாத டொமைன் பதில்களை சரிபார்க்கவும்."
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:179
+msgid "Verifying the package..."
+msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:198
 msgid "Verifying the uploaded image file."
@@ -13947,6 +14290,10 @@ msgstr "வழிமம்"
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:241
 msgid "Via shall be specified when %s is a multicast address"
 msgstr "%s ஒரு மல்டிகாச்ட் முகவரியாக இருக்கும்போது வழியாக குறிப்பிடப்படும்"
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:75
+msgid "View release"
+msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:457
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1707
@@ -14014,7 +14361,7 @@ msgstr ""
 msgid "WPS status"
 msgstr "WPS நிலை"
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:47
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:66
 msgid "Waiting for device..."
 msgstr "சாதனத்திற்காக காத்திருக்கிறது ..."
 
@@ -14179,7 +14526,7 @@ msgstr "வயர் கார்ட் பியர் முடக்கப்
 #: modules/luci-mod-network/root/usr/share/luci/menu.d/luci-mod-network.json:17
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:11
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:341
-#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:169
+#: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:185
 msgid "Wireless"
 msgstr "கம்பியில்லா"
 
@@ -14279,6 +14626,7 @@ msgstr "ஒரே களத்திற்கு நீங்கள் பல �
 msgid "You may add multiple unique Relay To on the same Listen addr."
 msgstr "ஒரே கேட்பது ஏ.டி.டி.ஆரில் பல தனித்துவமான ரிலேவை நீங்கள் சேர்க்கலாம்."
 
+#: themes/luci-theme-argon/ucode/template/themes/argon/header.ut:81
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:80
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:212
 #: themes/luci-theme-material/ucode/template/themes/material/header.ut:91
@@ -14290,6 +14638,10 @@ msgstr "உங்கள் உலாவியில் சாவாச்கி�
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/view/footstrap/appearance.js:282
 msgctxt "footstrap"
 msgid "Your own surface colours on the Colours tab override the palette."
+msgstr ""
+
+#: themes/luci-theme-argon/htdocs/luci-static/resources/argon/updates.js:171
+msgid "Your theme is up to date."
 msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:215
@@ -14316,11 +14668,11 @@ msgstr ""
 "_ சேவை: _SIP, _LDAP, IMAP, STUN, XMPP-Client,…. (குறிப்பு: HTTP சாத்தியம் "
 "இருக்கும்போது, உலாவிகள் SRV பதிவுகளை ஆதரிக்கவில்லை.)"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:268
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:328
 msgid "and above"
 msgstr "மற்றும் மேலே"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:260
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:320
 msgid "and:"
 msgstr "மற்றும்:"
 
@@ -14375,7 +14727,7 @@ msgstr ""
 msgid "baseT"
 msgstr "வேண்டும்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:258
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:318
 msgid "between:"
 msgstr "இடையில்:"
 
@@ -14587,7 +14939,7 @@ msgid "in the sidebar"
 msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:269
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:277
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:337
 msgid "including:"
 msgstr "உட்பட:"
 
@@ -14739,7 +15091,7 @@ msgstr ""
 msgid "open network"
 msgstr "திறந்த பிணையம்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:345
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:361
 msgid "or"
 msgstr ""
 
@@ -14903,7 +15255,7 @@ msgstr "தனித்துவமான மதிப்பு"
 msgid "unknown"
 msgstr "தெரியவில்லை"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:35
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:47
 msgid "unknown version"
 msgstr "தெரியாத பதிப்பு"
 
@@ -15202,3 +15554,23 @@ msgstr "{example_nx} திரும்புகிறது {nxdomain}."
 #: modules/luci-compat/luasrc/view/cbi/delegator.htm:20
 msgid "« Back"
 msgstr "«பின்"
+
+#~ msgid "Down"
+#~ msgstr "கீழே"
+
+#~ msgid "Legacy rules detected"
+#~ msgstr "மரபு விதிகள் கண்டறியப்பட்டன"
+
+#~ msgid "Open iptables rules overview…"
+#~ msgstr "திறந்திருக்கும் iptables விதிகள் கண்ணோட்டம்…"
+
+#~ msgid ""
+#~ "There are legacy iptables rules present on the system. Mixing iptables "
+#~ "and nftables rules is discouraged and may lead to incomplete traffic "
+#~ "filtering."
+#~ msgstr ""
+#~ "கணினியில் மரபு iptables விதிகள் உள்ளன. IPTABLES மற்றும் Nftables விதிகளை "
+#~ "கலப்பது ஊக்கமளிக்கிறது மற்றும் முழுமையற்ற போக்குவரத்து வடிகட்டலுக்கு வழிவகுக்கும்."
+
+#~ msgid "Up"
+#~ msgstr "மேலே"

@@ -10,15 +10,15 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.9.dev0\n"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:108
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:122
 msgid "Allocation bind ports randomly instead of sequentially."
 msgstr "Alocação vincula as portas aleatoriamente em vez de sequencialmente."
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:103
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:117
 msgid "Bind port"
 msgstr "Porta Bind"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:134
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:148
 msgid "Congestion control"
 msgstr "Controle de congestionamento"
 
@@ -26,16 +26,16 @@ msgstr "Controle de congestionamento"
 msgid "Enable"
 msgstr "Ativar"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:143
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:157
 msgid "External IP"
 msgstr "IP externo"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:150
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:164
 msgid "External Port"
 msgstr "Porta externa"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:93
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:134
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:100
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:148
 msgid "For TCP mode"
 msgstr "Para o modo TCP"
 
@@ -43,23 +43,23 @@ msgstr "Para o modo TCP"
 msgid "For UDP mode"
 msgstr ""
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:111
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:125
 msgid "Forward mode"
 msgstr "Modo de encaminhamento"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:119
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:133
 msgid "Forward target"
 msgstr "Alvo de encaminhamento"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:124
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:138
 msgid "Forward target port"
 msgstr "Porta de destino do encaminhamento"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:129
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:143
 msgid "Forward timeout"
 msgstr ""
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:98
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:112
 msgid "Fwmark"
 msgstr "Fwmark"
 
@@ -67,7 +67,7 @@ msgstr "Fwmark"
 msgid "Grant access to LuCI app natmap"
 msgstr "Conceda acesso LuCi ao aplicativo natmap"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:93
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:100
 msgid "HTTP server"
 msgstr "Servidor HTTP"
 
@@ -91,7 +91,7 @@ msgstr "Interface"
 msgid "Keep-alive interval"
 msgstr "Intervalo do keep-alive interno"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:99
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:113
 msgid "Mark fwmark for STUN/HTTP outbound traffic"
 msgstr ""
 
@@ -100,7 +100,7 @@ msgstr ""
 msgid "NATMap"
 msgstr "NATMap"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:139
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:153
 msgid "Notify script"
 msgstr "Script de notificação"
 
@@ -108,7 +108,7 @@ msgstr "Script de notificação"
 msgid "Protocol"
 msgstr "Protocolo"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:107
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:121
 msgid "Randomly allocation ports"
 msgstr ""
 

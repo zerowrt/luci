@@ -1,0 +1,429 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: Martin Olmer <izflek@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Vietnamese <https://hosted.weblate.org/projects/openwrt/"
+"luciapplicationsadguardhome/vi/>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"PO-Revision-Date: 2026-11-08 11:58+0000\n"
+"X-Generator: Weblate 2026.11.2.dev0\n"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:369
+#: applications/luci-app-adguardhome/root/usr/share/luci/menu.d/luci-app-adguardhome.json:3
+msgid "AdGuard Home"
+msgstr "Trang chủ AdGuard"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:483
+msgid "AdGuardHome Bin path if no bin will auto download"
+msgstr "Đường dẫn AdGuardHome Bin nếu không có bin sẽ tự động tải xuống"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:500
+msgid "AdGuardHome config path"
+msgstr "Đường dẫn cấu hình AdGuardHome"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:514
+msgid ""
+"AdGuardHome runtime log file; 'syslog' writes to system log; empty disables "
+"logging"
+msgstr ""
+"Tệp nhật ký thời gian chạy AdGuardHome; 'syslog' ghi vào nhật ký hệ thống; "
+"trống vô hiệu hóa ghi nhật ký"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:507
+msgid "AdGuardHome work dir include rules,audit log and database"
+msgstr ""
+"Thư mục công việc của AdGuardHome bao gồm các quy tắc, nhật ký kiểm tra và "
+"cơ sở dữ liệu"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:605
+msgid "Apply GFW list now"
+msgstr "Áp dụng danh sách GFW ngay bây giờ"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:522
+msgid "Auto (built-in mirrors)"
+msgstr "Tự động (gương tích hợp)"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:521
+msgid ""
+"Auto detects and uses the fastest mirror; a manual choice always uses that "
+"mirror"
+msgstr ""
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:579
+msgid "Auto update gfwlist and restart AdGuardHome"
+msgstr "Tự động cập nhật gfwlist và khởi động lại AdGuardHome"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:580
+msgid "Auto update ipset list and restart AdGuardHome"
+msgstr "Tự động cập nhật danh sách ipset và khởi động lại AdGuardHome"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:578
+msgid "Auto update ipv6 hosts and restart AdGuardHome"
+msgstr "Tự động cập nhật máy chủ ipv6 và khởi động lại AdGuardHome"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:550
+msgid "Backup workdir files when shutdown"
+msgstr "Sao lưu tập tin Workdir khi tắt máy"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:556
+msgid "Backup workdir path"
+msgstr "Sao lưu đường dẫn công việc"
+
+#: applications/luci-app-adguardhome/root/usr/share/luci/menu.d/luci-app-adguardhome.json:15
+msgid "Base Setting"
+msgstr "Cài đặt cơ bản"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:457
+msgid "Beta Version"
+msgstr "Phiên bản thử nghiệm"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:482
+msgid "Bin Path"
+msgstr "Đường dẫn thùng rác"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:449
+msgid "Browser management port"
+msgstr "Cổng quản lý trình duyệt"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:475
+msgid "Change management password"
+msgstr "Thay đổi mật khẩu quản lý"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:212
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:230
+msgid "Check..."
+msgstr "Kiểm tra..."
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:373
+msgid "Collecting data..."
+msgstr "Đang thu thập dữ liệu..."
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:500
+msgid "Config Path"
+msgstr "Đường dẫn cấu hình"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/manual.js:120
+msgid "Configuration check failed"
+msgstr "Kiểm tra cấu hình không thành công"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:437
+msgid "Core Config"
+msgstr "Cấu hình cốt lõi"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:455
+msgid "Core Version"
+msgstr "Phiên bản cốt lõi"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:576
+msgid "Crontab task"
+msgstr "Tác vụ crontab"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:276
+msgid "Culculate"
+msgstr ""
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:464
+msgid "Current core version:"
+msgstr "Phiên bản cốt lõi hiện tại:"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:583
+msgid "Currently active:"
+msgstr "Hiện đang hoạt động:"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:520
+msgid "Download acceleration"
+msgstr "Tăng tốc tải xuống"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:441
+msgid "Enable"
+msgstr "Kích hoạt"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:476
+msgid ""
+"Enter the new password, click \"Load culculate model\" then \"Culculate\", "
+"finally save/apply"
+msgstr ""
+"Nhập mật khẩu mới, nhấp vào \"Tải mô hình tính toán\" rồi \"Tính toán\", "
+"cuối cùng lưu/áp dụng"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:137
+msgid "Force update"
+msgstr "Buộc cập nhật"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:370
+msgid ""
+"Free and open source, powerful network-wide ads & trackers blocking DNS "
+"server."
+msgstr ""
+"Mã nguồn mở và miễn phí, các quảng cáo và trình theo dõi mạnh mẽ trên toàn "
+"mạng chặn máy chủ DNS."
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:591
+msgid "GFW list mode"
+msgstr "Chế độ danh sách GFW"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:598
+msgid "Gfwlist upstream dns server"
+msgstr "Máy chủ dns ngược dòng của Gfwlist"
+
+#: applications/luci-app-adguardhome/root/usr/share/rpcd/acl.d/luci-app-adguardhome.json:3
+msgid "Grant file, exec and UCI access for luci-app-adguardhome"
+msgstr ""
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:587
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:594
+msgid "IPSET split"
+msgstr "chia IPSET"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:539
+msgid "Keep files when system upgrade"
+msgstr "Giữ tập tin khi nâng cấp hệ thống"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:456
+msgid "Latest Version"
+msgstr "Phiên bản mới nhất"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:266
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:279
+msgid "Load culculate model"
+msgstr "Tải mô hình tính toán"
+
+#: applications/luci-app-adguardhome/root/usr/share/luci/menu.d/luci-app-adguardhome.json:23
+msgid "Log"
+msgstr "Nhật ký"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:436
+msgid "Main Config"
+msgstr "Cấu hình chính"
+
+#: applications/luci-app-adguardhome/root/usr/share/luci/menu.d/luci-app-adguardhome.json:31
+msgid "Manual Config"
+msgstr "Cấu hình thủ công"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:394
+msgid "NOT RUNNING"
+msgstr "KHÔNG CHẠY"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:383
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:395
+msgid "Not redirect"
+msgstr "Không chuyển hướng"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:599
+msgid "Only used in Upstream DNS split mode"
+msgstr "Chỉ được sử dụng ở chế độ phân chia DNS ngược dòng"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:387
+msgid "Open Web Interface"
+msgstr "Giao diện web mở"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:438
+msgid "Other Config"
+msgstr "Cấu hình khác"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:325
+msgid "Path is a directory:"
+msgstr "Đường dẫn là một thư mục:"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:344
+msgid "Path is a file:"
+msgstr "Đường dẫn là một tập tin:"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:210
+msgid "Please add log path in config to enable log"
+msgstr "Vui lòng thêm đường dẫn nhật ký trong cấu hình để bật nhật ký"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:577
+msgid "Please change time and args in crontab"
+msgstr "Vui lòng thay đổi thời gian và lập luận trong crontab"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:381
+msgid "RUNNING"
+msgstr "CHẠY"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:470
+msgid "Redirect 53 port to AdGuardHome"
+msgstr "Chuyển hướng cổng 53 sang AdGuardHome"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:467
+msgid "Redirect mode"
+msgstr "Chế độ chuyển hướng"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:383
+msgid "Redirected"
+msgstr "Đã chuyển hướng"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/manual.js:184
+msgid "Reload Config"
+msgstr "Tải lại cấu hình"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:469
+msgid "Run as dnsmasq upstream server"
+msgstr "Chạy như máy chủ ngược dòng dnsmasq"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:606
+msgid ""
+"Runs in background using the saved mode; list refresh needs network access"
+msgstr ""
+"Chạy ở chế độ nền bằng chế độ đã lưu; làm mới danh sách cần truy cập mạng"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:513
+msgid "Runtime log file"
+msgstr "Tệp nhật ký thời gian chạy"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:445
+msgid "Start up only when the network is normal"
+msgstr "Chỉ khởi động khi mạng bình thường"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:607
+msgid "Sync"
+msgstr "Đồng bộ hóa"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:614
+msgid "Syncing..."
+msgstr "Đang đồng bộ hóa..."
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:131
+msgid "Update core version"
+msgstr "Cập nhật phiên bản cốt lõi"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:178
+msgid "Update failed"
+msgstr "Cập nhật không thành công"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:178
+msgid "Updated"
+msgstr "Đã cập nhật"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:460
+msgid "Upgrade Core"
+msgstr "Nâng cấp lõi"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:585
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:593
+msgid "Upstream DNS split"
+msgstr "Phân chia DNS ngược dòng"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:471
+msgid "Use port 53 replace dnsmasq"
+msgstr "Sử dụng cổng 53 thay thế dnsmasq"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/manual.js:190
+msgid "Use template"
+msgstr "Sử dụng mẫu"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/manual.js:219
+msgid "WARNING!!! no bin found apply config will not be test"
+msgstr ""
+"CẢNH BÁO!!! không tìm thấy thùng, cấu hình áp dụng sẽ không được kiểm tra"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:550
+msgid "Will be restore when workdir/data is empty"
+msgstr "Sẽ được khôi phục khi workdir/data trống"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:506
+msgid "Work dir"
+msgstr "Thư mục làm việc"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:490
+msgid "bin use less space,but may have compatibility issues"
+msgstr "bin sử dụng ít dung lượng hơn nhưng có thể có vấn đề về tương thích"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:494
+msgid "compress best(can be slow for big files)"
+msgstr "nén tốt nhất (có thể chậm đối với các tệp lớn)"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:493
+msgid "compress better"
+msgstr "nén tốt hơn"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:492
+msgid "compress faster"
+msgstr "nén nhanh hơn"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:541
+msgid "config file"
+msgstr "tập tin cấu hình"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:540
+msgid "core bin"
+msgstr "thùng lõi"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:42
+msgid "core error"
+msgstr "lỗi cốt lõi"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:118
+msgid "dellog"
+msgstr ""
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:128
+msgid "download log"
+msgstr "tải xuống nhật ký"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:546
+msgid "filters"
+msgstr "bộ lọc"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:274
+msgid "loading..."
+msgstr "đang tải..."
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:115
+msgid "localtime"
+msgstr "giờ địa phương"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:542
+msgid "log file"
+msgstr "tập tin nhật ký"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:29
+msgid "no config"
+msgstr "không có cấu hình"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:35
+msgid "no core"
+msgstr "không có lõi"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:468
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:491
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:589
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:592
+msgid "none"
+msgstr "không có"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:545
+msgid "querylog.json"
+msgstr ""
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:155
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:96
+msgid "reverse"
+msgstr "đảo ngược"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:585
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:587
+msgid "rules"
+msgstr "quy tắc"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:543
+msgid "sessions.db"
+msgstr "phiên.db"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:544
+msgid "stats.db"
+msgstr "số liệu thống kê.db"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:495
+msgid "try all available compression methods & filters [slow]"
+msgstr "thử tất cả các phương pháp nén và bộ lọc có sẵn [chậm]"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:496
+msgid "try even more compression variants [very slow]"
+msgstr "thử nhiều biến thể nén hơn nữa [rất chậm]"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:489
+msgid "use upx to compress bin after download"
+msgstr "sử dụng upx để nén bin sau khi tải xuống"

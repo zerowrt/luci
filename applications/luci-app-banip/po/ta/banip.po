@@ -925,10 +925,6 @@ msgstr "பதிவு செயலாக்க"
 msgid "Profile used by 'msmtp' for banIP notification E-Mails."
 msgstr "BANIP அறிவிப்பு மின்னஞ்சல்களுக்கு 'MSMTP' பயன்படுத்தும் சுயவிவரம்."
 
-#: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "நெறிமுறை/URL வடிவம் ஆதரிக்கப்படவில்லை"
-
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:1061
 msgid "RIPE - serving Europe, Middle East and Central Asia"
 msgstr "பழுத்த - ஐரோப்பா, நடு கிழக்கு மற்றும் நடு ஆசியா பணி"
@@ -1361,9 +1357,9 @@ msgid ""
 "maintainers version just clear the custom feed file."
 msgstr ""
 "இந்த எடிட்டர் மூலம் உங்கள் உள்ளக தனிப்பயன் ஊட்டக் கோப்பை பதிவேற்றலாம் அல்லது ஆரம்ப ஒன்றை "
-"நிரப்பலாம் (தொகுப்புடன் அனுப்பப்பட்ட பதிப்பின் 1: 1 நகல்). கோப்பு '/etc/banip/"
-"banip.custom.feeds' இல் அமைந்துள்ளது. நீங்கள் இந்த கோப்பைத் திருத்தலாம், உள்ளீடுகளை "
-"நீக்கலாம், புதியவற்றைச் சேர்க்கலாம் அல்லது உள்ளக காப்புப்பிரதியை செய்யலாம். பராமரிப்பாளர்கள் "
+"நிரப்பலாம் (தொகுப்புடன் அனுப்பப்பட்ட பதிப்பின் 1: 1 நகல்). கோப்பு '/etc/banip/banip."
+"custom.feeds' இல் அமைந்துள்ளது. நீங்கள் இந்த கோப்பைத் திருத்தலாம், உள்ளீடுகளை நீக்கலாம், "
+"புதியவற்றைச் சேர்க்கலாம் அல்லது உள்ளக காப்புப்பிரதியை செய்யலாம். பராமரிப்பாளர்கள் "
 "பதிப்பிற்குச் செல்ல தனிப்பயன் ஊட்டக் கோப்பை அழிக்கவும்."
 
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/setreport.js:482
@@ -1523,3 +1519,6 @@ msgstr ""
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:863
 msgid "warn"
 msgstr "எச்சரிக்கை"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "நெறிமுறை/URL வடிவம் ஆதரிக்கப்படவில்லை"

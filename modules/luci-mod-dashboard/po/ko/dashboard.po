@@ -338,7 +338,6 @@ msgid "Save & Apply"
 msgstr "저장 및 적용"
 
 #: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:219
-#, fuzzy
 msgid "Signal"
 msgstr "신호"
 

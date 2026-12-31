@@ -959,10 +959,6 @@ msgid "Profile used by 'msmtp' for banIP notification E-Mails."
 msgstr ""
 "Профиль, используемый 'msmtp' для электронной почты с уведомлением banIP."
 
-#: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "Неподдерживаемый формат протокола/URL"
-
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:1061
 msgid "RIPE - serving Europe, Middle East and Central Asia"
 msgstr "RIPE - обслуживание Европы, Ближнего Востока и Центральной Азии"
@@ -1415,10 +1411,10 @@ msgid ""
 msgstr ""
 "С помощью этого редактора вы можете загрузить локальный файл "
 "пользовательских списков или создать начальный файл (точно такой же, как "
-"изначально поставляемый с пакетом). Файл находится по пути /etc/banip/"
-"banip.custom.feeds. Вы можете редактировать этот файл, удалять записи, "
-"добавлять новые или создавать локальную резервную копию. Чтобы вернуться к "
-"версии из пакета, удалите содержимое пользовательского файла списков."
+"изначально поставляемый с пакетом). Файл находится по пути /etc/banip/banip."
+"custom.feeds. Вы можете редактировать этот файл, удалять записи, добавлять "
+"новые или создавать локальную резервную копию. Чтобы вернуться к версии из "
+"пакета, удалите содержимое пользовательского файла списков."
 
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/setreport.js:482
 msgid "Worst Sets"
@@ -1577,3 +1573,6 @@ msgstr "UDP-флуд"
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:863
 msgid "warn"
 msgstr "предупреждение"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "Неподдерживаемый формат протокола/URL"

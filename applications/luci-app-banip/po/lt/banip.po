@@ -961,10 +961,6 @@ msgid "Profile used by 'msmtp' for banIP notification E-Mails."
 msgstr ""
 "Profilis, kurį naudoja „msmtp“, skirta – „banIP“ el. pašto pranešimams."
 
-#: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "Protokolo/„URL“ – Saito formatas nepalaikomas"
-
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:1061
 msgid "RIPE - serving Europe, Middle East and Central Asia"
 msgstr "„RIPE“ – teikia Europos, Vidurinių rytų ir centrinės Azijos regionus"
@@ -1430,10 +1426,10 @@ msgid ""
 msgstr ""
 "Naudodami šį redaktorių, Jūs galite įkelti savo vietinį pasirinktinio "
 "padavimo failą arba užpildyti pradinį (1:1 versijos kopija, pateiktas su "
-"prog. įrang. paketu). Failas yra randamas per – „/etc/banip/"
-"banip.custom.feeds“. Tada Jūs galite redaguoti šį failą, ištrinti įvestys, "
-"pridėti naujų arba sukurti vietinę atsarginę kopiją. Norėdami grįžti į "
-"kūrėjo versiją, tiesiog išvalykite pasirinktinį padavimo failą."
+"prog. įrang. paketu). Failas yra randamas per – „/etc/banip/banip.custom."
+"feeds“. Tada Jūs galite redaguoti šį failą, ištrinti įvestys, pridėti naujų "
+"arba sukurti vietinę atsarginę kopiją. Norėdami grįžti į kūrėjo versiją, "
+"tiesiog išvalykite pasirinktinį padavimo failą."
 
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/setreport.js:482
 msgid "Worst Sets"
@@ -1592,3 +1588,6 @@ msgstr "„UDP“ potvynis"
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:863
 msgid "warn"
 msgstr "įspėti"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "Protokolo/„URL“ – Saito formatas nepalaikomas"

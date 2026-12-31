@@ -239,7 +239,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:533
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:765
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:813
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:863
 msgid "Changes on this tab needs an adblock service restart to take effect."
 msgstr ""
 
@@ -480,12 +479,6 @@ msgstr "セーフサーチを有効化"
 msgid "Enable Unfiltered DNS Routing"
 msgstr ""
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid ""
-"Enable a GeoIP map that shows the geographical location of the blocked "
-"domains."
-msgstr ""
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:417
 msgid "Enable the adblock service."
 msgstr "adblockサービスを有効にします。"
@@ -661,10 +654,6 @@ msgstr ""
 msgid "General Settings"
 msgstr "一般設定"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid "GeoIP Map"
-msgstr ""
-
 #: applications/luci-app-adblock/root/usr/share/rpcd/acl.d/luci-app-adblock.json:3
 msgid "Grant access to LuCI app adblock"
 msgstr "LuCIアプリのadblockへのアクセスを許可"
@@ -720,10 +709,6 @@ msgstr ""
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:231
 msgid "Invalid characters"
-msgstr ""
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:848
-msgid "Invalid characters in the tcpdump filter expression!"
 msgstr ""
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:43
@@ -909,10 +894,6 @@ msgstr ""
 msgid "Profile used by 'msmtp' for adblock notification E-Mails."
 msgstr "'msmtp'をadblock通知Eメールに使用するプロファイル。"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr ""
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:711
 msgid "QRCode for Remote Access"
 msgstr ""
@@ -984,14 +965,6 @@ msgstr "tcpdumpによって使用されるレポートチャンク数。"
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:828
 msgid "Report chunk size used by tcpdump in MByte."
 msgstr "tcpdumpがメガバイト単位で使用するレポートチャンクサイズ。"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve IPs"
-msgstr ""
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
-msgstr ""
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:138
 msgid "Result"

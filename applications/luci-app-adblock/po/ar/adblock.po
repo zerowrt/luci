@@ -244,7 +244,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:533
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:765
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:813
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:863
 msgid "Changes on this tab needs an adblock service restart to take effect."
 msgstr ""
 "تحتاج التغييرات في علامة التبويب هذه إلى إعادة تشغيل خدمة adblock لتصبح "
@@ -492,12 +491,6 @@ msgstr "تمكين SafeSearch"
 msgid "Enable Unfiltered DNS Routing"
 msgstr "تفعيل توجيه DNS غير المفلتر"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid ""
-"Enable a GeoIP map that shows the geographical location of the blocked "
-"domains."
-msgstr "تفعيل خريطة GeoIP التي تُظهر الموقع الجغرافي للنطاقات المحظورة."
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:417
 msgid "Enable the adblock service."
 msgstr "قم بتمكين خدمة adblock."
@@ -691,10 +684,6 @@ msgstr ""
 msgid "General Settings"
 msgstr "الاعدادات العامة"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid "GeoIP Map"
-msgstr "خريطة GeoIP"
-
 #: applications/luci-app-adblock/root/usr/share/rpcd/acl.d/luci-app-adblock.json:3
 msgid "Grant access to LuCI app adblock"
 msgstr "منح حق الوصول إلى Adblock لتطبيق LuCI"
@@ -751,10 +740,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:231
 msgid "Invalid characters"
 msgstr "أحرف غير صالحة"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:848
-msgid "Invalid characters in the tcpdump filter expression!"
-msgstr "أحرف غير صالحة في تعبير فلترة tcpdump!"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:43
 msgid "Invalid feed entry: %s"
@@ -947,10 +932,6 @@ msgstr ""
 "الملف الشخصي المستخدم من قبل \"msmtp\" لرسائل البريد الإلكتروني الخاصة "
 "بإشعار حظر الإعلانات."
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "بروتوكول/تنسيق URL غير مدعوم"
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:711
 msgid "QRCode for Remote Access"
 msgstr "رمز QR للوصول عن بُعد"
@@ -1024,16 +1005,6 @@ msgstr "الإبلاغ عن عدد القطع المستخدم بواسطة tcpd
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:828
 msgid "Report chunk size used by tcpdump in MByte."
 msgstr "الإبلاغ عن حجم القطعة المستخدم بواسطة tcpdump بالميجابايت."
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve IPs"
-msgstr "حل عناوين IP"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
-msgstr ""
-"حل عناوين IP للإبلاغ باستخدام عمليات البحث العكسية عن نظام أسماء النطاقات "
-"(PTR)."
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:138
 msgid "Result"
@@ -1401,3 +1372,25 @@ msgstr "smartdns"
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:769
 msgid "unbound"
 msgstr "غير مرتبط"
+
+#~ msgid ""
+#~ "Enable a GeoIP map that shows the geographical location of the blocked "
+#~ "domains."
+#~ msgstr "تفعيل خريطة GeoIP التي تُظهر الموقع الجغرافي للنطاقات المحظورة."
+
+#~ msgid "GeoIP Map"
+#~ msgstr "خريطة GeoIP"
+
+#~ msgid "Invalid characters in the tcpdump filter expression!"
+#~ msgstr "أحرف غير صالحة في تعبير فلترة tcpdump!"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "بروتوكول/تنسيق URL غير مدعوم"
+
+#~ msgid "Resolve IPs"
+#~ msgstr "حل عناوين IP"
+
+#~ msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
+#~ msgstr ""
+#~ "حل عناوين IP للإبلاغ باستخدام عمليات البحث العكسية عن نظام أسماء النطاقات "
+#~ "(PTR)."

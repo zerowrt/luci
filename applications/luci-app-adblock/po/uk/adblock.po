@@ -246,7 +246,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:533
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:765
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:813
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:863
 msgid "Changes on this tab needs an adblock service restart to take effect."
 msgstr ""
 "Щоб зміни на цій вкладці набули чинності, потрібно перезапустити службу "
@@ -498,14 +497,6 @@ msgstr "Увімкнути «Безпечний пошук»"
 msgid "Enable Unfiltered DNS Routing"
 msgstr "Увімкнути нефільтровану маршрутизацію DNS"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid ""
-"Enable a GeoIP map that shows the geographical location of the blocked "
-"domains."
-msgstr ""
-"Увімкнути карту GeoIP, яка показує географічне розташування заблокованих "
-"доменів."
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:417
 msgid "Enable the adblock service."
 msgstr "Увімкнути службу блокувальника реклами."
@@ -716,10 +707,6 @@ msgstr ""
 msgid "General Settings"
 msgstr "Загальні налаштування"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid "GeoIP Map"
-msgstr "Карта GeoIP"
-
 #: applications/luci-app-adblock/root/usr/share/rpcd/acl.d/luci-app-adblock.json:3
 msgid "Grant access to LuCI app adblock"
 msgstr "Надати доступ до застосунку LuCI adblock"
@@ -776,10 +763,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:231
 msgid "Invalid characters"
 msgstr "Недійсні символи"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:848
-msgid "Invalid characters in the tcpdump filter expression!"
-msgstr ""
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:43
 msgid "Invalid feed entry: %s"
@@ -973,10 +956,6 @@ msgid "Profile used by 'msmtp' for adblock notification E-Mails."
 msgstr ""
 "Профіль, який використовується «msmtp» для сповіщень електронною поштою."
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "Формат протоколу/URL не підтримується"
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:711
 msgid "QRCode for Remote Access"
 msgstr "QR-код для віддаленого доступу"
@@ -1050,14 +1029,6 @@ msgstr "Кількість фрагментів звіту, які викори�
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:828
 msgid "Report chunk size used by tcpdump in MByte."
 msgstr "Розмір фрагментів звіту, який використовує tcpdump, у мегабайтах."
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve IPs"
-msgstr "Визначати IP-адреси"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
-msgstr "Визначати IP-адреси у звітах за допомогою зворотного пошуку DNS (PTR)."
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:138
 msgid "Result"
@@ -1439,3 +1410,23 @@ msgstr "smartdns"
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:769
 msgid "unbound"
 msgstr "Unbound"
+
+#~ msgid ""
+#~ "Enable a GeoIP map that shows the geographical location of the blocked "
+#~ "domains."
+#~ msgstr ""
+#~ "Увімкнути карту GeoIP, яка показує географічне розташування заблокованих "
+#~ "доменів."
+
+#~ msgid "GeoIP Map"
+#~ msgstr "Карта GeoIP"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "Формат протоколу/URL не підтримується"
+
+#~ msgid "Resolve IPs"
+#~ msgstr "Визначати IP-адреси"
+
+#~ msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
+#~ msgstr ""
+#~ "Визначати IP-адреси у звітах за допомогою зворотного пошуку DNS (PTR)."

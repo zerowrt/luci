@@ -245,7 +245,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:533
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:765
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:813
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:863
 msgid "Changes on this tab needs an adblock service restart to take effect."
 msgstr ""
 "Aby se změny, provedené na tomto panelu projevily, je třeba službu adblock "
@@ -496,13 +495,6 @@ msgstr "Povolit bezpečné vyhledávání (SafeSearch)"
 msgid "Enable Unfiltered DNS Routing"
 msgstr "Zapnout nefiltrované DNS směrování"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid ""
-"Enable a GeoIP map that shows the geographical location of the blocked "
-"domains."
-msgstr ""
-"Zapnout GeoIP mapu která zobrazuje geografické umístění blokovaných domén."
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:417
 msgid "Enable the adblock service."
 msgstr "Povolit službu adblock."
@@ -708,10 +700,6 @@ msgstr ""
 msgid "General Settings"
 msgstr "Obecná nastavení"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid "GeoIP Map"
-msgstr "GeoIP mapa"
-
 #: applications/luci-app-adblock/root/usr/share/rpcd/acl.d/luci-app-adblock.json:3
 msgid "Grant access to LuCI app adblock"
 msgstr "Udělit přístup k LuCI aplikaci adblock"
@@ -768,10 +756,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:231
 msgid "Invalid characters"
 msgstr "Neplatné znaky"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:848
-msgid "Invalid characters in the tcpdump filter expression!"
-msgstr "Neplatné znaky ve výrazu tcpdump filtru!"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:43
 msgid "Invalid feed entry: %s"
@@ -966,10 +950,6 @@ msgstr ""
 msgid "Profile used by 'msmtp' for adblock notification E-Mails."
 msgstr "Profil „msmtp“ pro e-mailové oznámení adblocku."
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "Nepodporovaný formát protokolu/URL"
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:711
 msgid "QRCode for Remote Access"
 msgstr "QR kód pro vzdálený přístup"
@@ -1043,15 +1023,6 @@ msgstr "Hlásit počet shluků použitý tcpdump."
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:828
 msgid "Report chunk size used by tcpdump in MByte."
 msgstr "Hlásit velikost shluku použitého tcpdump (v Megabajtech)."
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve IPs"
-msgstr "Přeložit IP adresy"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
-msgstr ""
-"Překládat hlásící IP adresy pomocí reverzních vyhledáváních v DNS (PTR)."
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:138
 msgid "Result"
@@ -1428,3 +1399,25 @@ msgstr "smartdns"
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:769
 msgid "unbound"
 msgstr "unbound"
+
+#~ msgid ""
+#~ "Enable a GeoIP map that shows the geographical location of the blocked "
+#~ "domains."
+#~ msgstr ""
+#~ "Zapnout GeoIP mapu která zobrazuje geografické umístění blokovaných domén."
+
+#~ msgid "GeoIP Map"
+#~ msgstr "GeoIP mapa"
+
+#~ msgid "Invalid characters in the tcpdump filter expression!"
+#~ msgstr "Neplatné znaky ve výrazu tcpdump filtru!"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "Nepodporovaný formát protokolu/URL"
+
+#~ msgid "Resolve IPs"
+#~ msgstr "Přeložit IP adresy"
+
+#~ msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
+#~ msgstr ""
+#~ "Překládat hlásící IP adresy pomocí reverzních vyhledáváních v DNS (PTR)."

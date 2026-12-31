@@ -13,43 +13,43 @@ msgstr ""
 msgid "%d - priority band"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:199
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:210
 msgid "%d bytes · priority %d"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:200
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:211
 msgid "%d filters"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:220
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:231
 msgid "%d limits enabled"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:198
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:209
 msgid "%d mappings"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:188
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:199
 msgid "%d of %d"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:219
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:230
 msgid "%d/%d hardware limits verified"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:215
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:226
 msgid "%d/%d installed · priority %d"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:190
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:201
 msgid "%s/%d entries installed"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:208
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:219
 msgid "%s/%d entries on %d interfaces"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:197
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:208
 msgid "%s/%d mappings verified"
 msgstr ""
 
@@ -57,7 +57,7 @@ msgstr ""
 msgid "0 - inherit packet classification"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:309
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:349
 msgid ""
 "Also mark uploads entering other PPE switch ports. This uses additional "
 "hardware entries and does not control NSS flow priority."
@@ -79,75 +79,75 @@ msgstr ""
 msgid "Another service manages this DSCP mapping."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:147
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:157
 msgid "Applied limit"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:425
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:465
 msgid ""
 "Applies only to software egress below 256 bytes, excluding TCP PSH. Set a "
 "nonzero length on the Small packets tab to enable it."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:412
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:452
 msgid ""
 "Apply flow rules to new connections from Wi-Fi clients. Port limits still "
 "apply when this is off."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:413
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:453
 msgid ""
 "Apply marking rules to new NSS Wi-Fi connections through the uplink and "
 "enable Wi-Fi small packet settings. Switch rules and port limits work "
 "independently."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:305
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:345
 msgid "Automatic"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:257
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:272
 msgid "Burst (bytes)"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:148
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:158
 msgid "Burst / hardware queue (bytes)"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:179
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:190
 msgid "Check warnings"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:327
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:367
 msgid "Class"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:206
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:217
 msgid "Classification"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:313
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:353
 msgid "Classification rules"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:147
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:157
 msgid "Configured limit"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:468
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:508
 msgid "Connection classification"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:396
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:436
 msgid "DSCP"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:364
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:404
 msgid "DSCP class"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:197
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:393
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:208
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:433
 msgid "DSCP map"
 msgstr ""
 
@@ -155,74 +155,74 @@ msgstr ""
 msgid "DSCP mapping is unavailable."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:395
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:435
 msgid "DSCP to priority"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:355
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:395
 msgid "Destination address"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:355
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:395
 msgid "Destination port"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:187
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:199
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:204
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:206
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:212
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:216
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:429
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:198
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:210
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:215
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:217
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:223
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:227
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:469
 msgid "Disabled"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:193
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:204
 msgid "Download and upload"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:193
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:204
 msgid "Download only"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:214
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:225
 msgid "Egress filters"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:243
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:258
 msgid "Egress limits"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:244
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:343
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:259
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:383
 msgid "Enable"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:411
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:451
 msgid "Enable Wi-Fi priority"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:299
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:339
 msgid "Enable flow priority rules"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:228
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:239
 msgid "Enable hardware QoS"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:299
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:339
 msgid "Enable marking rules"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:187
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:198
 msgid "Enabled"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:378
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:418
 msgid "Enter at least one address or port."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:375
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:415
 msgid "Expecting a class name or a DSCP value from 0 to 63"
 msgstr ""
 
@@ -230,21 +230,21 @@ msgstr ""
 msgid "Filter rejected. Check the system log and available classifier space."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:312
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:352
 msgid ""
 "First match wins. Priority 0 keeps packet classification. Values 2, 4 and 6 "
 "use 3, 5 and 7 in the same band to avoid IPv4 TOS conflicts. DSCP stays "
 "unchanged."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:189
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:200
 msgid "Flow entries"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:194
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:204
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:297
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:364
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:205
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:215
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:337
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:404
 msgid "Flow priority"
 msgstr ""
 
@@ -252,24 +252,24 @@ msgstr ""
 msgid "Follow DSCP map"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:205
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:418
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:216
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:458
 msgid "Follow rule priority"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:213
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:428
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:224
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:468
 msgid "Follow small packet priority"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:281
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:296
 msgid "From"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:463
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:464
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:465
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:467
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:503
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:504
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:505
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:507
 msgid "General Settings"
 msgstr ""
 
@@ -281,7 +281,7 @@ msgstr ""
 msgid "Hardware did not accept the limit; the previous settings were restored."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:189
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:200
 msgid "Hardware filters"
 msgstr ""
 
@@ -293,7 +293,7 @@ msgstr ""
 msgid "Hardware state does not match configuration"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:147
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:157
 msgid "Hardware status"
 msgstr ""
 
@@ -309,7 +309,7 @@ msgstr ""
 msgid "Hardware still reports an active limit after removal."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:360
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:400
 msgid "IPv4 or IPv6 address or prefix"
 msgstr ""
 
@@ -317,7 +317,7 @@ msgstr ""
 msgid "Invalid address, port, protocol or DSCP class."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:335
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:375
 msgid "Invalid class"
 msgstr ""
 
@@ -337,7 +337,7 @@ msgstr ""
 msgid "Invalid small packet length or priority."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:243
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:258
 msgid ""
 "Limit traffic leaving each physical port. A WAN limit controls upload. A LAN "
 "limit also affects local traffic. SQM and other queues take precedence."
@@ -347,61 +347,61 @@ msgstr ""
 msgid "Managed by another service"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:339
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:379
 msgid "Manual: %s"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:395
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:435
 msgid ""
 "Map DSCP values to switch priorities 0 to 7. A manual priority in a marking "
 "rule takes precedence."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:340
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:380
 msgid "Mapped: %s"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:302
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:342
 msgid ""
 "Mark replies on the uplink switch port. For new Wi-Fi client connections "
 "routed through the uplink, NSS uses one flow priority in both directions "
 "without rewriting DSCP."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:308
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:348
 msgid "Mark upload"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:193
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:204
 msgid "Marking direction"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:194
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:297
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:205
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:337
 msgid "Marking rules"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:324
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:364
 msgid "Match"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:301
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:341
 msgid ""
 "Match new connections in both directions, including NAT. Offloaded "
 "connections keep their priority until they expire."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:321
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:361
 msgid "Name"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:190
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:209
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:201
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:220
 msgid "No active rules"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:209
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:216
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:220
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:227
 msgid "No eligible Wi-Fi interface"
 msgstr ""
 
@@ -409,57 +409,57 @@ msgstr ""
 msgid "No hardware limit"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:253
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:268
 msgid "Only one enabled limit is allowed per port"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:386
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:426
 msgid ""
 "Override the DSCP map for this rule only. Zero selects the bulk band. If "
 "IPv4 TOS would mask priority 2, 4 or 6, NSS uses 3, 5 or 7 in the same band."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:415
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:455
 msgid ""
 "Override the priority for matching connections in both directions. Unmatched "
 "traffic keeps its classification. This does not set a Wi-Fi speed limit or "
 "change the radio scheduler."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:460
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:500
 #: applications/luci-app-qca-ppe-qos/root/usr/share/luci/menu.d/luci-app-qca-ppe-qos.json:3
 msgid "PPE Hardware QoS"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:456
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:496
 msgid ""
 "PPE QoS capabilities are unavailable. Check the service and reload this page."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:147
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:247
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:157
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:262
 msgid "Physical port"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:360
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:400
 msgid "Port or range, e.g. 5000-5500"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:160
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:241
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:170
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:256
 msgid "Port rate limits"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:327
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:406
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:367
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:446
 msgid "Priority"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:347
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:387
 msgid "Protocol"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:269
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:284
 msgid "Queue limit must be at least the burst size"
 msgstr ""
 
@@ -467,23 +467,23 @@ msgstr ""
 msgid "Queue ownership changed; the existing queue was kept."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:256
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:271
 msgid "Rate (kbit/s)"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:258
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:273
 msgid "Requested queue limit (bytes)"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:385
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:425
 msgid "Rule priority"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:187
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:198
 msgid "Rule switch"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:181
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:192
 msgid "Running"
 msgstr ""
 
@@ -499,75 +499,75 @@ msgstr ""
 msgid "Select a rule priority from 0 to 11 or follow the DSCP map."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:188
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:199
 msgid "Selected rules"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:233
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:244
 msgid "Service status"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:440
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:480
 msgid ""
 "Set the maximum IP length for switch priority. Zero disables small packet "
 "priority. Wi-Fi software filters match length fields below 256 bytes and "
 "skip TCP PSH."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:206
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:217
 msgid "Shares flow rules"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:439
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:479
 msgid "Small packet length (bytes)"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:444
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:484
 msgid "Small packet priority"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:199
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:212
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:438
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:470
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:210
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:223
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:478
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:510
 msgid "Small packets"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:469
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:509
 msgid "Software egress"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:354
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:394
 msgid "Source address"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:381
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:421
 msgid "Source and destination must share an address family."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:354
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:394
 msgid "Source port"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:313
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:353
 msgid ""
 "Specify the connection from the client side. The switch reverses source and "
 "destination for replies."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:227
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:238
 msgid "Status"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:183
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:194
 msgid "Stopped"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:196
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:207
 msgid "Switch classification"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:466
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:506
 msgid "Switch ports and direction"
 msgstr ""
 
@@ -579,15 +579,15 @@ msgstr ""
 msgid "The port rejected the requested queue settings."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:176
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:187
 msgid "The running policy differs from the requested settings."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:404
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:444
 msgid "This DSCP is already mapped"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:281
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:296
 msgid "To"
 msgstr ""
 
@@ -595,7 +595,7 @@ msgstr ""
 msgid "Too many hardware filters. Reduce the number of matches."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:229
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:240
 msgid ""
 "Turning this off stops all functions managed here and keeps their settings."
 msgstr ""
@@ -604,7 +604,7 @@ msgstr ""
 msgid "Unable to apply the flow priority rules. Check the system log."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:165
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:176
 msgid "Unable to read hardware status."
 msgstr ""
 
@@ -625,43 +625,43 @@ msgstr ""
 msgid "Unable to update the DSCP map."
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:166
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:177
 msgid "Unavailable"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:340
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:380
 msgid "Unmapped - bulk band"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:316
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:322
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:356
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:362
 msgid "Unnamed rule"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:304
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:344
 msgid "Uplink switch port"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:410
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:450
 msgid "Wi-Fi"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:414
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:454
 msgid "Wi-Fi flow priority"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:218
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:229
 msgid "Wi-Fi priority"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:424
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:464
 msgid "Wi-Fi small packet priority"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:284
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:299
 msgid "any host"
 msgstr ""
 
-#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:285
+#: applications/luci-app-qca-ppe-qos/htdocs/luci-static/resources/view/network/qca-ppe-qos.js:300
 msgid "port"
 msgstr ""

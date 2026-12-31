@@ -12,15 +12,15 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 5.11-dev\n"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:108
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:122
 msgid "Allocation bind ports randomly instead of sequentially."
 msgstr ""
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:103
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:117
 msgid "Bind port"
 msgstr "বাইন্ড পোর্ট"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:134
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:148
 msgid "Congestion control"
 msgstr ""
 
@@ -28,16 +28,16 @@ msgstr ""
 msgid "Enable"
 msgstr "সক্রিয় করুন"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:143
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:157
 msgid "External IP"
 msgstr "এক্সটার্নাল আইপি"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:150
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:164
 msgid "External Port"
 msgstr "এক্সটার্নাল পোর্ট"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:93
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:134
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:100
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:148
 msgid "For TCP mode"
 msgstr "টিসিপি মোডের জন্য"
 
@@ -45,23 +45,23 @@ msgstr "টিসিপি মোডের জন্য"
 msgid "For UDP mode"
 msgstr ""
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:111
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:125
 msgid "Forward mode"
 msgstr "ফরোয়ার্ড মোড"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:119
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:133
 msgid "Forward target"
 msgstr "ফরোয়ার্ড টার্গেট"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:124
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:138
 msgid "Forward target port"
 msgstr "ফরোয়ার্ড টার্গেট পোর্ট"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:129
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:143
 msgid "Forward timeout"
 msgstr ""
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:98
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:112
 msgid "Fwmark"
 msgstr ""
 
@@ -69,7 +69,7 @@ msgstr ""
 msgid "Grant access to LuCI app natmap"
 msgstr "LuCI অ্যাপ ন্যাটম্যাপে অ্যাক্সেস দিন"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:93
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:100
 msgid "HTTP server"
 msgstr "HTTP সার্ভার"
 
@@ -93,7 +93,7 @@ msgstr "ইন্টারফেস"
 msgid "Keep-alive interval"
 msgstr "কীপ-এলাইভ ইন্টারভ্যাল"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:99
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:113
 msgid "Mark fwmark for STUN/HTTP outbound traffic"
 msgstr ""
 
@@ -102,7 +102,7 @@ msgstr ""
 msgid "NATMap"
 msgstr "NAT ম্যাপ"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:139
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:153
 msgid "Notify script"
 msgstr "নোটিফাই স্ক্রিপ্ট"
 
@@ -110,7 +110,7 @@ msgstr "নোটিফাই স্ক্রিপ্ট"
 msgid "Protocol"
 msgstr "প্রোটোকল"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:107
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:121
 msgid "Randomly allocation ports"
 msgstr ""
 

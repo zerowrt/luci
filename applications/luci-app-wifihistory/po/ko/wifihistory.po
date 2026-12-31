@@ -82,7 +82,6 @@ msgstr "SNR"
 #: applications/luci-app-wifihistory/htdocs/luci-static/resources/view/status/wifihistory.js:62
 #: applications/luci-app-wifihistory/htdocs/luci-static/resources/view/status/wifihistory.js:68
 #: applications/luci-app-wifihistory/htdocs/luci-static/resources/view/status/wifihistory.js:159
-#, fuzzy
 msgid "Signal"
 msgstr "신호"
 

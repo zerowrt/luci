@@ -11,15 +11,15 @@ msgstr ""
 "|| n%100>=20) ? 1 : 2);\n"
 "X-Generator: Weblate 5.14.1-dev\n"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:108
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:122
 msgid "Allocation bind ports randomly instead of sequentially."
 msgstr "Przydział związuje porty losowo, a nie sekwencyjnie."
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:103
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:117
 msgid "Bind port"
 msgstr "Port wiązania"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:134
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:148
 msgid "Congestion control"
 msgstr "Kontrola przeciążenia"
 
@@ -27,16 +27,16 @@ msgstr "Kontrola przeciążenia"
 msgid "Enable"
 msgstr "Włącz"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:143
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:157
 msgid "External IP"
 msgstr "Zewnętrzny adres IP"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:150
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:164
 msgid "External Port"
 msgstr "Port zewnętrzny"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:93
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:134
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:100
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:148
 msgid "For TCP mode"
 msgstr "Dla trybu TCP"
 
@@ -44,23 +44,23 @@ msgstr "Dla trybu TCP"
 msgid "For UDP mode"
 msgstr "Dla trybu UDP"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:111
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:125
 msgid "Forward mode"
 msgstr "Tryb przekazywania"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:119
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:133
 msgid "Forward target"
 msgstr "Cel przekazywania"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:124
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:138
 msgid "Forward target port"
 msgstr "Port celu przekazywania"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:129
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:143
 msgid "Forward timeout"
 msgstr "Limit połączenia przekazywania"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:98
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:112
 msgid "Fwmark"
 msgstr "Fwmark"
 
@@ -68,7 +68,7 @@ msgstr "Fwmark"
 msgid "Grant access to LuCI app natmap"
 msgstr "Udziel dostępu do aplikacji LuCI natmap"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:93
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:100
 msgid "HTTP server"
 msgstr "Serwer HTTP"
 
@@ -92,7 +92,7 @@ msgstr "Interfejs"
 msgid "Keep-alive interval"
 msgstr "Interwał utrzymywania aktywności"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:99
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:113
 msgid "Mark fwmark for STUN/HTTP outbound traffic"
 msgstr "Oznacz fwmark dla ruchu wychodzącego STUN/HTTP"
 
@@ -101,7 +101,7 @@ msgstr "Oznacz fwmark dla ruchu wychodzącego STUN/HTTP"
 msgid "NATMap"
 msgstr "NATMap"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:139
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:153
 msgid "Notify script"
 msgstr "Skrypt powiadamiający"
 
@@ -109,7 +109,7 @@ msgstr "Skrypt powiadamiający"
 msgid "Protocol"
 msgstr "Protokół"
 
-#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:107
+#: applications/luci-app-natmap/htdocs/luci-static/resources/view/natmap.js:121
 msgid "Randomly allocation ports"
 msgstr "Losowe przydzielanie portów"
 

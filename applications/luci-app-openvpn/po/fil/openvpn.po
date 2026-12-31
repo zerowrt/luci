@@ -81,7 +81,7 @@ msgstr "I-awtentika gamit ang username/password"
 msgid "Automatically redirect default route"
 msgstr "Awtomatikong i-redirect ang default na ruta"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:11
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:12
 msgid "Below is a list of configured OpenVPN instances and their current state"
 msgstr ""
 "Nasa ibaba ang listahan ng mga naka-configure ng mga instance na OpenVPN at "
@@ -266,7 +266,7 @@ msgstr "I-enable ang internal na pragmentasyon ng datagram"
 msgid "Enable management interface on <em>IP</em> <em>port</em>"
 msgstr "I-enable ang interpeys ng management sa <em>IP</em> <em>port</em>"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:105
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:106
 msgid "Enabled"
 msgstr "Naka-enable"
 
@@ -391,7 +391,7 @@ msgstr "Major na mode"
 msgid "Maximum number of queued TCP output packets"
 msgstr "Pinakamataas na bilang ng naka-queue ng mga TCP output packet"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:17
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:18
 msgid "Name"
 msgstr ""
 
@@ -424,7 +424,7 @@ msgstr "Tanging iproseso ang mga ping timeout kung mayroon nang mga ruta"
 msgid "OpenVPN"
 msgstr "OpenVPN"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:11
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:12
 msgid "OpenVPN instances"
 msgstr "Mga instansya ng OpenVPN"
 
@@ -445,6 +445,10 @@ msgstr "PKCS#12 file na naglalaman ng mga key"
 msgid "Pass environment variables to script"
 msgstr "Ipasa ang mga environment variable sa script"
 
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:25
+msgid "Permission denied"
+msgstr ""
+
 #: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-advanced.lua:651
 msgid "Persist replay-protection state"
 msgstr "I-persist ang estado ng replay-protection"
@@ -457,7 +461,7 @@ msgstr "I-persist/Wag i-persist ang ifconfig pool"
 msgid "Ping remote every n seconds over TCP/UDP port"
 msgstr "Mag-ping sa remote bawat n segundo gamit ang TCP/UDP port"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:24
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:28
 msgid "Please edit this file directly in a terminal session."
 msgstr "Pakiedit ang file na ito nang direkta sa isang sesyon ng terminal."
 
@@ -473,11 +477,11 @@ msgstr "Pakipili ng balidong VPN template!"
 msgid "Policy level over usage of external programs and scripts"
 msgstr "Antas ng patakaran sa paggamit ng mga eksternal na programa at script"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:142
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:143
 msgid "Port"
 msgstr "Port"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:157
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:158
 msgid "Protocol"
 msgstr "Protokol"
 
@@ -579,18 +583,18 @@ msgstr "I-run ang script cmd sa diskoneksyon ng kliyente"
 msgid "Run up/down scripts for all restarts"
 msgstr "I-run ang mga up/down script sa lahat ng restart"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:33
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:41
 msgid "Save"
 msgstr "I-save"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:57
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:65
 msgid ""
 "Section to add an optional 'auth-user-pass' file with your credentials (%s)"
 msgstr ""
 "Section para magdagdag ng opsyonal na 'auth-user-pass' file para sa iyong "
 "kredensyal na (%s)"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:36
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:44
 msgid "Section to modify the OVPN config file (%s)"
 msgstr "Section para i-modify ang OVPN config file (%s)"
 
@@ -710,11 +714,11 @@ msgstr ""
 msgid "Start OpenVPN in a hibernating state"
 msgstr "Simulan ang OpenVPN sa estadong hibernate"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:118
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:119
 msgid "Start/Stop"
 msgstr "Simulan/Hinto"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:107
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:108
 msgid "Started"
 msgstr "Nagsimula"
 
@@ -781,7 +785,7 @@ msgstr "Ang key direction para sa mga opsyon na 'tls-auth' at'secret'"
 msgid "The lowest supported TLS version"
 msgstr "Ang pinakamababang suportadong bersyon ng TLS"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:23
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:27
 msgid ""
 "The size of the OVPN config file (%s) is too large for online editing in "
 "LuCI (&ge; 100 KB)."
@@ -846,8 +850,8 @@ msgstr "I-write ang log sa file"
 msgid "Write status to file every n seconds"
 msgstr "I-write ang status sa file bawat n segundo"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:113
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:115
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:114
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:116
 msgid "no"
 msgstr "hindi"
 
@@ -859,6 +863,6 @@ msgstr "tun/tap na device"
 msgid "tun/tap inactivity timeout"
 msgstr "tun/tap na timeout ng walang aktibidad"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:112
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:113
 msgid "yes (%i)"
 msgstr "oo (%i)"

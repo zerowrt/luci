@@ -12,199 +12,307 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 4.12.1-dev\n"
 
-#: htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:11
-msgid "Bilibili hdslb"
-msgstr ""
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:203
+msgid "Automatic (Ookla)"
+msgstr "自動（Ookla）"
 
-#: root/usr/share/luci/menu.d/luci-app-netspeedtest.json:46
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:12
+msgid "Bilibili hdslb"
+msgstr "嗶哩嗶哩 hdslb"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:220
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:222
+msgid "Choose server"
+msgstr "選擇伺服器"
+
+#: applications/luci-app-netspeedtest/root/usr/share/luci/menu.d/luci-app-netspeedtest.json:46
 msgid "Client SpeedTest"
 msgstr "客戶端測速"
 
-#: htdocs/luci-static/resources/view/netspeedtest/iperf3.js:66
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:66
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:115
+msgid "Close"
+msgstr "關閉"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/iperf3.js:66
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:66
 msgid "Collecting data ..."
 msgstr "正在收集數據..."
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:177
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:327
 msgid "Download"
 msgstr "下載"
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:176
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:326
 msgid "Download Ookla® SpeedTest-CLI"
 msgstr "下載 Ookla® SpeedTest-CLI"
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:186
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:336
 msgid "Download failed: %s"
-msgstr ""
+msgstr "下載失敗: %s"
 
-#: htdocs/luci-static/resources/view/netspeedtest/iperf3.js:77
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/iperf3.js:77
 msgid "Download iperf3 client"
 msgstr "下載 iperf3 用戶端"
 
-#: htdocs/luci-static/resources/view/netspeedtest/iperf3.js:73
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed.js:32
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/iperf3.js:73
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed.js:32
 msgid "Enable"
 msgstr "啟用"
 
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:78
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:78
 msgid "Enable HTTP2"
 msgstr "啟用 HTTP2"
 
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:82
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:82
 msgid "Enable TLS"
 msgstr "HTTP2 TLS"
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:148
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:298
 msgid "Enable proxy for downloader and test"
 msgstr "為下載器和測試啟用代理"
 
-#: root/usr/share/rpcd/acl.d/luci-app-netspeedtest.json:3
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:237
+msgid "Enter a server ID"
+msgstr "輸入伺服器 ID"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:229
+msgid "Enter or select a valid positive server ID."
+msgstr "請輸入或選擇有效的正整數伺服器 ID。"
+
+#: applications/luci-app-netspeedtest/root/usr/share/rpcd/acl.d/luci-app-netspeedtest.json:3
 msgid "Grant access to netspeedtest procedures"
 msgstr "授予訪問 LuCI 應用 netspeedtest 的權限"
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:134
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:143
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:106
+msgid "ID"
+msgstr "ID"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:284
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:293
 msgid "Installed"
 msgstr "已安裝"
 
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:73
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:73
 msgid "Listen Port"
 msgstr "監聽埠"
 
-#: htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:12
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:105
+msgid "Location"
+msgstr "位置"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:204
+msgid "Manually specify a server ID"
+msgstr "手動指定伺服器 ID"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:16
+msgid "NTU Speed Test"
+msgstr "臺灣大學測速"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:15
+msgid "Nanjing University Speed Test"
+msgstr "南京大學測速"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:13
 msgid "Netflix Fast"
-msgstr ""
+msgstr "Netflix Fast 測速"
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:70
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:50
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:97
+msgid "No available servers"
+msgstr "沒有可用伺服器"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:160
 msgid "No available servers."
-msgstr ""
+msgstr "沒有可用伺服器。"
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:72
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:162
 msgid "No result."
 msgstr "無結果."
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:134
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:143
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:284
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:293
 msgid "Not Installed"
 msgstr "未安裝"
 
-#: htdocs/luci-static/resources/view/netspeedtest/iperf3.js:78
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/iperf3.js:78
 msgid "Official website"
 msgstr "官方網站"
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:54
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:144
 msgid "Ookla SpeedTest"
-msgstr ""
+msgstr "Ookla SpeedTest 測速"
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:128
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:278
 msgid "Ookla® SpeedTest-CLI Status"
 msgstr "Ookla® SpeedTest-CLI 狀態"
 
-#: htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:8
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:8
 msgid "OpenSpeedTest"
-msgstr ""
+msgstr "OpenSpeedTest 測速"
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:151
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:234
+msgid "Preferred server ID"
+msgstr "首選伺服器 ID"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:104
+msgid "Provider"
+msgstr "供應商"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:301
 msgid "Proxy Protocol"
 msgstr "代理協議"
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:161
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:311
 msgid "Proxy Server"
 msgstr "代理伺服器"
 
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed.js:41
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed.js:41
 msgid ""
 "Random port (port=0) is not supported.<br />Change to a fixed port and try "
 "again."
 msgstr "不支持隨機連接埠 (port=0).<br />改為固定埠號然後再試一次."
 
-#: root/usr/share/luci/menu.d/luci-app-netspeedtest.json:38
+#: applications/luci-app-netspeedtest/root/usr/share/luci/menu.d/luci-app-netspeedtest.json:38
 msgid "Router SpeedTest"
 msgstr "路由端測速"
 
-#: htdocs/luci-static/resources/view/netspeedtest/iperf3.js:50
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:50
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/iperf3.js:50
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:50
 msgid "SERVER NOT RUNNING"
 msgstr "伺服器未運行"
 
-#: htdocs/luci-static/resources/view/netspeedtest/iperf3.js:48
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:48
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/iperf3.js:48
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:48
 msgid "SERVER RUNNING"
 msgstr "伺服器運行中"
 
-#: htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:35
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:92
+msgid "Select"
+msgstr "選擇"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:99
+msgid "Select a Speedtest server"
+msgstr "選擇測速伺服器"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:263
+msgid "Select or enter a valid server ID first."
+msgstr "請先選擇或輸入有效的伺服器 ID。"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:211
+msgid "Server ID"
+msgstr "伺服器 ID"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:201
+msgid "Server selection"
+msgstr "伺服器選擇"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:38
 msgid "Service list"
 msgstr "服務清單"
 
-#: root/usr/share/luci/menu.d/luci-app-netspeedtest.json:3
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:100
+msgid "Showing the first 30 servers returned by Ookla."
+msgstr "顯示 Ookla 返回的前 30 台伺服器。"
+
+#: applications/luci-app-netspeedtest/root/usr/share/luci/menu.d/luci-app-netspeedtest.json:3
 msgid "SpeedTest"
 msgstr "網速測試"
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:111
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:112
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:243
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:244
 msgid "Start Test"
 msgstr "啟動測試"
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:184
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:334
 msgid "Successfully download."
-msgstr ""
+msgstr "下載成功。"
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:167
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:317
 msgid "System Arch"
 msgstr "系統架構"
 
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:88
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:88
 msgid "TLS Cert file"
 msgstr "TLS 憑證檔案"
 
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:94
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:94
 msgid "TLS Key file"
 msgstr "TLS 密鑰檔案"
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:71
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:161
 msgid "Test failed."
 msgstr "測試失敗."
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:124
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:274
 msgid "Test failed: %s"
-msgstr ""
+msgstr "測試失敗：%s"
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:61
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:151
 msgid "Testing in progress..."
 msgstr "測試進行中..."
 
-#: htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:13
-msgid "USTC EDU SpeedTest"
-msgstr ""
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:235
+msgid ""
+"This ID is saved in UCI and becomes the default server for subsequent tests."
+msgstr "此 ID 將儲存到 UCI，並成為後續測試的預設伺服器。"
 
-#: htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:30
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:14
+msgid "USTC EDU SpeedTest"
+msgstr "中科大測速"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:118
+msgid "Unable to load servers: %s"
+msgstr "無法載入伺服器：%s"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:44
+msgid "Unable to retrieve the server list"
+msgstr "無法取得伺服器清單"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:79
+msgid "Unknown provider"
+msgstr "未知提供商"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:205
+msgid "Use preferred server"
+msgstr "使用首選伺服器"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:227
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:239
+msgid "Valid positive server ID"
+msgstr "有效的正整數伺服器 ID"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:33
 msgid "Web SpeedTest"
 msgstr "網頁測速"
 
-#: htdocs/luci-static/resources/view/netspeedtest/iperf3.js:60
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/iperf3.js:60
 msgid "iperf3 Bandwidth Performance Test"
 msgstr "iperf3 帶寬性能測試"
 
-#: htdocs/luci-static/resources/view/netspeedtest/iperf3.js:88
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/iperf3.js:88
 msgid "iperf3 Common commands reference"
 msgstr "iperf3 常用命令參考"
 
-#: root/usr/share/luci/menu.d/luci-app-netspeedtest.json:14
+#: applications/luci-app-netspeedtest/root/usr/share/luci/menu.d/luci-app-netspeedtest.json:14
 msgid "iperf3 Server"
 msgstr "iperf3 伺服器"
 
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:60
-#: root/usr/share/luci/menu.d/luci-app-netspeedtest.json:30
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:60
+#: applications/luci-app-netspeedtest/root/usr/share/luci/menu.d/luci-app-netspeedtest.json:30
 msgid "librespeed Config"
 msgstr "librespeed 組態"
 
-#: root/usr/share/luci/menu.d/luci-app-netspeedtest.json:22
+#: applications/luci-app-netspeedtest/root/usr/share/luci/menu.d/luci-app-netspeedtest.json:22
 msgid "librespeed Server"
 msgstr "librespeed 伺服器"
 
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed.js:27
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed.js:27
 msgid "librespeed Site Speed Test"
 msgstr "librespeed 站點測速"
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:11
+msgid "speedtest.cn"
+msgstr "speedtest.cn"
 
 #~ msgid "Use Ookla® SpeedTest-CLI"
 #~ msgstr "使用 Ookla® SpeedTest-CLI"

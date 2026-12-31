@@ -246,7 +246,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:533
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:765
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:813
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:863
 msgid "Changes on this tab needs an adblock service restart to take effect."
 msgstr ""
 "As mudanças nesta guia precisam de uma reinicialização do serviço de "
@@ -497,14 +496,6 @@ msgstr "Ativar o SafeSearch"
 msgid "Enable Unfiltered DNS Routing"
 msgstr "Ativar Roteamento de DNS Sem Filtro"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid ""
-"Enable a GeoIP map that shows the geographical location of the blocked "
-"domains."
-msgstr ""
-"Ativar um mapa GeoIP que mostra a localização geográfica dos domínios "
-"bloqueados."
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:417
 msgid "Enable the adblock service."
 msgstr "Ativar o serviço adblock."
@@ -709,10 +700,6 @@ msgstr ""
 msgid "General Settings"
 msgstr "Configurações gerais"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid "GeoIP Map"
-msgstr "Mapa GeoIP"
-
 #: applications/luci-app-adblock/root/usr/share/rpcd/acl.d/luci-app-adblock.json:3
 msgid "Grant access to LuCI app adblock"
 msgstr "Conceder acesso à app adblock do LuCI"
@@ -769,10 +756,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:231
 msgid "Invalid characters"
 msgstr "Caracteres inválidos"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:848
-msgid "Invalid characters in the tcpdump filter expression!"
-msgstr ""
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:43
 msgid "Invalid feed entry: %s"
@@ -968,10 +951,6 @@ msgstr ""
 msgid "Profile used by 'msmtp' for adblock notification E-Mails."
 msgstr "Perfil dos e-mails de notificação do adblock utilizado por 'msmtp'."
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "Formato de protocolo/URL não suportado"
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:711
 msgid "QRCode for Remote Access"
 msgstr "Código QR para acesso remoto"
@@ -1045,16 +1024,6 @@ msgstr "Informar a contagem dos pedaços usados pelo tcpdump."
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:828
 msgid "Report chunk size used by tcpdump in MByte."
 msgstr "Informar o tamanho do pedaço utilizado pelo tcpdump em MByte."
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve IPs"
-msgstr "Resolver IPs"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
-msgstr ""
-"Resolver os endereços IP de emissão de relatórios a usar pesquisas de DNS "
-"reversas (PTR)."
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:138
 msgid "Result"
@@ -1439,3 +1408,24 @@ msgstr "DNS Inteligente"
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:769
 msgid "unbound"
 msgstr "unbound"
+
+#~ msgid ""
+#~ "Enable a GeoIP map that shows the geographical location of the blocked "
+#~ "domains."
+#~ msgstr ""
+#~ "Ativar um mapa GeoIP que mostra a localização geográfica dos domínios "
+#~ "bloqueados."
+
+#~ msgid "GeoIP Map"
+#~ msgstr "Mapa GeoIP"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "Formato de protocolo/URL não suportado"
+
+#~ msgid "Resolve IPs"
+#~ msgstr "Resolver IPs"
+
+#~ msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
+#~ msgstr ""
+#~ "Resolver os endereços IP de emissão de relatórios a usar pesquisas de DNS "
+#~ "reversas (PTR)."

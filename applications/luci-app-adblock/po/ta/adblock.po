@@ -240,7 +240,6 @@ msgstr "இந்த தாவலில் மாற்றங்கள் நட
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:533
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:765
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:813
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:863
 msgid "Changes on this tab needs an adblock service restart to take effect."
 msgstr "இந்த தாவலில் ஏற்படும் மாற்றங்கள் நடைமுறைக்கு வர adblock பணி மறுதொடக்கம் தேவை."
 
@@ -483,12 +482,6 @@ msgstr "பாதுகாப்பான தேடலை இயக்கு"
 msgid "Enable Unfiltered DNS Routing"
 msgstr ""
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid ""
-"Enable a GeoIP map that shows the geographical location of the blocked "
-"domains."
-msgstr ""
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:417
 msgid "Enable the adblock service."
 msgstr "ADBLOCK சேவையை இயக்கவும்."
@@ -669,10 +662,6 @@ msgstr ""
 msgid "General Settings"
 msgstr "பொது அமைப்புகள்"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid "GeoIP Map"
-msgstr "உலகம் வரைபடம்"
-
 #: applications/luci-app-adblock/root/usr/share/rpcd/acl.d/luci-app-adblock.json:3
 msgid "Grant access to LuCI app adblock"
 msgstr "லூசி பயன்பாட்டு adblock க்கு அணுகலை வழங்கவும்"
@@ -729,10 +718,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:231
 msgid "Invalid characters"
 msgstr "தவறான எழுத்துக்கள்"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:848
-msgid "Invalid characters in the tcpdump filter expression!"
-msgstr ""
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:43
 msgid "Invalid feed entry: %s"
@@ -918,10 +903,6 @@ msgstr ""
 msgid "Profile used by 'msmtp' for adblock notification E-Mails."
 msgstr "ADBLOCK அறிவிப்பு மின்னஞ்சல்களுக்கு 'MSMTP' பயன்படுத்தும் சுயவிவரம்."
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "நெறிமுறை/URL வடிவம் ஆதரிக்கப்படவில்லை"
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:711
 msgid "QRCode for Remote Access"
 msgstr ""
@@ -993,15 +974,6 @@ msgstr "TCPDump பயன்படுத்திய துண்டின் �
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:828
 msgid "Report chunk size used by tcpdump in MByte."
 msgstr "Mbyte இல் TCPDump பயன்படுத்திய துண்டின் அளவு அறிக்கை."
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve IPs"
-msgstr "ஐபிஎச் தீர்க்கவும்"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
-msgstr ""
-"தலைகீழ் டி.என்.எச் (பி.டி.ஆர்) தேடல்களைப் பயன்படுத்தி ஐபி முகவரிகளைப் புகாரளிக்கவும்."
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:138
 msgid "Result"
@@ -1303,9 +1275,9 @@ msgid ""
 "maintainers version just clear the custom feed file."
 msgstr ""
 "இந்த எடிட்டர் மூலம் உங்கள் உள்ளக தனிப்பயன் ஊட்டக் கோப்பை பதிவேற்றலாம் அல்லது ஆரம்ப ஒன்றை "
-"நிரப்பலாம் (தொகுப்புடன் அனுப்பப்பட்ட பதிப்பின் 1: 1 நகல்). கோப்பு '/etc/adblock/"
-"adblock.custom.feeds' இல் அமைந்துள்ளது. நீங்கள் இந்த கோப்பைத் திருத்தலாம், உள்ளீடுகளை "
-"நீக்கலாம், புதியவற்றைச் சேர்க்கலாம் அல்லது உள்ளக காப்புப்பிரதியை செய்யலாம். பராமரிப்பாளர்கள் "
+"நிரப்பலாம் (தொகுப்புடன் அனுப்பப்பட்ட பதிப்பின் 1: 1 நகல்). கோப்பு '/etc/adblock/adblock."
+"custom.feeds' இல் அமைந்துள்ளது. நீங்கள் இந்த கோப்பைத் திருத்தலாம், உள்ளீடுகளை நீக்கலாம், "
+"புதியவற்றைச் சேர்க்கலாம் அல்லது உள்ளக காப்புப்பிரதியை செய்யலாம். பராமரிப்பாளர்கள் "
 "பதிப்பிற்குச் செல்ல தனிப்பயன் ஊட்டக் கோப்பை அழிக்கவும்."
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:770
@@ -1366,3 +1338,16 @@ msgstr "அறிவுள்ள"
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:769
 msgid "unbound"
 msgstr "வரம்பற்ற"
+
+#~ msgid "GeoIP Map"
+#~ msgstr "உலகம் வரைபடம்"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "நெறிமுறை/URL வடிவம் ஆதரிக்கப்படவில்லை"
+
+#~ msgid "Resolve IPs"
+#~ msgstr "ஐபிஎச் தீர்க்கவும்"
+
+#~ msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
+#~ msgstr ""
+#~ "தலைகீழ் டி.என்.எச் (பி.டி.ஆர்) தேடல்களைப் பயன்படுத்தி ஐபி முகவரிகளைப் புகாரளிக்கவும்."

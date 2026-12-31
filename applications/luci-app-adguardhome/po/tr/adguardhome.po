@@ -1,0 +1,433 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: semih <str@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Turkish <https://hosted.weblate.org/projects/openwrt/"
+"luciapplicationsadguardhome/tr/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2026-12-02 13:48+0000\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:369
+#: applications/luci-app-adguardhome/root/usr/share/luci/menu.d/luci-app-adguardhome.json:3
+msgid "AdGuard Home"
+msgstr "AdGuard Ana Sayfası"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:483
+msgid "AdGuardHome Bin path if no bin will auto download"
+msgstr "Hiçbir kutu otomatik olarak indirilmezse AdGuardHome Bin yolu"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:500
+msgid "AdGuardHome config path"
+msgstr "AdGuardHome yapılandırma yolu"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:514
+msgid ""
+"AdGuardHome runtime log file; 'syslog' writes to system log; empty disables "
+"logging"
+msgstr ""
+"AdGuardHome çalışma zamanı günlük dosyası; 'syslog' sistem günlüğüne yazar; "
+"boş, günlüğe kaydetmeyi devre dışı bırakır"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:507
+msgid "AdGuardHome work dir include rules,audit log and database"
+msgstr ""
+"AdGuardHome çalışma dizini kuralları, denetim günlüğünü ve veritabanını "
+"içerir"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:605
+msgid "Apply GFW list now"
+msgstr "GFW listesini şimdi uygula"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:522
+msgid "Auto (built-in mirrors)"
+msgstr "Otomatik (dahili aynalar)"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:521
+msgid ""
+"Auto detects and uses the fastest mirror; a manual choice always uses that "
+"mirror"
+msgstr ""
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:579
+msgid "Auto update gfwlist and restart AdGuardHome"
+msgstr ""
+"Gfwlist'i otomatik olarak güncelleyin ve AdGuardHome'u yeniden başlatın"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:580
+msgid "Auto update ipset list and restart AdGuardHome"
+msgstr "İpset listesini otomatik güncelleyin ve AdGuardHome'u yeniden başlatın"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:578
+msgid "Auto update ipv6 hosts and restart AdGuardHome"
+msgstr ""
+"İpv6 ana bilgisayarlarını otomatik olarak güncelleyin ve AdGuardHome'u "
+"yeniden başlatın"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:550
+msgid "Backup workdir files when shutdown"
+msgstr "Kapatma sırasında çalışma dizini dosyalarını yedekle"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:556
+msgid "Backup workdir path"
+msgstr "Yedekleme çalışma dizini yolu"
+
+#: applications/luci-app-adguardhome/root/usr/share/luci/menu.d/luci-app-adguardhome.json:15
+msgid "Base Setting"
+msgstr "Temel Ayarlar"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:457
+msgid "Beta Version"
+msgstr "Beta Sürümü"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:482
+msgid "Bin Path"
+msgstr "Çöp Kutusu Yolu"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:449
+msgid "Browser management port"
+msgstr "Tarayıcı yönetimi bağlantı noktası"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:475
+msgid "Change management password"
+msgstr "Yönetim şifresini değiştir"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:212
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:230
+msgid "Check..."
+msgstr "Kontrol et..."
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:373
+msgid "Collecting data..."
+msgstr "Veri toplanıyor..."
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:500
+msgid "Config Path"
+msgstr "Yapılandırma Yolu"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/manual.js:120
+msgid "Configuration check failed"
+msgstr "Yapılandırma kontrolü başarısız oldu"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:437
+msgid "Core Config"
+msgstr "Çekirdek Yapılandırması"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:455
+msgid "Core Version"
+msgstr "Çekirdek Sürüm"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:576
+msgid "Crontab task"
+msgstr "Crontab görevi"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:276
+msgid "Culculate"
+msgstr ""
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:464
+msgid "Current core version:"
+msgstr "Mevcut çekirdek sürüm:"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:583
+msgid "Currently active:"
+msgstr "Şu anda aktif:"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:520
+msgid "Download acceleration"
+msgstr "Hızlandırmayı indirin"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:441
+msgid "Enable"
+msgstr "Etkinleştir"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:476
+msgid ""
+"Enter the new password, click \"Load culculate model\" then \"Culculate\", "
+"finally save/apply"
+msgstr ""
+"Yeni şifreyi girin, \"Hesaplama modelini yükle\"ye ve ardından "
+"\"Hesaplama\"ya tıklayın, son olarak kaydedin/uygulayın"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:137
+msgid "Force update"
+msgstr "Güncellemeyi zorla"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:370
+msgid ""
+"Free and open source, powerful network-wide ads & trackers blocking DNS "
+"server."
+msgstr ""
+"Ücretsiz ve açık kaynaklı, ağ çapında güçlü reklamlar ve DNS sunucusunu "
+"engelleyen izleyiciler."
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:591
+msgid "GFW list mode"
+msgstr "GFW liste modu"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:598
+msgid "Gfwlist upstream dns server"
+msgstr "Gfwlist yukarı akış DNS sunucusu"
+
+#: applications/luci-app-adguardhome/root/usr/share/rpcd/acl.d/luci-app-adguardhome.json:3
+msgid "Grant file, exec and UCI access for luci-app-adguardhome"
+msgstr ""
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:587
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:594
+msgid "IPSET split"
+msgstr "IPSET bölünmesi"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:539
+msgid "Keep files when system upgrade"
+msgstr "Sistem yükseltildiğinde dosyaları koruyun"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:456
+msgid "Latest Version"
+msgstr "Son Sürüm"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:266
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:279
+msgid "Load culculate model"
+msgstr "Yük hesaplama modeli"
+
+#: applications/luci-app-adguardhome/root/usr/share/luci/menu.d/luci-app-adguardhome.json:23
+msgid "Log"
+msgstr "Günlük"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:436
+msgid "Main Config"
+msgstr "Ana Yapılandırma"
+
+#: applications/luci-app-adguardhome/root/usr/share/luci/menu.d/luci-app-adguardhome.json:31
+msgid "Manual Config"
+msgstr "Manuel Yapılandırma"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:394
+msgid "NOT RUNNING"
+msgstr "ÇALIŞMIYOR"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:383
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:395
+msgid "Not redirect"
+msgstr "Yönlendirme değil"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:599
+msgid "Only used in Upstream DNS split mode"
+msgstr "Yalnızca Yukarı Akış DNS bölme modunda kullanılır"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:387
+msgid "Open Web Interface"
+msgstr "Web Arayüzünü Aç"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:438
+msgid "Other Config"
+msgstr "Diğer Yapılandırma"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:325
+msgid "Path is a directory:"
+msgstr "Yol bir dizindir:"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:344
+msgid "Path is a file:"
+msgstr "Yol bir dosyadır:"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:210
+msgid "Please add log path in config to enable log"
+msgstr ""
+"Günlüğü etkinleştirmek için lütfen yapılandırmaya günlük yolunu ekleyin"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:577
+msgid "Please change time and args in crontab"
+msgstr "Lütfen crontab'daki zamanı ve değişkenleri değiştirin"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:381
+msgid "RUNNING"
+msgstr "KOŞU"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:470
+msgid "Redirect 53 port to AdGuardHome"
+msgstr "53 bağlantı noktasını AdGuardHome'a yönlendirin"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:467
+msgid "Redirect mode"
+msgstr "Yönlendirme modu"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:383
+msgid "Redirected"
+msgstr "Yönlendirildi"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/manual.js:184
+msgid "Reload Config"
+msgstr "Yapılandırmayı Yeniden Yükle"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:469
+msgid "Run as dnsmasq upstream server"
+msgstr "Dnsmasq yukarı akış sunucusu olarak çalıştır"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:606
+msgid ""
+"Runs in background using the saved mode; list refresh needs network access"
+msgstr ""
+"Kaydedilmiş modu kullanarak arka planda çalışır; liste yenileme için ağ "
+"erişimi gerekiyor"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:513
+msgid "Runtime log file"
+msgstr "Çalışma zamanı günlük dosyası"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:445
+msgid "Start up only when the network is normal"
+msgstr "Yalnızca ağ normal olduğunda başlatın"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:607
+msgid "Sync"
+msgstr "Senkronizasyon"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:614
+msgid "Syncing..."
+msgstr "Senkronize ediliyor..."
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:131
+msgid "Update core version"
+msgstr "Çekirdek sürümünü güncelle"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:178
+msgid "Update failed"
+msgstr "Güncelleme başarısız oldu"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:178
+msgid "Updated"
+msgstr "Güncellendi"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:460
+msgid "Upgrade Core"
+msgstr "Çekirdeği Yükselt"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:585
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:593
+msgid "Upstream DNS split"
+msgstr "Yukarı akış DNS bölünmesi"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:471
+msgid "Use port 53 replace dnsmasq"
+msgstr "Bağlantı noktası 53'ü kullanın, dnsmasq'ı değiştirin"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/manual.js:190
+msgid "Use template"
+msgstr "Şablonu kullan"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/manual.js:219
+msgid "WARNING!!! no bin found apply config will not be test"
+msgstr "UYARI!!! hiçbir kutu bulunamadı yapılandırmayı uygula test edilmeyecek"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:550
+msgid "Will be restore when workdir/data is empty"
+msgstr "Çalışma dizini/veriler boşaldığında geri yüklenecek"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:506
+msgid "Work dir"
+msgstr "Çalışma yöneticisi"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:490
+msgid "bin use less space,but may have compatibility issues"
+msgstr "bin daha az yer kullanır ancak uyumluluk sorunları olabilir"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:494
+msgid "compress best(can be slow for big files)"
+msgstr "en iyi şekilde sıkıştır (büyük dosyalar için yavaş olabilir)"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:493
+msgid "compress better"
+msgstr "daha iyi sıkıştır"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:492
+msgid "compress faster"
+msgstr "daha hızlı sıkıştır"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:541
+msgid "config file"
+msgstr "yapılandırma dosyası"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:540
+msgid "core bin"
+msgstr "çekirdek kutusu"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:42
+msgid "core error"
+msgstr "çekirdek hatası"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:118
+msgid "dellog"
+msgstr ""
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:128
+msgid "download log"
+msgstr "günlüğü indir"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:546
+msgid "filters"
+msgstr "filtreler"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:274
+msgid "loading..."
+msgstr "yükleniyor..."
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:115
+msgid "localtime"
+msgstr "yerel saat"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:542
+msgid "log file"
+msgstr "günlük dosyası"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:29
+msgid "no config"
+msgstr "yapılandırma yok"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:35
+msgid "no core"
+msgstr "çekirdek yok"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:468
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:491
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:589
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:592
+msgid "none"
+msgstr "hiçbiri"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:545
+msgid "querylog.json"
+msgstr ""
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:155
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/log.js:96
+msgid "reverse"
+msgstr "ters"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:585
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:587
+msgid "rules"
+msgstr "kurallar"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:543
+msgid "sessions.db"
+msgstr "oturumlar.db"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:544
+msgid "stats.db"
+msgstr "istatistik.db"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:495
+msgid "try all available compression methods & filters [slow]"
+msgstr "mevcut tüm sıkıştırma yöntemlerini ve filtrelerini deneyin [yavaş]"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:496
+msgid "try even more compression variants [very slow]"
+msgstr "daha da fazla sıkıştırma çeşidi deneyin [çok yavaş]"
+
+#: applications/luci-app-adguardhome/htdocs/luci-static/resources/view/AdGuardHome/base.js:489
+msgid "use upx to compress bin after download"
+msgstr "indirdikten sonra bin'i sıkıştırmak için upx'i kullanın"

@@ -77,7 +77,7 @@ msgstr "Hitelesítés felhasználónév és jelszó használatával"
 msgid "Automatically redirect default route"
 msgstr "Alapértelmezett útvonal automatikus átirányítása"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:11
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:12
 msgid "Below is a list of configured OpenVPN instances and their current state"
 msgstr ""
 "Az alábbi listában találhatók a beállított OpenVPN példányok és azok "
@@ -264,7 +264,7 @@ msgstr ""
 "Menedzsmentcsatoló engedélyezése a következő <em>IP</em> és <em>port</em> "
 "használatával"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:105
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:106
 msgid "Enabled"
 msgstr "Engedélyezve"
 
@@ -388,7 +388,7 @@ msgstr "Elsődleges mód"
 msgid "Maximum number of queued TCP output packets"
 msgstr "Sorba állított kimenő TCP csomagok legnagyobb száma"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:17
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:18
 msgid "Name"
 msgstr ""
 
@@ -422,7 +422,7 @@ msgstr ""
 msgid "OpenVPN"
 msgstr "OpenVPN"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:11
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:12
 msgid "OpenVPN instances"
 msgstr "OpenVPN példányok"
 
@@ -443,6 +443,10 @@ msgstr "Kulcsokat tartalmazó PKCS#12 fájl"
 msgid "Pass environment variables to script"
 msgstr "Környezeti változók átadása a parancsfájlnak"
 
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:25
+msgid "Permission denied"
+msgstr "Hozzáférés megtagadva"
+
 #: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-advanced.lua:651
 msgid "Persist replay-protection state"
 msgstr "Visszajátszási védelem állapotának kitartása"
@@ -455,7 +459,7 @@ msgstr "Ifconfig tároló állandóvá vagy nem állandóvá tétele"
 msgid "Ping remote every n seconds over TCP/UDP port"
 msgstr "Távoli gép pingelése N másodpercenként TCP/UDP porton keresztül"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:24
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:28
 msgid "Please edit this file directly in a terminal session."
 msgstr "Szerkessze ezt a fájlt közvetlenül egy terminál munkamenetben."
 
@@ -471,11 +475,11 @@ msgstr "Válasszon egy érvényes VPN sablont!"
 msgid "Policy level over usage of external programs and scripts"
 msgstr "Házirendszint a külső programok és parancsfájlok használata fölött"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:142
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:143
 msgid "Port"
 msgstr "Port"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:157
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:158
 msgid "Protocol"
 msgstr "Protokoll"
 
@@ -578,18 +582,18 @@ msgid "Run up/down scripts for all restarts"
 msgstr ""
 "Felkapcsolási és lekapcsolási parancsfájlok futtatása minden újraindításnál"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:33
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:41
 msgid "Save"
 msgstr "Mentés"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:57
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:65
 msgid ""
 "Section to add an optional 'auth-user-pass' file with your credentials (%s)"
 msgstr ""
 "Egy szakasz egy nem kötelező „auth-user-pass” fájl hozzáadásához a "
 "hitelesítési adatokkal (%s)"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:36
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:44
 msgid "Section to modify the OVPN config file (%s)"
 msgstr "Egy szakasz az OVPN beállítófájl módosításához (%s)"
 
@@ -709,11 +713,11 @@ msgstr ""
 msgid "Start OpenVPN in a hibernating state"
 msgstr "OpenVPN indítása egy hibernált állapotban"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:118
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:119
 msgid "Start/Stop"
 msgstr "Indítás vagy leállítás"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:107
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:108
 msgid "Started"
 msgstr "Elindítva"
 
@@ -780,7 +784,7 @@ msgstr "A kulcsirány a „tls-auth” és „secret” beállításoknál"
 msgid "The lowest supported TLS version"
 msgstr "A legalacsonyabb támogatott TLS verzió"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:23
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:27
 msgid ""
 "The size of the OVPN config file (%s) is too large for online editing in "
 "LuCI (&ge; 100 KB)."
@@ -842,8 +846,8 @@ msgstr "Napló írása fájlba"
 msgid "Write status to file every n seconds"
 msgstr "Állapot írása fájlba N másodpercenként"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:113
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:115
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:114
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:116
 msgid "no"
 msgstr "nem"
 
@@ -855,6 +859,6 @@ msgstr "TUN/TAP eszköz"
 msgid "tun/tap inactivity timeout"
 msgstr "TUN/TAP tétlenségi időkorlát"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:112
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:113
 msgid "yes (%i)"
 msgstr "igen (%i)"

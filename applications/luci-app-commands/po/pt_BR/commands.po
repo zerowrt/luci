@@ -30,11 +30,11 @@ msgstr ""
 msgid "Allow the user to provide additional command line arguments"
 msgstr "Permitir ao usuário inserir argumentos de linha de comando adicionais"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:145
+#: applications/luci-app-commands/ucode/template/commands.ut:162
 msgid "Arguments:"
 msgstr "Argumentos:"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:163
+#: applications/luci-app-commands/ucode/template/commands.ut:180
 msgid "Collecting data..."
 msgstr "Coletando dados..."
 
@@ -54,7 +54,7 @@ msgstr "O comando encerrado com o código %d"
 msgid "Command line to execute"
 msgstr "Linha de comandos a executar"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:143
+#: applications/luci-app-commands/ucode/template/commands.ut:160
 msgid "Command:"
 msgstr "Comando:"
 
@@ -64,7 +64,7 @@ msgstr "Configurar"
 
 #: applications/luci-app-commands/htdocs/luci-static/resources/view/commands.js:10
 #: applications/luci-app-commands/root/usr/share/luci/menu.d/luci-app-commands.json:3
-#: applications/luci-app-commands/ucode/template/commands.ut:126
+#: applications/luci-app-commands/ucode/template/commands.ut:143
 msgid "Custom Commands"
 msgstr "Comandos Personalizados"
 
@@ -80,7 +80,7 @@ msgstr "Painel de Controle"
 msgid "Description"
 msgstr "Descrição"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:149
+#: applications/luci-app-commands/ucode/template/commands.ut:166
 msgid "Download"
 msgstr "Baixar"
 
@@ -88,7 +88,7 @@ msgstr "Baixar"
 msgid "Grant UCI access for luci-app-commands"
 msgstr "Conceda acesso UCI ao luci-app-commands"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:151
+#: applications/luci-app-commands/ucode/template/commands.ut:168
 msgid "Link"
 msgstr "Link"
 
@@ -100,7 +100,7 @@ msgstr "Carregando"
 msgid "Public access"
 msgstr "Acesso público"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:148
+#: applications/luci-app-commands/ucode/template/commands.ut:165
 msgid "Run"
 msgstr "Executar"
 
@@ -120,6 +120,6 @@ msgstr ""
 "Esta página permite a configuração de comandos personalizados que podem ser "
 "facilmente executados através da interface web."
 
-#: applications/luci-app-commands/ucode/template/commands.ut:133
+#: applications/luci-app-commands/ucode/template/commands.ut:150
 msgid "This section contains no values yet"
 msgstr "Esta seção ainda não possui nenhum valor"

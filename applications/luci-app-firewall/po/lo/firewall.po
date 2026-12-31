@@ -13,32 +13,32 @@ msgstr ""
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:48
 msgid ""
 "%{src?%{dest?Forwarded:Incoming}:Outgoing} %{ipv6?%{ipv4?<var>IPv4</var> and "
-"<var>IPv6</var>:<var>IPv6</var>}:<var>IPv4</var>}%{proto?, protocol %{proto#%"
-"{next?, }%{item.types?<var class=\"cbi-tooltip-container\">%{item.name}<span "
-"class=\"cbi-tooltip\">ICMP with types %{item.types#%{next?, }<var>%{item}</"
-"var>}</span></var>:<var>%{item.name}</var>}}}%{mark?, mark <var%{mark.inv? "
-"data-tooltip=\"Match fwmarks except %{mark.num}%{mark.mask? with mask %"
-"{mark.mask}}.\":%{mark.mask? data-tooltip=\"Mask fwmark value with %"
-"{mark.mask} before compare.\"}}>%{mark.val}</var>}%{dscp?, DSCP %{dscp.inv?"
-"<var data-tooltip=\"Match DSCP classifications except %{dscp.num?:%"
-"{dscp.name}}\">%{dscp.val}</var>:<var>%{dscp.val}</var>}}%{helper?, helper %"
-"{helper.inv?<var data-tooltip=\"Match any helper except &quot;%{helper.name}"
-"&quot;\">%{helper.val}</var>:<var data-tooltip=\"%{helper.name}\">%"
-"{helper.val}</var>}}"
+"<var>IPv6</var>:<var>IPv6</var>}:<var>IPv4</var>}%{proto?, protocol "
+"%{proto#%{next?, }%{item.types?<var class=\"cbi-tooltip-container\">%{item."
+"name}<span class=\"cbi-tooltip\">ICMP with types %{item.types#%{next?, }"
+"<var>%{item}</var>}</span></var>:<var>%{item.name}</var>}}}%{mark?, mark "
+"<var%{mark.inv? data-tooltip=\"Match fwmarks except %{mark.num}%{mark.mask? "
+"with mask %{mark.mask}}.\":%{mark.mask? data-tooltip=\"Mask fwmark value "
+"with %{mark.mask} before compare.\"}}>%{mark.val}</var>}%{dscp?, DSCP %{dscp."
+"inv?<var data-tooltip=\"Match DSCP classifications except %{dscp.num?:%{dscp."
+"name}}\">%{dscp.val}</var>:<var>%{dscp.val}</var>}}%{helper?, helper "
+"%{helper.inv?<var data-tooltip=\"Match any helper except &quot;%{helper.name}"
+"&quot;\">%{helper.val}</var>:<var data-tooltip=\"%{helper.name}\">%{helper."
+"val}</var>}}"
 msgstr ""
 "%{src?%{dest?Forwarded:Incoming}:Outgoing} %{ipv6?%{ipv4?<var>IPv4</var> and "
-"<var>IPv6</var>:<var>IPv6</var>}:<var>IPv4</var>}%{proto?, protocol %{proto#%"
-"{next?, }%{item.types?<var class=\"cbi-tooltip-container\">%{item.name}<span "
-"class=\"cbi-tooltip\">ICMP with types %{item.types#%{next?, }<var>%{item}</"
-"var>}</span></var>:<var>%{item.name}</var>}}}%{mark?, mark <var%{mark.inv? "
-"data-tooltip=\"Match fwmarks except %{mark.num}%{mark.mask? with mask %"
-"{mark.mask}}.\":%{mark.mask? data-tooltip=\"Mask fwmark value with %"
-"{mark.mask} before compare.\"}}>%{mark.val}</var>}%{dscp?, DSCP %{dscp.inv?"
-"<var data-tooltip=\"Match DSCP classifications except %{dscp.num?:%"
-"{dscp.name}}\">%{dscp.val}</var>:<var>%{dscp.val}</var>}}%{helper?, helper %"
-"{helper.inv?<var data-tooltip=\"Match any helper except &quot;%{helper.name}"
-"&quot;\">%{helper.val}</var>:<var data-tooltip=\"%{helper.name}\">%"
-"{helper.val}</var>}}"
+"<var>IPv6</var>:<var>IPv6</var>}:<var>IPv4</var>}%{proto?, protocol "
+"%{proto#%{next?, }%{item.types?<var class=\"cbi-tooltip-container\">%{item."
+"name}<span class=\"cbi-tooltip\">ICMP with types %{item.types#%{next?, }"
+"<var>%{item}</var>}</span></var>:<var>%{item.name}</var>}}}%{mark?, mark "
+"<var%{mark.inv? data-tooltip=\"Match fwmarks except %{mark.num}%{mark.mask? "
+"with mask %{mark.mask}}.\":%{mark.mask? data-tooltip=\"Mask fwmark value "
+"with %{mark.mask} before compare.\"}}>%{mark.val}</var>}%{dscp?, DSCP %{dscp."
+"inv?<var data-tooltip=\"Match DSCP classifications except %{dscp.num?:%{dscp."
+"name}}\">%{dscp.val}</var>:<var>%{dscp.val}</var>}}%{helper?, helper "
+"%{helper.inv?<var data-tooltip=\"Match any helper except &quot;%{helper.name}"
+"&quot;\">%{helper.val}</var>:<var data-tooltip=\"%{helper.name}\">%{helper."
+"val}</var>}}"
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/tools/firewall.js:462
 msgid "-- add IP --"
@@ -56,7 +56,7 @@ msgstr "0"
 msgid "1024"
 msgstr "1024"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:118
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:122
 msgid ""
 "<var data-tooltip=\"ACCEPT\">Accept</var> %{src?%{dest?forward:input}:output}"
 msgstr ""
@@ -66,54 +66,54 @@ msgstr ""
 msgid "<var data-tooltip=\"ACCEPT\">Prevent source rewrite</var>"
 msgstr "<var data-tooltip=\"ACCEPT\">ປ້ອງກັນການຂຽນທັບຕົ້ນທາງ</var>"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:85
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:89
 msgid ""
-"<var data-tooltip=\"DNAT\">Forward</var> to %{dest}%{dest_ip? IP <var>%"
-"{dest_ip}</var>}%{dest_port? port <var>%{dest_port}</var>}"
+"<var data-tooltip=\"DNAT\">Forward</var> to %{dest}%{dest_ip? IP "
+"<var>%{dest_ip}</var>}%{dest_port? port <var>%{dest_port}</var>}"
 msgstr ""
 "<var data-tooltip=\"DNAT\">ສົ່ງຕໍ່</var> ຫາ %{dest}%{dest_ip? IP <var>%{dest_ip}"
 "</var>}%{dest_port? ພອດ <var>%{dest_port}</var>}"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:115
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:119
 msgid ""
 "<var data-tooltip=\"DROP\">Drop</var> %{src?%{dest?forward:input}:output}"
 msgstr "<var data-tooltip=\"DROP\">ຖິ້ມ</var> %{src?%{dest?ສົ່ງຕໍ່:ຂາເຂົ້າ}:ຂາອອກ}"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:133
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:137
 msgid ""
 "<var data-tooltip=\"DSCP\">Assign DSCP</var> classification <var>%{set_dscp}"
 "</var>"
 msgstr ""
 "<var data-tooltip=\"DSCP\">ກຳນົດ DSCP</var> ການຈັດໝວດໝູ່ <var>%{set_dscp}</var>"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:127
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:131
 msgid ""
-"<var data-tooltip=\"HELPER\">Assign conntrack</var> helper <var%"
-"{helper_name? data-tooltip=\"%{helper_name}\"}>%{set_helper}</var>"
+"<var data-tooltip=\"HELPER\">Assign conntrack</var> helper "
+"<var%{helper_name? data-tooltip=\"%{helper_name}\"}>%{set_helper}</var>"
 msgstr ""
 "<var data-tooltip=\"HELPER\">ກຳນົດ conntrack</var> ຕົວຊ່ວຍ <var%{helper_name? "
 "data-tooltip=\"%{helper_name}\"}>%{set_helper}</var>"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:130
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:134
 msgid ""
-"<var data-tooltip=\"MARK\">%{set_mark?Assign:XOR}</var> firewall mark <var>%"
-"{set_mark?:%{set_xmark}}</var>"
+"<var data-tooltip=\"MARK\">%{set_mark?Assign:XOR}</var> firewall mark "
+"<var>%{set_mark?:%{set_xmark}}</var>"
 msgstr ""
-"<var data-tooltip=\"MARK\">%{set_mark?ກຳນົດ:XOR}</var> ເຄື່ອງໝາຍໄຟວໍ <var>%"
-"{set_mark?:%{set_xmark}}</var>"
+"<var data-tooltip=\"MARK\">%{set_mark?ກຳນົດ:XOR}</var> ເຄື່ອງໝາຍໄຟວໍ "
+"<var>%{set_mark?:%{set_xmark}}</var>"
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:90
 msgid "<var data-tooltip=\"MASQUERADE\">Automatically rewrite</var> source IP"
 msgstr "<var data-tooltip=\"MASQUERADE\">ຂຽນທັບອັດຕະໂນມັດ</var> IP ຕົ້ນທາງ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:124
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:128
 msgid ""
-"<var data-tooltip=\"NOTRACK\">Do not track</var> %{src?%{dest?"
-"forward:input}:output}"
+"<var data-tooltip=\"NOTRACK\">Do not track</var> %{src?%{dest?forward:input}:"
+"output}"
 msgstr ""
 "<var data-tooltip=\"NOTRACK\">ບໍ່ຕ້ອງຕິດຕາມ</var> %{src?%{dest?ສົ່ງຕໍ່:ຂາເຂົ້າ}:ຂາອອກ}"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:121
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:125
 msgid ""
 "<var data-tooltip=\"REJECT\">Reject</var> %{src?%{dest?forward:input}:output}"
 msgstr ""
@@ -124,8 +124,8 @@ msgid ""
 "<var data-tooltip=\"SNAT\">Statically rewrite</var> to source %{snat_ip?IP "
 "<var>%{snat_ip}</var>} %{snat_port?port <var>%{snat_port}</var>}"
 msgstr ""
-"<var data-tooltip=\"SNAT\">ຂຽນທັບແບບຄົງທີ່</var> ເປັນຕົ້ນທາງ %{snat_ip?IP <var>%"
-"{snat_ip}</var>} %{snat_port?ພອດ <var>%{snat_port}</var>}"
+"<var data-tooltip=\"SNAT\">ຂຽນທັບແບບຄົງທີ່</var> ເປັນຕົ້ນທາງ %{snat_ip?IP "
+"<var>%{snat_ip}</var>} %{snat_port?ພອດ <var>%{snat_port}</var>}"
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:305
 msgid "A rewrite IP must be specified!"
@@ -135,15 +135,15 @@ msgstr "ຕ້ອງລະບຸ IP ສຳລັບການຂຽນທັບ!"
 msgid "ACCEPT - Disable address rewriting"
 msgstr "ຍອມຮັບ - ປິດການຂຽນທັບທີ່ຢູ່"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:222
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:219
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:406
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:226
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:223
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:410
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:203
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:286
 msgid "Action"
 msgstr "ການກະທຳ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:332
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:399
 msgid ""
 "Additional raw <em>iptables</em> arguments to classify zone destination "
 "traffic, e.g. <code>-p tcp --dport 443</code> to only match outbound HTTPS "
@@ -152,7 +152,7 @@ msgstr ""
 "ອາກິວເມັນ <em>iptables</em> ດິບເພີ່ມເຕີມເພື່ອຈັດໝວດໝູ່ການຈະລາຈອນປາຍທາງຂອງໂຊນ, ເຊັ່ນ: "
 "<code>-p tcp --dport 443</code> ເພື່ອຈັບຄູ່ສະເພາະການຈະລາຈອນ HTTPS ຂາອອກ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:322
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:389
 msgid ""
 "Additional raw <em>iptables</em> arguments to classify zone source traffic, "
 "e.g. <code>-p tcp --sport 443</code> to only match inbound HTTPS traffic."
@@ -160,7 +160,7 @@ msgstr ""
 "ອາກິວເມັນ <em>iptables</em> ດິບເພີ່ມເຕີມເພື່ອຈັດໝວດໝູ່ການຈະລາຈອນຕົ້ນທາງຂອງໂຊນ, ເຊັ່ນ: "
 "<code>-p tcp --sport 443</code> ເພື່ອຈັບຄູ່ສະເພາະການຈະລາຈອນ HTTPS ຂາເຂົ້າ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:107
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:111
 msgid "Address family, Internal IP address must match"
 msgstr "ຕະກູນທີ່ຢູ່, IP ພາຍໃນຕ້ອງກົງກັນ"
 
@@ -170,22 +170,22 @@ msgid ""
 "match"
 msgstr "ຕະກູນທີ່ຢູ່, ທີ່ຢູ່ຕົ້ນທາງ, ທີ່ຢູ່ປາຍທາງ, IP ທີ່ຂຽນທັບຕ້ອງກົງກັນ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:160
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:182
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:164
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:186
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:181
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:113
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:180
 msgid "Advanced Settings"
 msgstr "ການຕັ້ງຄ່າຂັ້ນສູງ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:281
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:348
 msgid "Allow \"invalid\" traffic"
 msgstr "ອະນຸຍາດໃຫ້ການຈະລາຈອນ \"ບໍ່ຖືກຕ້ອງ\""
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:395
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:462
 msgid "Allow forward from <em>source zones</em>:"
 msgstr "ອະນຸຍາດໃຫ້ສົ່ງຕໍ່ຈາກ <em>ໂຊນຕົ້ນທາງ</em>:"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:354
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:421
 msgid "Allow forward to <em>destination zones</em>:"
 msgstr "ອະນຸຍາດໃຫ້ສົ່ງຕໍ່ຫາ <em>ໂຊນປາຍທາງ</em>:"
 
@@ -193,12 +193,18 @@ msgstr "ອະນຸຍາດໃຫ້ສົ່ງຕໍ່ຫາ <em>ໂຊນ�
 msgid "Any"
 msgstr "ໃດກໍໄດ້"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:482
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:498
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:486
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:502
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:353
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:369
 msgid "Any day"
 msgstr "ມື້ໃດກໍໄດ້"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:123
+msgid ""
+"Applicable to internet environments where the router is not assigned an IPv6 "
+"prefix, such as when using an upstream optical modem for dial-up."
+msgstr "ໃຊ້ໄດ້ກັບສະພາບແວດລ້ອມອິນເຕີເນັດທີ່ເຣົາເຕີບໍ່ໄດ້ຮັບການກຳນົດ IPv6 prefix, ເຊັ່ນເມື່ອໃຊ້ໂມເດັມແສງຕົ້ນທາງເພື່ອໂທອອກ."
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/tools/firewall.js:316
 msgid ""
@@ -213,29 +219,41 @@ msgstr ""
 msgid "Apply the given DSCP class or value to established connections."
 msgstr "ນຳໃຊ້ຄລາສ ຫຼື ຄ່າ DSCP ທີ່ໃຫ້ກັບການເຊື່ອມຕໍ່ທີ່ສ້າງຂຶ້ນ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:434
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:438
 msgid "Assign the specified connection tracking helper to matched traffic."
 msgstr "ກຳນົດຕົວຊ່ວຍການຕິດຕາມການເຊື່ອມຕໍ່ທີ່ລະບຸໃຫ້ການຈະລາຈອນທີ່ກົງກັນ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:284
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:351
 msgid "Automatic helper assignment"
 msgstr "ການກຳນົດຕົວຊ່ວຍອັດຕະໂນມັດ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:284
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:351
 msgid ""
 "Automatically assign conntrack helpers based on traffic protocol and port"
 msgstr "ກຳນົດຕົວຊ່ວຍ conntrack ໂດຍອັດຕະໂນມັດໂດຍອີງໃສ່ໂປຣໂຕຄອນ ແລະ ພອດຂອງການຈະລາຈອນ"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:87
+msgid "Broadcom Fullcone nat"
+msgstr "Broadcom Fullcone nat"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:87
+msgid "Broadcom based fullcone nat scheme."
+msgstr "ຮູບແບບ fullcone NAT ທີ່ອີງໃສ່ Broadcom."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
+msgid "Classic algorithm, simple and widely compatible."
+msgstr "ອັລກໍຣິທຶມຄລາສສິກ, ງ່າຍ ແລະ ເຂົ້າກັນໄດ້ຢ່າງກວ້າງຂວາງ."
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/ipsets.js:61
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/ipsets.js:62
 msgid "Comment"
 msgstr "ຄຳອະທິບາຍ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:114
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:181
 msgid "Conntrack Settings"
 msgstr "ການຕັ້ງຄ່າ Conntrack"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:288
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:355
 msgid "Conntrack helpers"
 msgstr "ຕົວຊ່ວຍ Conntrack"
 
@@ -251,15 +269,15 @@ msgstr "ສືບຕໍ່"
 msgid "Counters"
 msgstr "ຕົວນັບ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:229
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:296
 msgid "Covered devices"
 msgstr "ອຸປະກອນທີ່ກ່ຽວຂ້ອງ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:182
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:249
 msgid "Covered networks"
 msgstr "ເຄືອຂ່າຍທີ່ກ່ຽວຂ້ອງ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:234
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:301
 msgid "Covered subnets"
 msgstr "ຊັບເນັດທີ່ກ່ຽວຂ້ອງ"
 
@@ -269,14 +287,12 @@ msgstr "ກົດລະບຽບທີ່ກຳນົດເອງ"
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/custom.js:26
 msgid ""
-"Custom rules allow you to execute arbitrary iptables commands which are not "
-"otherwise covered by the firewall framework. The commands are executed after "
+"Custom rules allow you to execute arbitrary nft commands which are not "
+"otherwise covered by the firewall framework. The rules are executed after "
 "each firewall restart, right after the default ruleset has been loaded."
-msgstr ""
-"ກົດລະບຽບທີ່ກຳນົດເອງອະນຸຍາດໃຫ້ທ່ານປະຕິບັດຄຳສັ່ງ iptables ໃດໆທີ່ບໍ່ໄດ້ກວມເອົາໂດຍໂຄງຮ່າງໄຟວໍ. "
-"ຄຳສັ່ງເຫຼົ່ານີ້ຈະຖືກປະຕິບັດຫຼັງຈາກການຣີສະຕາດໄຟວໍແຕ່ລະຄັ້ງ, ທັນທີຫຼັງຈາກຊຸດກົດລະບຽບເລີ່ມຕົ້ນຖືກໂຫຼດ."
+msgstr "ກົດທີ່ກຳນົດເອງອະນຸຍາດໃຫ້ທ່ານປະຕິບັດຄຳສັ່ງ nft ໃດໆທີ່ບໍ່ໄດ້ຮັບການຄຸ້ມຄອງໂດຍກອບໄຟວໍ. ກົດຈະຖືກປະຕິບັດຫຼັງຈາກການເລີ່ມໄຟວໍຄືນໃໝ່ແຕ່ລະຄັ້ງ, ທັນທີຫຼັງຈາກໂຫຼດຊຸດກົດເລີ່ມຕົ້ນແລ້ວ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:416
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:420
 msgid "DSCP classification"
 msgstr "ການຈັດໝວດໝູ່ DSCP"
 
@@ -288,25 +304,38 @@ msgstr "ເຄື່ອງໝາຍ DSCP"
 msgid "DSCP mark required"
 msgstr "ຕ້ອງການເຄື່ອງໝາຍ DSCP"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:397
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:65
+msgid "Default algorithm, balanced for general use."
+msgstr "ອັລກໍຣິທຶມເລີ່ມຕົ້ນ, ສົມດຸນສຳລັບການໃຊ້ງານທົ່ວໄປ."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
+msgid "Designed for 5G and cellular links, reduces bufferbloat."
+msgstr "ອອກແບບສຳລັບການເຊື່ອມຕໍ່ 5G ແລະ ເຊວລູລາ, ຫຼຸດ bufferbloat."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:401
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:269
 msgid "Destination address"
 msgstr "ທີ່ຢູ່ປາຍທາງ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:399
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:403
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:277
 msgid "Destination port"
 msgstr "ພອດປາຍທາງ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:391
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:395
 msgid "Destination zone"
 msgstr "ໂຊນປາຍທາງ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:264
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:268
 msgid "Device name"
 msgstr "ຊື່ອຸປະກອນ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:281
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:85
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:107
+msgid "Disable"
+msgstr "ປິດໃຊ້ງານ"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:348
 msgid ""
 "Do not install extra rules to reject forwarded traffic with conntrack state "
 "<em>invalid</em>. This may be required for complex asymmetric route setups."
@@ -314,32 +343,33 @@ msgstr ""
 "ຢ່າຕິດຕັ້ງກົດລະບຽບເພີ່ມເຕີມເພື່ອປະຕິເສດການຈະລາຈອນທີ່ສົ່ງຕໍ່ທີ່ມີສະຖານະ conntrack <em>ບໍ່ຖືກຕ້ອງ</"
 "em>. ນີ້ອາດຈະຈຳເປັນສຳລັບການຕັ້ງຄ່າເສັ້ນທາງ asymmetric ທີ່ຊັບຊ້ອນ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:57
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:59
 msgid "Drop invalid packets"
 msgstr "ຖິ້ມແພັກເກັດທີ່ບໍ່ຖືກຕ້ອງ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:230
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:225
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:234
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:229
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:209
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:108
 msgid "Enable"
 msgstr "ເປີດໃຊ້ງານ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:304
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:308
 msgid "Enable NAT Loopback"
 msgstr "ເປີດໃຊ້ງານ NAT Loopback"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:43
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:45
 msgid "Enable SYN-flood protection"
 msgstr "ເປີດໃຊ້ງານການປ້ອງກັນ SYN-flood"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:346
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:464
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:350
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:468
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:339
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:294
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:361
 msgid "Enable logging"
 msgstr "ເປີດໃຊ້ງານການບັນທຶກ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:167
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:234
 msgid ""
 "Enable network address and port translation IPv4 (NAT4 or NAPT4) for "
 "outbound traffic on this zone. This is typically enabled on the <em>wan</em> "
@@ -348,7 +378,7 @@ msgstr ""
 "ເປີດໃຊ້ງານການແປທີ່ຢູ່ເຄືອຂ່າຍ ແລະ ພອດ IPv4 (NAT4 ຫຼື NAPT4) ສຳລັບການຈະລາຈອນຂາອອກໃນໂຊນນີ້. "
 "ໂດຍປົກກະຕິຈະເປີດໃຊ້ໃນໂຊນ <em>wan</em>."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:241
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:308
 msgid ""
 "Enable network address and port translation IPv6 (NAT6 or NAPT6) for "
 "outbound traffic on this zone."
@@ -367,33 +397,33 @@ msgstr "ເປີດໃຊ້ການຕິດຕາມການນັບແພ
 msgid "Expecting: %s"
 msgstr "ຄາດຫວັງ: %s"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:288
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:355
 msgid "Explicitly choses allowed connection tracking helpers for zone traffic"
 msgstr "ເລືອກຕົວຊ່ວຍການຕິດຕາມການເຊື່ອມຕໍ່ທີ່ອະນຸຍາດໃຫ້ສຳລັບການຈະລາຈອນໃນໂຊນຢ່າງຈະແຈ້ງ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:272
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:276
 msgid "External IP address"
 msgstr "IP ພາຍນອກ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:277
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:281
 msgid "External port"
 msgstr "ພອດພາຍນອກ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:355
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:473
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:359
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:477
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:343
 msgid "Extra arguments"
 msgstr "ອາກິວເມັນເພີ່ມເຕີມ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:332
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:399
 msgid "Extra destination arguments"
 msgstr "ອາກິວເມັນປາຍທາງເພີ່ມເຕີມ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:115
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:182
 msgid "Extra iptables arguments"
 msgstr "ອາກິວເມັນ iptables ເພີ່ມເຕີມ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:322
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:389
 msgid "Extra source arguments"
 msgstr "ອາກິວເມັນຕົ້ນທາງເພີ່ມເຕີມ"
 
@@ -417,15 +447,15 @@ msgstr "ໄຟວໍ - ຊຸດ IP"
 msgid "Firewall - NAT Rules"
 msgstr "ໄຟວໍ - ກົດລະບຽບ NAT"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:149
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:153
 msgid "Firewall - Port Forwards"
 msgstr "ໄຟວໍ - ການສົ່ງຕໍ່ພອດ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:171
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:175
 msgid "Firewall - Traffic Rules"
 msgstr "ໄຟວໍ - ກົດລະບຽບການຈະລາຈອນ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:36
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:38
 msgid "Firewall - Zone Settings"
 msgstr "ໄຟວໍ - ການຕັ້ງຄ່າໂຊນ"
 
@@ -433,11 +463,11 @@ msgstr "ໄຟວໍ - ການຕັ້ງຄ່າໂຊນ"
 msgid "Firewall configuration migration"
 msgstr "ການຍ້າຍການຕັ້ງຄ່າໄຟວໍ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:80
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:147
 msgid "Flow offloading type"
 msgstr "ປະເພດການ Flow offloading"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:62
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:129
 msgid "Forward"
 msgstr ""
 
@@ -445,77 +475,85 @@ msgstr ""
 msgid ""
 "Forwarded %{ipv6?%{ipv4?<var>IPv4</var> and <var>IPv6</var>:<var>IPv6</var>}:"
 "<var>IPv4</var>}%{proto?, protocol %{proto#%{next?, }<var>%{item.name}</"
-"var>}}%{mark?, mark <var%{mark.inv? data-tooltip=\"Match fwmarks except %"
-"{mark.num}%{mark.mask? with mask %{mark.mask}}.\":%{mark.mask? data-"
+"var>}}%{mark?, mark <var%{mark.inv? data-tooltip=\"Match fwmarks except "
+"%{mark.num}%{mark.mask? with mask %{mark.mask}}.\":%{mark.mask? data-"
 "tooltip=\"Mask fwmark value with %{mark.mask} before compare.\"}}>%{mark.val}"
 "</var>}"
 msgstr ""
 "ສົ່ງຕໍ່ແລ້ວ %{ipv6?%{ipv4?<var>IPv4</var> ແລະ <var>IPv6</var>:<var>IPv6</var>}:"
 "<var>IPv4</var>}%{proto?, ໂປຣໂຕຄອນ %{proto#%{next?, }<var>%{item.name}</"
-"var>}}%{mark?, ເຄື່ອງໝາຍ <var%{mark.inv? data-tooltip=\"ຈັບຄູ່ເຄື່ອງໝາຍໄຟວໍຍົກເວັ້ນ %"
-"{mark.num}%{mark.mask? ດ້ວຍ mask %{mark.mask}}.\":%{mark.mask? data-"
+"var>}}%{mark?, ເຄື່ອງໝາຍ <var%{mark.inv? data-tooltip=\"ຈັບຄູ່ເຄື່ອງໝາຍໄຟວໍຍົກເວັ້ນ "
+"%{mark.num}%{mark.mask? ດ້ວຍ mask %{mark.mask}}.\":%{mark.mask? data-"
 "tooltip=\"Mask ຄ່າເຄື່ອງໝາຍໄຟວໍດ້ວຍ %{mark.mask} ກ່ອນປຽບທຽບ.\"}}>%{mark.val}</var>}"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:488
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:492
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:359
 msgid "Friday"
 msgstr "ວັນສຸກ"
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:45
 msgid ""
-"From %{src}%{src_device?, interface <var>%{src_device}</var>}%{src_ip?, IP %"
-"{src_ip#%{next?, }<var%{item.inv? data-tooltip=\"Match IP addresses except %"
-"{item.val}.\"}>%{item.ival}</var>}}%{src_port?, port %{src_port#%{next?, }"
-"<var%{item.inv? data-tooltip=\"Match ports except %{item.val}.\"}>%"
-"{item.ival}</var>}}"
+"From %{src}%{src_device?, interface <var>%{src_device}</var>}%{src_ip?, IP "
+"%{src_ip#%{next?, }<var%{item.inv? data-tooltip=\"Match IP addresses except "
+"%{item.val}.\"}>%{item.ival}</var>}}%{src_port?, port %{src_port#%{next?, }"
+"<var%{item.inv? data-tooltip=\"Match ports except %{item.val}.\"}>%{item."
+"ival}</var>}}"
 msgstr ""
-"ຈາກ %{src}%{src_device?, ອິນເຕີເຟດ <var>%{src_device}</var>}%{src_ip?, IP %"
-"{src_ip#%{next?, }<var%{item.inv? data-tooltip=\"ຈັບຄູ່ທີ່ຢູ່ IP ຍົກເວັ້ນ %{item.val}."
-"\"}>%{item.ival}</var>}}%{src_port?, ພອດ %{src_port#%{next?, }<var%"
-"{item.inv? data-tooltip=\"ຈັບຄູ່ພອດຍົກເວັ້ນ %{item.val}.\"}>%{item.ival}</var>}}"
+"ຈາກ %{src}%{src_device?, ອິນເຕີເຟດ <var>%{src_device}</var>}%{src_ip?, IP "
+"%{src_ip#%{next?, }<var%{item.inv? data-tooltip=\"ຈັບຄູ່ທີ່ຢູ່ IP ຍົກເວັ້ນ %{item.val}."
+"\"}>%{item.ival}</var>}}%{src_port?, ພອດ %{src_port#%{next?, }<var%{item."
+"inv? data-tooltip=\"ຈັບຄູ່ພອດຍົກເວັ້ນ %{item.val}.\"}>%{item.ival}</var>}}"
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:64
 msgid ""
-"From %{src}%{src_device?, interface <var>%{src_device}</var>}%{src_ip?, IP %"
-"{src_ip#%{next?, }<var%{item.inv? data-tooltip=\"Match IP addresses except %"
-"{item.val}.\"}>%{item.ival}</var>}}%{src_port?, port %{src_port#%{next?, }"
-"<var%{item.inv? data-tooltip=\"Match ports except %{item.val}.\"}>%"
-"{item.ival}</var>}}%{src_mac?, MAC %{src_mac#%{next?, }<var%{item.inv? data-"
-"tooltip=\"Match MACs except %{item.val}%{item.hint.name? a.k.a. %"
-"{item.hint.name}}.\":%{item.hint.name? data-tooltip=\"%{item.hint.name}\"}}>%"
-"{item.ival}</var>}}"
+"From %{src}%{src_device?, interface <var>%{src_device}</var>}%{src_ip?, IP "
+"%{src_ip#%{next?, }<var%{item.inv? data-tooltip=\"Match IP addresses except "
+"%{item.val}.\"}>%{item.ival}</var>}}%{src_port?, port %{src_port#%{next?, }"
+"<var%{item.inv? data-tooltip=\"Match ports except %{item.val}.\"}>%{item."
+"ival}</var>}}%{src_mac?, MAC %{src_mac#%{next?, }<var%{item.inv? data-"
+"tooltip=\"Match MACs except %{item.val}%{item.hint.name? a.k.a. %{item.hint."
+"name}}.\":%{item.hint.name? data-tooltip=\"%{item.hint.name}\"}}>%{item.ival}"
+"</var>}}"
 msgstr ""
-"ຈາກ %{src}%{src_device?, ອິນເຕີເຟດ <var>%{src_device}</var>}%{src_ip?, IP %"
-"{src_ip#%{next?, }<var%{item.inv? data-tooltip=\"ຈັບຄູ່ທີ່ຢູ່ IP ຍົກເວັ້ນ %{item.val}."
-"\"}>%{item.ival}</var>}}%{src_port?, ພອດ %{src_port#%{next?, }<var%"
-"{item.inv? data-tooltip=\"ຈັບຄູ່ພອດຍົກເວັ້ນ %{item.val}.\"}>%{item.ival}</var>}}%"
-"{src_mac?, MAC %{src_mac#%{next?, }<var%{item.inv? data-tooltip=\"ຈັບຄູ່ MAC "
-"ຍົກເວັ້ນ %{item.val}%{item.hint.name? ຫຼື %{item.hint.name}}.\":%{item.hint.name? "
-"data-tooltip=\"%{item.hint.name}\"}}>%{item.ival}</var>}}"
+"ຈາກ %{src}%{src_device?, ອິນເຕີເຟດ <var>%{src_device}</var>}%{src_ip?, IP "
+"%{src_ip#%{next?, }<var%{item.inv? data-tooltip=\"ຈັບຄູ່ທີ່ຢູ່ IP ຍົກເວັ້ນ %{item.val}."
+"\"}>%{item.ival}</var>}}%{src_port?, ພອດ %{src_port#%{next?, }<var%{item."
+"inv? data-tooltip=\"ຈັບຄູ່ພອດຍົກເວັ້ນ %{item.val}.\"}>%{item.ival}</"
+"var>}}%{src_mac?, MAC %{src_mac#%{next?, }<var%{item.inv? data-tooltip=\"ຈັບຄູ່ "
+"MAC ຍົກເວັ້ນ %{item.val}%{item.hint.name? ຫຼື %{item.hint.name}}.\":%{item.hint."
+"name? data-tooltip=\"%{item.hint.name}\"}}>%{item.ival}</var>}}"
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:52
 msgid ""
 "From %{src}%{src_ip?, IP %{src_ip#%{next?, }<var%{item.inv? data-"
-"tooltip=\"Match IP addresses except %{item.val}.\"}>%{item.ival}</var>}}%"
-"{src_port?, port %{src_port#%{next?, }<var%{item.inv? data-tooltip=\"Match "
-"ports except %{item.val}.\"}>%{item.ival}</var>}}%{src_mac?, MAC %{src_mac#%"
-"{next?, }<var%{item.inv? data-tooltip=\"Match MACs except %{item.val}%"
-"{item.hint.name? a.k.a. %{item.hint.name}}.\":%{item.hint.name? data-"
-"tooltip=\"%{item.hint.name}\"}}>%{item.ival}</var>}}"
+"tooltip=\"Match IP addresses except %{item.val}.\"}>%{item.ival}</"
+"var>}}%{src_port?, port %{src_port#%{next?, }<var%{item.inv? data-"
+"tooltip=\"Match ports except %{item.val}.\"}>%{item.ival}</var>}}%{src_mac?, "
+"MAC %{src_mac#%{next?, }<var%{item.inv? data-tooltip=\"Match MACs except "
+"%{item.val}%{item.hint.name? a.k.a. %{item.hint.name}}.\":%{item.hint.name? "
+"data-tooltip=\"%{item.hint.name}\"}}>%{item.ival}</var>}}"
 msgstr ""
 "ຈາກ %{src}%{src_ip?, IP %{src_ip#%{next?, }<var%{item.inv? data-"
 "tooltip=\"ຈັບຄູ່ທີ່ຢູ່ IP ຍົກເວັ້ນ %{item.val}.\"}>%{item.ival}</var>}}%{src_port?, "
-"ພອດ %{src_port#%{next?, }<var%{item.inv? data-tooltip=\"ຈັບຄູ່ພອດຍົກເວັ້ນ %"
-"{item.val}.\"}>%{item.ival}</var>}}%{src_mac?, MAC %{src_mac#%{next?, }<var%"
-"{item.inv? data-tooltip=\"ຈັບຄູ່ MAC ຍົກເວັ້ນ %{item.val}%{item.hint.name? ຫຼື %"
-"{item.hint.name}}.\":%{item.hint.name? data-tooltip=\"%{item.hint.name}\"}}>%"
-"{item.ival}</var>}}"
+"ພອດ %{src_port#%{next?, }<var%{item.inv? data-tooltip=\"ຈັບຄູ່ພອດຍົກເວັ້ນ %{item."
+"val}.\"}>%{item.ival}</var>}}%{src_mac?, MAC %{src_mac#%{next?, }<var%{item."
+"inv? data-tooltip=\"ຈັບຄູ່ MAC ຍົກເວັ້ນ %{item.val}%{item.hint.name? ຫຼື %{item.hint."
+"name}}.\":%{item.hint.name? data-tooltip=\"%{item.hint.name}\"}}>%{item.ival}"
+"</var>}}"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:159
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:181
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:84
+msgid "Full Cone NAT"
+msgstr "Full Cone NAT"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:106
+msgid "Full Cone NAT6"
+msgstr "Full Cone NAT6"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:163
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:185
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:180
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:39
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:112
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:41
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:179
 #: applications/luci-app-firewall/root/usr/share/luci/menu.d/luci-app-firewall.json:17
 msgid "General Settings"
 msgstr "ການຕັ້ງຄ່າທົ່ວໄປ"
@@ -524,13 +562,17 @@ msgstr "ການຕັ້ງຄ່າທົ່ວໄປ"
 msgid "Grant access to firewall configuration"
 msgstr "ໃຫ້ສິດເຂົ້າເຖິງການຕັ້ງຄ່າໄຟວໍ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:83
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:150
 msgid "Hardware based offloading for routing with/without NAT."
 msgstr "ການ offloading ໂດຍຮາດແວສຳລັບການຈັດເສັ້ນທາງທີ່ມີ/ບໍ່ມີ NAT."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:83
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:150
 msgid "Hardware flow offloading"
 msgstr "ການ flow offloading ໂດຍຮາດແວ"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
+msgid "High throughput and low latency, good for long-distance links."
+msgstr "ປະລິມານສູງ ແລະ ຄວາມໜ່ວງຕ່ຳ, ດີສຳລັບການເຊື່ອມຕໍ່ໄລຍະໄກ."
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/ipsets.js:145
 msgid "IP (range)"
@@ -553,22 +595,22 @@ msgstr "IPs/ເຄືອຂ່າຍ/MACs"
 msgid "IPv4"
 msgstr "IPv4"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:166
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:233
 msgid "IPv4 Masquerading"
 msgstr "IPv4 Masquerading"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:189
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:193
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/ipsets.js:68
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:275
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:279
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:218
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:254
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:321
 msgid "IPv4 and IPv6"
 msgstr "IPv4 ແລະ IPv6"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:190
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:276
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:194
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:280
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:219
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:255
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:322
 msgid "IPv4 only"
 msgstr "IPv4 ເທົ່ານັ້ນ"
 
@@ -576,18 +618,22 @@ msgstr "IPv4 ເທົ່ານັ້ນ"
 msgid "IPv6"
 msgstr "IPv6"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:240
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:307
 msgid "IPv6 Masquerading"
 msgstr "IPv6 Masquerading"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:191
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:277
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:122
+msgid "IPv6 NAT"
+msgstr "IPv6 NAT"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:195
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:281
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:220
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:256
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:323
 msgid "IPv6 only"
 msgstr "IPv6 ເທົ່ານັ້ນ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:247
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:251
 msgid "Inbound device"
 msgstr "ອຸປະກອນຂາເຂົ້າ"
 
@@ -600,19 +646,19 @@ msgid ""
 "Incoming %{ipv6?%{ipv4?<var>IPv4</var> and <var>IPv6</var>:<var>IPv6</var>}:"
 "<var>IPv4</var>}%{proto?, protocol %{proto#%{next?, }%{item.types?<var "
 "class=\"cbi-tooltip-container\">%{item.name}<span class=\"cbi-tooltip\">ICMP "
-"with types %{item.types#%{next?, }<var>%{item}</var>}</span></var>:<var>%"
-"{item.name}</var>}}}%{mark?, mark <var%{mark.inv? data-tooltip=\"Match "
-"fwmarks except %{mark.num}%{mark.mask? with mask %{mark.mask}}.\":%"
-"{mark.mask? data-tooltip=\"Mask fwmark value with %{mark.mask} before "
-"compare.\"}}>%{mark.val}</var>}%{helper?, helper %{helper.inv?<var data-"
-"tooltip=\"Match any helper except &quot;%{helper.name}&quot;\">%{helper.val}"
-"</var>:<var data-tooltip=\"%{helper.name}\">%{helper.val}</var>}}"
+"with types %{item.types#%{next?, }<var>%{item}</var>}</span></var>:"
+"<var>%{item.name}</var>}}}%{mark?, mark <var%{mark.inv? data-tooltip=\"Match "
+"fwmarks except %{mark.num}%{mark.mask? with mask %{mark.mask}}.\":%{mark."
+"mask? data-tooltip=\"Mask fwmark value with %{mark.mask} before compare.\"}}"
+">%{mark.val}</var>}%{helper?, helper %{helper.inv?<var data-tooltip=\"Match "
+"any helper except &quot;%{helper.name}&quot;\">%{helper.val}</var>:<var data-"
+"tooltip=\"%{helper.name}\">%{helper.val}</var>}}"
 msgstr ""
 "ຂາເຂົ້າ %{ipv6?%{ipv4?<var>IPv4</var> ແລະ <var>IPv6</var>:<var>IPv6</var>}:"
 "<var>IPv4</var>}%{proto?, ໂປຣໂຕຄອນ %{proto#%{next?, }%{item.types?<var "
 "class=\"cbi-tooltip-container\">%{item.name}<span class=\"cbi-tooltip\">ICMP "
-"ທີ່ມີປະເພດ %{item.types#%{next?, }<var>%{item}</var>}</span></var>:<var>%"
-"{item.name}</var>}}}%{mark?, ເຄື່ອງໝາຍ <var%{mark.inv? data-"
+"ທີ່ມີປະເພດ %{item.types#%{next?, }<var>%{item}</var>}</span></var>:<var>%{item."
+"name}</var>}}}%{mark?, ເຄື່ອງໝາຍ <var%{mark.inv? data-"
 "tooltip=\"ຈັບຄູ່ເຄື່ອງໝາຍໄຟວໍຍົກເວັ້ນ %{mark.num}%{mark.mask? ດ້ວຍ mask %{mark.mask}}."
 "\":%{mark.mask? data-tooltip=\"Mask ຄ່າເຄື່ອງໝາຍໄຟວໍດ້ວຍ %{mark.mask} ກ່ອນປຽບທຽບ."
 "\"}}>%{mark.val}</var>}%{helper?, ຕົວຊ່ວຍ %{helper.inv?<var data-"
@@ -623,24 +669,24 @@ msgstr ""
 msgid "Initial Hash Size"
 msgstr "ຂະໜາດ Hash ເລີ່ມຕົ້ນ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:60
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:150
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:127
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:217
 msgid "Input"
 msgstr ""
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:290
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:294
 msgid "Internal IP address"
 msgstr "IP ພາຍໃນ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:295
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:299
 msgid "Internal port"
 msgstr "ພອດພາຍໃນ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:285
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:289
 msgid "Internal zone"
 msgstr "ໂຊນພາຍໃນ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:152
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:219
 msgid "Intra zone forward"
 msgstr "ການສົ່ງຕໍ່ພາຍໃນໂຊນ"
 
@@ -652,17 +698,13 @@ msgstr "ເຄື່ອງໝາຍ DSCP ບໍ່ຖືກຕ້ອງ"
 msgid "Invalid limit value"
 msgstr "ຄ່າຂີດຈຳກັດບໍ່ຖືກຕ້ອງ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/ipsets.js:47
-msgid "Invalid set name"
-msgstr ""
-
 #: applications/luci-app-firewall/htdocs/luci-static/resources/tools/firewall.js:382
 msgid "Limit burst"
 msgstr "ຂີດຈຳກັດ Burst"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:349
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:467
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:309
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:353
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:471
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:376
 msgid "Limit log messages"
 msgstr "ຈຳກັດຂໍ້ຄວາມບັນທຶກ"
 
@@ -670,18 +712,18 @@ msgstr "ຈຳກັດຂໍ້ຄວາມບັນທຶກ"
 msgid "Limit matching"
 msgstr "ຈຳກັດການຈັບຄູ່"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:79
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:96
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:83
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:100
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:74
 msgid ""
 "Limit matching to <var>%{limit.num}</var> packets per <var>%{limit.unit}</"
 "var>%{limit.burst? burst <var>%{limit.burst}</var>}"
 msgstr ""
-"ຈຳກັດການຈັບຄູ່ຢູ່ທີ່ <var>%{limit.num}</var> ແພັກເກັດຕໍ່ <var>%{limit.unit}</var>%"
-"{limit.burst? burst <var>%{limit.burst}</var>}"
+"ຈຳກັດການຈັບຄູ່ຢູ່ທີ່ <var>%{limit.num}</var> ແພັກເກັດຕໍ່ <var>%{limit.unit}</var>%{limit."
+"burst? burst <var>%{limit.burst}</var>}"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:174
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:248
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:241
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:315
 msgid "Limited masquerading enabled"
 msgstr "ເປີດໃຊ້ງານ masquerading ແບບຈຳກັດ"
 
@@ -689,17 +731,17 @@ msgstr "ເປີດໃຊ້ງານ masquerading ແບບຈຳກັດ"
 msgid "Limits traffic matching to the specified rate."
 msgstr "ຈຳກັດການຈັບຄູ່ການຈະລາຈອນຕາມອັດຕາທີ່ລະບຸ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:294
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:361
 msgid "Log matched packets on the selected tables to syslog."
 msgstr "ບັນທຶກແພັກເກັດທີ່ກົງກັນໃນຕາຕະລາງທີ່ເລືອກໄວ້ລົງໃນ syslog."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:346
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:464
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:350
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:468
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:339
 msgid "Log matched packets to syslog."
 msgstr "ບັນທຶກແພັກເກັດທີ່ກົງກັນລົງໃນ syslog."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:309
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:313
 msgid "Loopback source IP"
 msgstr "IP ຕົ້ນທາງ Loopback"
 
@@ -707,12 +749,12 @@ msgstr "IP ຕົ້ນທາງ Loopback"
 msgid "MASQUERADE - Automatically rewrite to outbound interface IP"
 msgstr "MASQUERADE - ຂຽນທັບອັດຕະໂນມັດເປັນ IP ຂອງອິນເຕີເຟດຂາອອກ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:179
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:246
 msgid "MSS clamping"
 msgstr "MSS clamping"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:211
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:208
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:215
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:212
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:192
 msgid "Match"
 msgstr "ຈັບຄູ່"
@@ -721,11 +763,11 @@ msgstr "ຈັບຄູ່"
 msgid "Match DSCP"
 msgstr "ຈັບຄູ່ DSCP"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:288
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:292
 msgid "Match ICMP type"
 msgstr "ຈັບຄູ່ປະເພດ ICMP"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:244
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:248
 msgid "Match device"
 msgstr "ຈັບຄູ່ອຸປະກອນ"
 
@@ -747,12 +789,12 @@ msgid ""
 "Match forwarded traffic originating from the given source port or port range."
 msgstr "ຈັບຄູ່ການຈະລາຈອນທີ່ສົ່ງຕໍ່ທີ່ມີຕົ້ນທາງຈາກພອດຕົ້ນທາງ ຫຼື ຊ່ວງພອດທີ່ກຳນົດ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:324
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:441
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:328
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:445
 msgid "Match helper"
 msgstr "ຈັບຄູ່ຕົວຊ່ວຍ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:278
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:282
 msgid ""
 "Match incoming traffic directed at the given destination port or port range "
 "on this host"
@@ -762,8 +804,8 @@ msgstr "ຈັບຄູ່ການຈະລາຈອນຂາເຂົ້າທ
 msgid "Match mark"
 msgstr "ຈັບຄູ່ເຄື່ອງໝາຍ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:324
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:441
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:328
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:445
 msgid "Match traffic using the specified connection tracking helper."
 msgstr "ຈັບຄູ່ການຈະລາຈອນໂດຍໃຊ້ຕົວຊ່ວຍການຕິດຕາມການເຊື່ອມຕໍ່ທີ່ລະບຸ."
 
@@ -795,12 +837,12 @@ msgstr ""
 "ຈຳນວນແພັກເກັດເລີ່ມຕົ້ນສູງສຸດທີ່ຈະຈັບຄູ່: "
 "ຈຳນວນນີ້ຈະຖືກເຕີມຄືນເທື່ອລະໜຶ່ງທຸກຄັ້ງທີ່ບໍ່ເຖິງຂີດຈຳກັດທີ່ລະບຸໄວ້ຂ້າງເທິງ, ສູງສຸດເຖິງຈຳນວນນີ້."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:484
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:488
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:355
 msgid "Monday"
 msgstr "ວັນຈັນ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:494
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:498
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:365
 msgid "Month Days"
 msgstr "ວັນໃນເດືອນ"
@@ -818,12 +860,11 @@ msgstr ""
 "ກົດລະບຽບ NAT ອະນຸຍາດໃຫ້ຄວບຄຸມ IP ຕົ້ນທາງທີ່ຈະໃຊ້ສຳລັບການຈະລາຈອນຂາອອກ ຫຼື "
 "ການຈະລາຈອນທີ່ສົ່ງຕໍ່ໄດ້ຢ່າງລະອຽດ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:181
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:185
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/ipsets.js:42
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/ipsets.js:52
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:204
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:208
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:188
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:128
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:195
 msgid "Name"
 msgstr "ຊື່"
 
@@ -831,33 +872,41 @@ msgstr "ຊື່"
 msgid "Netmask"
 msgstr "Netmask"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:81
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:86
+msgid "Nftables Fullcone nat"
+msgstr "Nftables Fullcone nat"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:86
+msgid "Nftables based fullcone nat scheme."
+msgstr "ຮູບແບບ fullcone NAT ທີ່ອີງໃສ່ Nftables."
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:148
 msgid "None"
 msgstr "ບໍ່ມີ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:75
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:142
 msgid "Not fully compatible with QoS/SQM."
 msgstr "ບໍ່ເຂົ້າກັນຢ່າງເຕັມທີ່ກັບ QoS/SQM."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:273
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:277
 msgid "Only match incoming traffic directed at the given IP address."
 msgstr "ຈັບຄູ່ສະເພາະການຈະລາຈອນຂາເຂົ້າທີ່ມຸ່ງໜ້າໄປຫາທີ່ຢູ່ IP ທີ່ກຳນົດ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:254
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:258
 msgid "Only match incoming traffic from these MACs."
 msgstr "ຈັບຄູ່ສະເພາະການຈະລາຈອນຂາເຂົ້າຈາກ MAC ເຫຼົ່ານີ້."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:259
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:263
 msgid "Only match incoming traffic from this IP or range."
 msgstr "ຈັບຄູ່ສະເພາະການຈະລາຈອນຂາເຂົ້າຈາກ IP ຫຼື ຊ່ວງ IP ນີ້."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:264
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:268
 msgid ""
 "Only match incoming traffic originating from the given source port or port "
 "range on the client host"
 msgstr "ຈັບຄູ່ສະເພາະການຈະລາຈອນຂາເຂົ້າທີ່ມີຕົ້ນທາງຈາກພອດຕົ້ນທາງ ຫຼື ຊ່ວງພອດທີ່ກຳນົດໃນໂຮສລູກຄ້າ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:248
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:252
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:329
 msgid "Outbound device"
 msgstr "ອຸປະກອນຂາອອກ"
@@ -866,8 +915,8 @@ msgstr "ອຸປະກອນຂາອອກ"
 msgid "Outbound zone"
 msgstr "ໂຊນຂາອອກ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:61
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:151
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:128
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:218
 msgid "Output"
 msgstr ""
 
@@ -888,13 +937,13 @@ msgstr ""
 ">ຄຳນຳໜ້າທິດທາງແມ່ນເປັນທາງເລືອກ.<br />*ໝາຍເຫດ: ປະເພດຂໍ້ມູນ <code>set</code> ບໍ່ຮອງຮັບໃນ "
 "fw4."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:356
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:474
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:360
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:478
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:344
 msgid "Passes additional arguments to iptables. Use with care!"
 msgstr "ສົ່ງອາກິວເມັນເພີ່ມເຕີມໄປຍັງ iptables. ໃຊ້ດ້ວຍຄວາມລະມັດລະວັງ!"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:319
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:386
 msgid ""
 "Passing raw iptables arguments to source and destination traffic "
 "classification rules allows to match packets based on other criteria than "
@@ -911,12 +960,12 @@ msgstr ""
 msgid "Path to file of CIDRs, subnets, host IPs, etc.<br />"
 msgstr "ເສັ້ນທາງໄປຍັງໄຟລ໌ຂອງ CIDRs, ຊັບເນັດ, IP ຂອງໂຮສ, ແລະ ອື່ນໆ.<br />"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:152
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:156
 #: applications/luci-app-firewall/root/usr/share/luci/menu.d/luci-app-firewall.json:26
 msgid "Port Forwards"
 msgstr "ການສົ່ງຕໍ່ພອດ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:150
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:154
 msgid ""
 "Port forwarding allows remote computers on the Internet to connect to a "
 "specific computer or service within the private LAN."
@@ -928,18 +977,18 @@ msgstr ""
 msgid "Port range"
 msgstr "ຊ່ວງພອດ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:235
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:284
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:239
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:288
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:241
 msgid "Protocol"
 msgstr "ໂປຣໂຕຄອນ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:296
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:300
 msgid ""
 "Redirect matched incoming traffic to the given port on the internal host"
 msgstr "ປ່ຽນທິດທາງການຈະລາຈອນຂາເຂົ້າທີ່ກົງກັນໄປຍັງພອດທີ່ກຳນົດໃນໂຮສພາຍໃນ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:291
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:295
 msgid "Redirect matched incoming traffic to the specified internal host"
 msgstr "ປ່ຽນທິດທາງການຈະລາຈອນຂາເຂົ້າທີ່ກົງກັນໄປຍັງໂຮສພາຍໃນທີ່ລະບຸ"
 
@@ -947,26 +996,26 @@ msgstr "ປ່ຽນທິດທາງການຈະລາຈອນຂາເຂ
 msgid "Refer To External Set"
 msgstr "ອ້າງອີງເຖິງຊຸດພາຍນອກ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:318
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:322
 msgid "Reflection zones"
 msgstr "ໂຊນສະທ້ອນ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:83
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:150
 msgid "Requires hardware NAT support."
 msgstr "ຕ້ອງການການຮອງຮັບຮາດແວ NAT."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:270
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:337
 msgid "Restrict Masquerading to given destination subnets"
 msgstr "ຈຳກັດ Masquerading ໃຫ້ສະເພາະຊັບເນັດປາຍທາງທີ່ກຳນົດ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:259
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:326
 msgid "Restrict Masquerading to given source subnets"
 msgstr "ຈຳກັດ Masquerading ໃຫ້ສະເພາະຊັບເນັດຕົ້ນທາງທີ່ກຳນົດ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:186
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:272
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:190
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:276
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:215
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:253
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:320
 msgid "Restrict to address family"
 msgstr "ຈຳກັດຕະກູນທີ່ຢູ່"
 
@@ -986,7 +1035,7 @@ msgstr "ຂຽນທັບການຈະລາຈອນທີ່ກົງກັ
 msgid "Rewrite port"
 msgstr "ຂຽນທັບພອດ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:74
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:141
 msgid "Routing/NAT Offloading"
 msgstr "ການ Offloading ຈັດເສັ້ນທາງ/NAT"
 
@@ -994,7 +1043,7 @@ msgstr "ການ Offloading ຈັດເສັ້ນທາງ/NAT"
 msgid "SNAT - Rewrite to specific source IP or port"
 msgstr "SNAT - ຂຽນທັບເປັນ IP ຕົ້ນທາງ ຫຼື ພອດສະເພາະ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:489
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:493
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:360
 msgid "Saturday"
 msgstr "ວັນເສົາ"
@@ -1011,67 +1060,67 @@ msgstr ""
 "ຕັ້ງຄ່າເຄື່ອງໝາຍທີ່ໃຫ້ໃນການເຊື່ອມຕໍ່ທີ່ສ້າງຂຶ້ນ. ຮູບແບບຄື value[/mask]. ຖ້າລະບຸ mask, "
 "ພຽງແຕ່ບິດເຫຼົ່ານັ້ນທີ່ຕັ້ງໃນ mask ຈະຖືກດັດແກ້."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:82
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:149
 msgid "Software based offloading for routing/NAT."
 msgstr "ການ offloading ໂດຍຊອບແວສຳລັບການຈັດເສັ້ນທາງ/NAT."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:82
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:149
 msgid "Software flow offloading"
 msgstr "ການ flow offloading ໂດຍຊອບແວ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:258
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:262
 msgid "Source IP address"
 msgstr "IP ຕົ້ນທາງ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:253
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:381
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:257
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:385
 msgid "Source MAC address"
 msgstr "MAC ຕົ້ນທາງ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:382
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:386
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:252
 msgid "Source address"
 msgstr "ທີ່ຢູ່ຕົ້ນທາງ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:263
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:384
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:267
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:388
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:260
 msgid "Source port"
 msgstr "ພອດຕົ້ນທາງ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:239
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:367
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:243
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:371
 msgid "Source zone"
 msgstr "ໂຊນຕົ້ນທາງ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:265
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:269
 msgid ""
 "Specifies whether to tie this traffic rule to a specific inbound or outbound "
 "network device."
 msgstr "ລະບຸວ່າຈະຜູກກົດລະບຽບການຈະລາຈອນນີ້ກັບອຸປະກອນເຄືອຂ່າຍຂາເຂົ້າ ຫຼື ຂາອອກສະເພາະ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:309
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:313
 msgid ""
 "Specifies whether to use the external or the internal IP address for "
 "reflected traffic."
 msgstr "ລະບຸວ່າຈະໃຊ້ທີ່ຢູ່ IP ພາຍນອກ ຫຼື ພາຍໃນສຳລັບການຈະລາຈອນທີ່ສະທ້ອນ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:513
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:517
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:384
 msgid "Start Date (yyyy-mm-dd)"
 msgstr "ວັນທີເລີ່ມຕົ້ນ (yyyy-mm-dd)"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:505
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:509
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:376
 msgid "Start Time (hh:mm:ss)"
 msgstr "ເວລາເລີ່ມຕົ້ນ (hh:mm:ss)"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:517
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:521
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:388
 msgid "Stop Date (yyyy-mm-dd)"
 msgstr "ວັນທີສິ້ນສຸດ (yyyy-mm-dd)"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:509
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:513
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:380
 msgid "Stop Time (hh:mm:ss)"
 msgstr "ເວລາສິ້ນສຸດ (hh:mm:ss)"
@@ -1080,10 +1129,14 @@ msgstr "ເວລາສິ້ນສຸດ (hh:mm:ss)"
 msgid "Storage Method"
 msgstr "ວິທີການຈັດເກັບ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:483
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:487
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:354
 msgid "Sunday"
 msgstr "ວັນອາທິດ"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:61
+msgid "TCP congestion control"
+msgstr "ການຄວບຄຸມຄວາມແອອັດ TCP"
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/tools/firewall.js:693
 msgid ""
@@ -1091,14 +1144,14 @@ msgid ""
 "properly."
 msgstr "ການຕັ້ງຄ່າໄຟວໍທີ່ມີຢູ່ຕ້ອງຖືກປ່ຽນແປງເພື່ອໃຫ້ LuCI ເຮັດວຽກໄດ້ຢ່າງຖືກຕ້ອງ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:37
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:39
 msgid ""
 "The firewall creates zones over your network interfaces to control network "
 "traffic flow."
 msgstr "ໄຟວໍສ້າງໂຊນຂຶ້ນເທື່ອອິນເຕີເຟດເຄືອຂ່າຍຂອງທ່ານເພື່ອຄວບຄຸມການໄຫຼຂອງການຈະລາຈອນໃນເຄືອຂ່າຍ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:225
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:350
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:292
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:417
 msgid ""
 "The options below control the forwarding policies between this zone (%s) and "
 "other zones. <em>Destination zones</em> cover forwarded traffic "
@@ -1113,7 +1166,7 @@ msgstr ""
 "ກົດລະບຽບການສົ່ງຕໍ່ເປັນແບບ <em>ທິດທາງດຽວ</em>, ເຊັ່ນ: ການສົ່ງຕໍ່ຈາກ lan ໄປຫາ wan <em>ບໍ່ໄດ້</"
 "em> ໝາຍຄວາມວ່າອະນຸຍາດໃຫ້ສົ່ງຕໍ່ຈາກ wan ໄປຫາ lan ເຊັ່ນກັນ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:124
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:191
 msgid ""
 "This section defines common properties of %q. The <em>input</em> and "
 "<em>output</em> options set the default policies for traffic entering and "
@@ -1126,22 +1179,22 @@ msgstr ""
 "em> ອະທິບາຍນະໂຍບາຍສຳລັບການຈະລາຈອນທີ່ສົ່ງຕໍ່ລະຫວ່າງເຄືອຂ່າຍຕ່າງໆພາຍໃນໂຊນ. "
 "<em>ເຄືອຂ່າຍທີ່ກ່ຽວຂ້ອງ</em> ລະບຸວ່າເຄືອຂ່າຍທີ່ມີຢູ່ໃດເປັນສະມາຊິກຂອງໂຊນນີ້."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:487
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:491
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:358
 msgid "Thursday"
 msgstr "ວັນພະຫັດ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:183
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:187
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:182
 msgid "Time Restrictions"
 msgstr "ການຈຳກັດເວລາ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:521
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:525
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:392
 msgid "Time in UTC"
 msgstr "ເວລາໃນ UTC"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:239
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:243
 msgid "Time restrictions are enabled for this rule"
 msgstr "ການຈຳກັດເວລາຖືກເປີດໃຊ້ສຳລັບກົດລະບຽບນີ້"
 
@@ -1149,55 +1202,56 @@ msgstr "ການຈຳກັດເວລາຖືກເປີດໃຊ້ສຳ
 msgid "Timeout"
 msgstr "ໝົດເວລາ (Timeout)"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:77
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:81
 msgid ""
 "To %{dest}%{dest_device?, interface <var>%{dest_device}</var>}%{dest_ip?, IP "
 "%{dest_ip#%{next?, }<var%{item.inv? data-tooltip=\"Match IP addresses except "
 "%{item.val}.\"}>%{item.ival}</var>}}%{dest_port?, port %{dest_port#%{next?, }"
-"<var%{item.inv? data-tooltip=\"Match ports except %{item.val}.\"}>%"
-"{item.ival}</var>}}"
+"<var%{item.inv? data-tooltip=\"Match ports except %{item.val}.\"}>%{item."
+"ival}</var>}}"
 msgstr ""
-"ຫາ %{dest}%{dest_device?, ອິນເຕີເຟດ <var>%{dest_device}</var>}%{dest_ip?, IP %"
-"{dest_ip#%{next?, }<var%{item.inv? data-tooltip=\"ຈັບຄູ່ທີ່ຢູ່ IP ຍົກເວັ້ນ %{item.val}."
-"\"}>%{item.ival}</var>}}%{dest_port?, ພອດ %{dest_port#%{next?, }<var%"
-"{item.inv? data-tooltip=\"ຈັບຄູ່ພອດຍົກເວັ້ນ %{item.val}.\"}>%{item.ival}</var>}}"
-
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:55
-msgid ""
-"To %{dest}%{dest_device?, via interface <var>%{dest_device}</var>}%"
-"{dest_ip?, IP %{dest_ip#%{next?, }<var%{item.inv? data-tooltip=\"Match IP "
-"addresses except %{item.val}.\"}>%{item.ival}</var>}}%{dest_port?, port %"
-"{dest_port#%{next?, }<var%{item.inv? data-tooltip=\"Match ports except %"
-"{item.val}.\"}>%{item.ival}</var>}}"
-msgstr ""
-"ຫາ %{dest}%{dest_device?, ຜ່ານອິນເຕີເຟດ <var>%{dest_device}</var>}%{dest_ip?, "
-"IP %{dest_ip#%{next?, }<var%{item.inv? data-tooltip=\"ຈັບຄູ່ທີ່ຢູ່ IP ຍົກເວັ້ນ %"
-"{item.val}.\"}>%{item.ival}</var>}}%{dest_port?, ພອດ %{dest_port#%{next?, }"
+"ຫາ %{dest}%{dest_device?, ອິນເຕີເຟດ <var>%{dest_device}</var>}%{dest_ip?, IP "
+"%{dest_ip#%{next?, }<var%{item.inv? data-tooltip=\"ຈັບຄູ່ທີ່ຢູ່ IP ຍົກເວັ້ນ %{item."
+"val}.\"}>%{item.ival}</var>}}%{dest_port?, ພອດ %{dest_port#%{next?, }"
 "<var%{item.inv? data-tooltip=\"ຈັບຄູ່ພອດຍົກເວັ້ນ %{item.val}.\"}>%{item.ival}</"
 "var>}}"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:61
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:55
+msgid ""
+"To %{dest}%{dest_device?, via interface <var>%{dest_device}</"
+"var>}%{dest_ip?, IP %{dest_ip#%{next?, }<var%{item.inv? data-tooltip=\"Match "
+"IP addresses except %{item.val}.\"}>%{item.ival}</var>}}%{dest_port?, port "
+"%{dest_port#%{next?, }<var%{item.inv? data-tooltip=\"Match ports except "
+"%{item.val}.\"}>%{item.ival}</var>}}"
+msgstr ""
+"ຫາ %{dest}%{dest_device?, ຜ່ານອິນເຕີເຟດ <var>%{dest_device}</var>}%{dest_ip?, "
+"IP %{dest_ip#%{next?, }<var%{item.inv? data-tooltip=\"ຈັບຄູ່ທີ່ຢູ່ IP ຍົກເວັ້ນ %{item."
+"val}.\"}>%{item.ival}</var>}}%{dest_port?, ພອດ %{dest_port#%{next?, }"
+"<var%{item.inv? data-tooltip=\"ຈັບຄູ່ພອດຍົກເວັ້ນ %{item.val}.\"}>%{item.ival}</"
+"var>}}"
+
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:65
 msgid ""
 "To %{dest}%{dest_ip?, IP %{dest_ip#%{next?, }<var%{item.inv? data-"
-"tooltip=\"Match IP addresses except %{item.val}.\"}>%{item.ival}</var>}}%"
-"{dest_port?, port %{dest_port#%{next?, }<var%{item.inv? data-tooltip=\"Match "
-"ports except %{item.val}.\"}>%{item.ival}</var>}}"
+"tooltip=\"Match IP addresses except %{item.val}.\"}>%{item.ival}</"
+"var>}}%{dest_port?, port %{dest_port#%{next?, }<var%{item.inv? data-"
+"tooltip=\"Match ports except %{item.val}.\"}>%{item.ival}</var>}}"
 msgstr ""
 "ຫາ %{dest}%{dest_ip?, IP %{dest_ip#%{next?, }<var%{item.inv? data-"
 "tooltip=\"ຈັບຄູ່ທີ່ຢູ່ IP ຍົກເວັ້ນ %{item.val}.\"}>%{item.ival}</var>}}%{dest_port?, "
-"ພອດ %{dest_port#%{next?, }<var%{item.inv? data-tooltip=\"ຈັບຄູ່ພອດຍົກເວັ້ນ %"
-"{item.val}.\"}>%{item.ival}</var>}}"
+"ພອດ %{dest_port#%{next?, }<var%{item.inv? data-tooltip=\"ຈັບຄູ່ພອດຍົກເວັ້ນ %{item."
+"val}.\"}>%{item.ival}</var>}}"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:434
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:438
 msgid "Tracking helper"
 msgstr "ຕົວຊ່ວຍຕິດຕາມ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:174
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:178
 #: applications/luci-app-firewall/root/usr/share/luci/menu.d/luci-app-firewall.json:35
 msgid "Traffic Rules"
 msgstr "ກົດລະບຽບການຈະລາຈອນ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:172
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:176
 msgid ""
 "Traffic rules define policies for packets travelling between different "
 "zones, for example to reject traffic between certain hosts or to open WAN "
@@ -1206,7 +1260,7 @@ msgstr ""
 "ກົດລະບຽບການຈະລາຈອນກຳນົດນະໂຍບາຍສຳລັບແພັກເກັດທີ່ເດີນທາງລະຫວ່າງໂຊນຕ່າງໆ, ເຊັ່ນ: "
 "ເພື່ອປະຕິເສດການຈະລາຈອນລະຫວ່າງໂຮສສະເພາະ ຫຼື ເພື່ອເປີດພອດ WAN ບົນເຣົາເຕີ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:485
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:489
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:356
 msgid "Tuesday"
 msgstr "ວັນອັງຄານ"
@@ -1223,8 +1277,8 @@ msgstr ""
 "ໜ່ວຍ: ວິນາທີ. ຄ່າເລີ່ມຕົ້ນ <code>0</code> ໝາຍຄວາມວ່າລາຍການຖືກເພີ່ມເຂົ້າໃນຊຸດຢ່າງຖາວອນ.<br /"
 ">ສູງສຸດ: 2147483 ວິນາທີ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:339
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:456
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:343
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:460
 msgid "Unknown or not installed conntrack helper \"%s\""
 msgstr "ຕົວຊ່ວຍ conntrack \"%s\" ບໍ່ຮູ້ຈັກ ຫຼື ບໍ່ໄດ້ຕິດຕັ້ງ"
 
@@ -1233,21 +1287,17 @@ msgstr "ຕົວຊ່ວຍ conntrack \"%s\" ບໍ່ຮູ້ຈັກ ຫ�
 msgid "Unnamed NAT"
 msgstr "NAT ທີ່ບໍ່ມີຊື່"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:167
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:182
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:171
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:186
 msgid "Unnamed forward"
 msgstr "ການສົ່ງຕໍ່ທີ່ບໍ່ມີຊື່"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:190
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:205
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:194
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:209
 msgid "Unnamed rule"
 msgstr "ກົດລະບຽບທີ່ບໍ່ມີຊື່"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/ipsets.js:57
-msgid "Unnamed set"
-msgstr ""
-
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:129
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:196
 msgid "Unnamed zone"
 msgstr "ໂຊນທີ່ບໍ່ມີຊື່"
 
@@ -1264,28 +1314,28 @@ msgstr ""
 "ເມື່ອກົດ \"ສືບຕໍ່\", ພາກສ່ວນ \"redirect\" ທີ່ມີເປົ້າໝາຍ \"SNAT\" ຈະຖືກປ່ຽນເປັນພາກສ່ວນ "
 "\"nat\" ແລະ ໄຟວໍຈະຖືກຣີສະຕາດເພື່ອໃຊ້ການຕັ້ງຄ່າທີ່ອັບເດດແລ້ວ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:313
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:317
 msgid "Use external IP address"
 msgstr "ໃຊ້ທີ່ຢູ່ IP ພາຍນອກ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:312
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:316
 msgid "Use internal IP address"
 msgstr "ໃຊ້ທີ່ຢູ່ IP ພາຍໃນ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:245
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:373
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:249
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:377
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:320
 msgid "Use ipset"
 msgstr "ໃຊ້ ipset"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:229
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:296
 msgid ""
 "Use this option to classify zone traffic by raw, non-<em>uci</em> managed "
 "network devices."
 msgstr ""
 "ໃຊ້ຕົວເລືອກນີ້ເພື່ອຈັດໝວດໝູ່ການຈະລາຈອນຂອງໂຊນໂດຍອຸປະກອນເຄືອຂ່າຍດິບທີ່ບໍ່ໄດ້ຈັດການໂດຍ <em>uci</em>."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:234
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:301
 msgid ""
 "Use this option to classify zone traffic by source or destination subnet "
 "instead of networks or devices."
@@ -1297,17 +1347,17 @@ msgstr ""
 msgid "Valid firewall mark required"
 msgstr "ຕ້ອງການເຄື່ອງໝາຍໄຟວໍທີ່ຖືກຕ້ອງ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:486
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:490
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:357
 msgid "Wednesday"
 msgstr "ວັນພຸດ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:478
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:482
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:349
 msgid "Week Days"
 msgstr "ວັນໃນອາທິດ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:415
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:419
 msgid "XOR firewall mark"
 msgstr "XOR ເຄື່ອງໝາຍໄຟວໍ"
 
@@ -1323,63 +1373,63 @@ msgstr "ອຸປະກອນຂອງທ່ານບໍ່ໄດ້ໃຊ້ fi
 msgid "Your device runs firewall4."
 msgstr "ອຸປະກອນຂອງທ່ານໃຊ້ firewall4."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:142
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:209
 msgid "Zone ⇒ Forwards"
 msgstr "ໂຊນ ⇒ ການສົ່ງຕໍ່"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:99
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:166
 msgid "Zones"
 msgstr "ໂຊນ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:318
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:322
 msgid ""
 "Zones from which reflection rules shall be created. If unset, only the "
 "destination zone is used."
 msgstr "ໂຊນທີ່ຈະສ້າງກົດລະບຽບການສະທ້ອນ. ຖ້າບໍ່ໄດ້ຕັ້ງ, ຈະໃຊ້ພຽງໂຊນປາຍທາງເທົ່ານັ້ນ."
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:410
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:68
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:158
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:414
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:135
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:225
 msgid "accept"
 msgstr "ຍອມຮັບ"
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/tools/firewall.js:267
 #: applications/luci-app-firewall/htdocs/luci-static/resources/tools/firewall.js:462
 #: applications/luci-app-firewall/htdocs/luci-static/resources/tools/firewall.js:485
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:268
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:299
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:326
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:387
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:402
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:436
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:443
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:272
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:303
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:330
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:391
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:406
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:440
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:447
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:265
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:281
 msgid "any"
 msgstr "ໃດກໍໄດ້"
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:53
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:86
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:90
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:65
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:78
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:82
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:46
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:56
 msgid "any zone"
 msgstr "ໂຊນໃດກໍໄດ້"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:293
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:297
 msgid "any/all"
 msgstr "ໃດກໍໄດ້/ທັງໝົດ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:414
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:418
 msgid "apply firewall mark"
 msgstr "ນຳໃຊ້ເຄື່ອງໝາຍໄຟວໍ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:413
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:417
 msgid "assign conntrack helper"
 msgstr "ກຳນົດຕົວຊ່ວຍ conntrack"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:192
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:196
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:221
 msgid "automatic"
 msgstr "ອັດຕະໂນມັດ"
@@ -1392,8 +1442,8 @@ msgstr "bitmap"
 msgid "bitmap is ipv4 only"
 msgstr "bitmap ໃຊ້ໄດ້ສະເພາະກັບ IPv4 ເທົ່ານັ້ນ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:72
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:89
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:76
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:93
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:67
 msgid "day"
 msgstr "ມື້"
@@ -1422,13 +1472,13 @@ msgstr "dest_set: ipset ປາຍທາງ*"
 msgid "do not rewrite"
 msgstr "ບໍ່ຕ້ອງຂຽນທັບ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:412
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:416
 msgid "don't track"
 msgstr "ບໍ່ຕ້ອງຕິດຕາມ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:409
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:67
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:157
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:413
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:134
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:224
 msgid "drop"
 msgstr "ຖິ້ມ (Drop)"
 
@@ -1450,8 +1500,8 @@ msgstr "ຈາກພອດ-ເຖິງພອດ"
 msgid "hash"
 msgstr "hash"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:72
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:89
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:76
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:93
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:67
 msgid "hour"
 msgstr "ຊົ່ວໂມງ"
@@ -1480,8 +1530,8 @@ msgstr "mac: ທີ່ຢູ່ MAC"
 msgid "macaddr|ip[/cidr]<br />"
 msgstr "macaddr|ip[/cidr]<br />"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:72
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:89
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:76
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:93
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:67
 msgid "minute"
 msgstr "ນາທີ"
@@ -1494,14 +1544,14 @@ msgstr "net: (ຊັບ)ເນັດ"
 msgid "port: Port"
 msgstr "port: ພອດ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:411
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:66
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:156
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:415
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:133
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:223
 msgid "reject"
 msgstr "ປະຕິເສດ (Reject)"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:72
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:89
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:76
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:93
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:67
 msgid "second"
 msgstr "ວິນາທີ"
@@ -1531,17 +1581,17 @@ msgid "src_port: Source Port"
 msgstr "src_port: ພອດຕົ້ນທາງ"
 
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:53
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:62
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:86
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:66
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js:90
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:65
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:78
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:82
 #: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/snats.js:56
 msgid "this device"
 msgstr "ອຸປະກອນນີ້"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:123
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:224
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:349
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:190
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:291
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/zones.js:416
 msgid "this new zone"
 msgstr "ໂຊນໃໝ່ນີ້"
 
@@ -1549,7 +1599,7 @@ msgstr "ໂຊນໃໝ່ນີ້"
 msgid "unlimited"
 msgstr "ບໍ່ຈຳກັດ"
 
-#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:246
+#: applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js:250
 msgid "unspecified"
 msgstr "ບໍ່ໄດ້ລະບຸ"
 
@@ -1561,3 +1611,12 @@ msgstr "ສູງສຸດ 65536 ລາຍການ."
 #: applications/luci-app-firewall/htdocs/luci-static/resources/tools/firewall.js:338
 msgid "valid firewall mark"
 msgstr "ເຄື່ອງໝາຍໄຟວໍທີ່ຖືກຕ້ອງ"
+
+#~ msgid ""
+#~ "Custom rules allow you to execute arbitrary iptables commands which are "
+#~ "not otherwise covered by the firewall framework. The commands are "
+#~ "executed after each firewall restart, right after the default ruleset has "
+#~ "been loaded."
+#~ msgstr ""
+#~ "ກົດລະບຽບທີ່ກຳນົດເອງອະນຸຍາດໃຫ້ທ່ານປະຕິບັດຄຳສັ່ງ iptables ໃດໆທີ່ບໍ່ໄດ້ກວມເອົາໂດຍໂຄງຮ່າງໄຟວໍ. "
+#~ "ຄຳສັ່ງເຫຼົ່ານີ້ຈະຖືກປະຕິບັດຫຼັງຈາກການຣີສະຕາດໄຟວໍແຕ່ລະຄັ້ງ, ທັນທີຫຼັງຈາກຊຸດກົດລະບຽບເລີ່ມຕົ້ນຖືກໂຫຼດ."

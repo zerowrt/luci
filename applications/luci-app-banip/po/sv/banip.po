@@ -950,10 +950,6 @@ msgstr "Bearbetningslogg"
 msgid "Profile used by 'msmtp' for banIP notification E-Mails."
 msgstr "Profil som används av ”msmtp” för e-postaviseringar från banIP."
 
-#: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "Protokoll/URL format stöds inte"
-
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:1061
 msgid "RIPE - serving Europe, Middle East and Central Asia"
 msgstr "RIPE – betjänar Europa, Mellanöstern och Centralasien"
@@ -1562,3 +1558,6 @@ msgstr "UDP-flod"
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:863
 msgid "warn"
 msgstr "varning"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "Protokoll/URL format stöds inte"

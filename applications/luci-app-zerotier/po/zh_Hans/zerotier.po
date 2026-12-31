@@ -118,15 +118,15 @@ msgstr "全局配置"
 msgid "Grant access to ZeroTier configuration"
 msgstr "授予访问 ZeroTier 配置的权限"
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:91
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:103
 msgid "IPv4 Address"
 msgstr "IPv4 地址"
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:95
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:107
 msgid "IPv6 Address"
 msgstr "IPv6 地址"
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:83
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:95
 msgid "Interface Name"
 msgstr "接口名称"
 
@@ -147,11 +147,11 @@ msgstr "监听端口"
 msgid "Local config path"
 msgstr "本地配置路径"
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:87
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:99
 msgid "MAC Address"
 msgstr "MAC 地址"
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:99
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:111
 msgid "MTU"
 msgstr "MTU"
 
@@ -171,7 +171,7 @@ msgstr "未运行"
 msgid "Network ID"
 msgstr "网络 ID"
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:81
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:93
 msgid "Network Interface Information"
 msgstr "网络接口信息"
 
@@ -179,7 +179,7 @@ msgstr "网络接口信息"
 msgid "Network configuration"
 msgstr "网络配置"
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:77
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:86
 msgid "No interface online."
 msgstr "没有在线的接口。"
 
@@ -205,26 +205,18 @@ msgstr "持久配置目录（用于保留其他配置，例如 controller 或 mo
 msgid "RUNNING"
 msgstr "运行中"
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:103
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:115
 msgid "Total Download"
 msgstr "总下载"
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:107
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:119
 msgid "Total Upload"
 msgstr "总上传"
-
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:30
-msgid "Unable to get interface %s info: %s."
-msgstr "无法获取接口 %s 的信息：%s。"
-
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:15
-msgid "Unable to get interface info: %s."
-msgstr "无法获取接口信息：%s。"
 
 #: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/config.js:35
 #: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/config.js:37
 #: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/config.js:46
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:73
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:127
 #: applications/luci-app-zerotier/root/usr/share/luci/menu.d/luci-app-zerotier.json:3
 msgid "ZeroTier"
 msgstr "ZeroTier"
@@ -234,6 +226,12 @@ msgid "ZeroTier Central"
 msgstr "ZeroTier 管理中心"
 
 #: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/config.js:47
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:74
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:128
 msgid "ZeroTier is an open source, cross-platform and easy to use virtual LAN."
 msgstr "ZeroTier 是一个开源、跨平台且易于使用的虚拟局域网 VPN。"
+
+#~ msgid "Unable to get interface %s info: %s."
+#~ msgstr "无法获取接口 %s 的信息：%s。"
+
+#~ msgid "Unable to get interface info: %s."
+#~ msgstr "无法获取接口信息：%s。"

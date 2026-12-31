@@ -941,10 +941,6 @@ msgstr "處理紀錄"
 msgid "Profile used by 'msmtp' for banIP notification E-Mails."
 msgstr "「msmtp」所用的 banIP 電子郵件通知設定。"
 
-#: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "協定 / URL 格式不受支援"
-
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:1061
 msgid "RIPE - serving Europe, Middle East and Central Asia"
 msgstr "RIPE - 為歐洲、中東和中亞提供服務"
@@ -1531,3 +1527,6 @@ msgstr ""
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:863
 msgid "warn"
 msgstr "警告"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "協定 / URL 格式不受支援"

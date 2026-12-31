@@ -251,7 +251,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:533
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:765
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:813
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:863
 msgid "Changes on this tab needs an adblock service restart to take effect."
 msgstr ""
 "Kad pakeitimai šiame skirtuke įsigaliotų, reikia paleisti reklaminio/"
@@ -505,14 +504,6 @@ msgstr "Įjungti/Įgalinti („SafeSearch“) saugiąją paiešką"
 msgid "Enable Unfiltered DNS Routing"
 msgstr "Įjungti/Įgalinti nefiltruotą „DNS“ kelvadą"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid ""
-"Enable a GeoIP map that shows the geographical location of the blocked "
-"domains."
-msgstr ""
-"Įjungti/Įgalinti „GeoIP“ žemėlapį, kuriame rodoma blokuojamų domenų-sričių "
-"geografinę vietą."
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:417
 msgid "Enable the adblock service."
 msgstr "Įjungti „adblock“ tarnybą."
@@ -726,10 +717,6 @@ msgstr ""
 msgid "General Settings"
 msgstr "Bendri nustatymai"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid "GeoIP Map"
-msgstr "„GeoIP“ žemėlapis"
-
 #: applications/luci-app-adblock/root/usr/share/rpcd/acl.d/luci-app-adblock.json:3
 msgid "Grant access to LuCI app adblock"
 msgstr "Duoti prieigą prie „LuCI app adblock“"
@@ -786,10 +773,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:231
 msgid "Invalid characters"
 msgstr "Negalimos rašmenys"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:848
-msgid "Invalid characters in the tcpdump filter expression!"
-msgstr ""
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:43
 msgid "Invalid feed entry: %s"
@@ -992,10 +975,6 @@ msgstr ""
 "„msmtp“ naudojamas profilis, skirtas reklaminio/skelbimų turinio "
 "blokatoriaus pranešimo el. paštams."
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "Protokolo/„URL“ – Saito formatas nepalaikomas"
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:711
 msgid "QRCode for Remote Access"
 msgstr "„QRCode“, nuotolinei prieigai"
@@ -1071,16 +1050,6 @@ msgstr "Pranešti duomenų dalies skaičių, naudojamos „tcpdump“."
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:828
 msgid "Report chunk size used by tcpdump in MByte."
 msgstr "Pranešti duomenų dalies dydį, naudojamos „tcpdump“ megabaitais."
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve IPs"
-msgstr "Išspręsti IP (dgs.)"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
-msgstr ""
-"Išspręsti pranešamus IP adresus naudojant atvirkštines „DNS“ („PTR“) "
-"paieškas."
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:138
 msgid "Result"
@@ -1485,3 +1454,24 @@ msgstr "„smartdns“"
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:769
 msgid "unbound"
 msgstr "nesaistomas"
+
+#~ msgid ""
+#~ "Enable a GeoIP map that shows the geographical location of the blocked "
+#~ "domains."
+#~ msgstr ""
+#~ "Įjungti/Įgalinti „GeoIP“ žemėlapį, kuriame rodoma blokuojamų domenų-"
+#~ "sričių geografinę vietą."
+
+#~ msgid "GeoIP Map"
+#~ msgstr "„GeoIP“ žemėlapis"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "Protokolo/„URL“ – Saito formatas nepalaikomas"
+
+#~ msgid "Resolve IPs"
+#~ msgstr "Išspręsti IP (dgs.)"
+
+#~ msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
+#~ msgstr ""
+#~ "Išspręsti pranešamus IP adresus naudojant atvirkštines „DNS“ („PTR“) "
+#~ "paieškas."

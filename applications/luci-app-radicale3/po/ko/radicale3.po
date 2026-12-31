@@ -217,9 +217,8 @@ msgstr "MD5-APR1"
 #: applications/luci-app-radicale3/htdocs/luci-static/resources/view/radicale3.js:164
 #: applications/luci-app-radicale3/htdocs/luci-static/resources/view/radicale3.js:371
 #: applications/luci-app-radicale3/htdocs/luci-static/resources/view/radicale3.js:451
-#, fuzzy
 msgid "Main"
-msgstr "메인"
+msgstr "기본"
 
 #: applications/luci-app-radicale3/htdocs/luci-static/resources/view/radicale3.js:470
 msgid "Mask Passwords"

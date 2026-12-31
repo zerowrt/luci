@@ -243,7 +243,6 @@ msgstr "이 탭의 변경 사항을 적용하려면 Adblock 서비스를 다시 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:533
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:765
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:813
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:863
 msgid "Changes on this tab needs an adblock service restart to take effect."
 msgstr "이 탭의 변경 사항을 적용하려면 Adblock 서비스를 재시작해야 합니다."
 
@@ -491,12 +490,6 @@ msgstr "세이프서치 활성화"
 msgid "Enable Unfiltered DNS Routing"
 msgstr "필터링 없는 DNS 라우팅 활성화"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid ""
-"Enable a GeoIP map that shows the geographical location of the blocked "
-"domains."
-msgstr "차단된 도메인의 지리적 위치를 보여주는 GeoIP 지도를 활성화합니다."
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:417
 msgid "Enable the adblock service."
 msgstr "Adblock 서비스를 활성화합니다."
@@ -691,10 +684,6 @@ msgstr ""
 msgid "General Settings"
 msgstr "일반 설정"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid "GeoIP Map"
-msgstr "GeoIP 지도"
-
 #: applications/luci-app-adblock/root/usr/share/rpcd/acl.d/luci-app-adblock.json:3
 msgid "Grant access to LuCI app adblock"
 msgstr "LuCI 앱 adblock에 접근 권한 부여"
@@ -751,10 +740,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:231
 msgid "Invalid characters"
 msgstr "허용되지 않는 문자"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:848
-msgid "Invalid characters in the tcpdump filter expression!"
-msgstr "tcpdump 필터 표현식에 잘못된 문자!"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:43
 msgid "Invalid feed entry: %s"
@@ -946,10 +931,6 @@ msgstr ""
 msgid "Profile used by 'msmtp' for adblock notification E-Mails."
 msgstr "'msmtp'에서 Adblock 알림 이메일에 사용할 프로필입니다."
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "지원되지 않는 프로토콜 또는 URL 형식"
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:711
 msgid "QRCode for Remote Access"
 msgstr "원격 접속용 QR 코드"
@@ -1023,16 +1004,6 @@ msgstr "tcpdump에서 사용할 보고서 청크 개수입니다."
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:828
 msgid "Report chunk size used by tcpdump in MByte."
 msgstr "tcpdump에서 사용할 보고서 청크 크기를 메가바이트 단위로 설정합니다."
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve IPs"
-msgstr "IP 주소 확인"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
-msgstr ""
-"역방향 DNS (PTR) 조회를 사용하여 보고서의 IP 주소를 도메인 이름으로 변환합니"
-"다."
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:138
 msgid "Result"
@@ -1406,3 +1377,25 @@ msgstr "SmartDNS"
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:769
 msgid "unbound"
 msgstr "Unbound"
+
+#~ msgid ""
+#~ "Enable a GeoIP map that shows the geographical location of the blocked "
+#~ "domains."
+#~ msgstr "차단된 도메인의 지리적 위치를 보여주는 GeoIP 지도를 활성화합니다."
+
+#~ msgid "GeoIP Map"
+#~ msgstr "GeoIP 지도"
+
+#~ msgid "Invalid characters in the tcpdump filter expression!"
+#~ msgstr "tcpdump 필터 표현식에 잘못된 문자!"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "지원되지 않는 프로토콜 또는 URL 형식"
+
+#~ msgid "Resolve IPs"
+#~ msgstr "IP 주소 확인"
+
+#~ msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
+#~ msgstr ""
+#~ "역방향 DNS (PTR) 조회를 사용하여 보고서의 IP 주소를 도메인 이름으로 변환합"
+#~ "니다."

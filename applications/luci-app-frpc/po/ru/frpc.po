@@ -12,35 +12,35 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.9.1.dev0\n"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:214
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:212
 msgid "Add new proxy..."
 msgstr "Добавить новый прокси..."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:16
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:14
 msgid "Additional configs"
 msgstr "Дополнительные конфигурации"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:40
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:38
 msgid "Additional settings"
 msgstr "Дополнительные настройки"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:28
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:26
 msgid "Admin address"
 msgstr "Адрес администратора"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:31
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:29
 msgid "Admin password"
 msgstr "Пароль администратора"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:29
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:27
 msgid "Admin port"
 msgstr "Порт администратора"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:30
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:28
 msgid "Admin user"
 msgstr "Пользователь администратора"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:28
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:26
 msgid ""
 "AdminAddr specifies the address that the admin server binds to.<br />By "
 "default, this value is \"0.0.0.0\"."
@@ -48,7 +48,7 @@ msgstr ""
 "AdminAddr указывает адрес, к которому привязывается сервер администратора."
 "<br />По умолчанию это значение равно \"0.0.0.0\"."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:29
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:27
 msgid ""
 "AdminPort specifies the port for the admin server to listen on. If this "
 "value is 0, the admin server will not be started.<br />By default, this "
@@ -58,7 +58,7 @@ msgstr ""
 "администратора. Если это значение равно 0, сервер администратора не будет "
 "запущен.<br />По умолчанию это значение равно 0."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:31
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:29
 msgid ""
 "AdminPwd specifies the password that the admin server will use for login."
 "<br />By default, this value is \"admin\"."
@@ -66,7 +66,7 @@ msgstr ""
 "AdminPwd указывает пароль, который сервер администраторов будет использовать "
 "для входа в систему.<br />По умолчанию это значение равно \"admin\"."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:30
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:28
 msgid ""
 "AdminUser specifies the username that the admin server will use for login."
 "<br />By default, this value is \"admin\"."
@@ -75,11 +75,11 @@ msgstr ""
 "использовать для входа в систему.<br />По умолчанию это значение равно "
 "\"admin\"."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:32
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:30
 msgid "Assets dir"
 msgstr "Каталог ресурсов"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:32
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:30
 msgid ""
 "AssetsDir specifies the local directory that the admin server will load "
 "resources from. If this value is \"\", assets will be loaded from the "
@@ -90,39 +90,39 @@ msgstr ""
 "загружаться из исполняемого файла fprc с помощью statik (библиотека на Go "
 "для встраивания ресурсов).<br />По умолчанию это значение равно \"\"."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:72
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:70
 msgid "Bind addr"
 msgstr "Адрес сервера"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:73
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:71
 msgid "Bind port"
 msgstr "Порт сервера"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:190
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:188
 msgid "Collecting data ..."
 msgstr "Сбор данных ..."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:198
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:196
 msgid "Common Settings"
 msgstr "Общие настройки"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:47
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:45
 msgid "Compression"
 msgstr "Компрессия"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:16
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:14
 msgid "Config files include in temporary config file"
 msgstr "Конфигурационные настройки записаны во временный конфигурационный файл"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:57
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:55
 msgid "Custom domains"
 msgstr "Пользовательские домены"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:26
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:24
 msgid "Disable log color"
 msgstr "Отключить цвета в журнале"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:26
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:24
 msgid ""
 "DisableLogColor disables log colors when LogWay == \"console\" when set to "
 "true."
@@ -130,19 +130,19 @@ msgstr ""
 "DisableLogColor отключает цвета журнала, когда LogWay == \"console\", если "
 "установлено значение true."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:46
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:44
 msgid "Encryption"
 msgstr "Шифрование"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:15
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:13
 msgid "Environment variable"
 msgstr "Переменные окружения"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:35
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:33
 msgid "Exit when login fail"
 msgstr "Выход при неудачном входе в систему"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:218
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:216
 msgid "General Settings"
 msgstr "Основные настройки"
 
@@ -150,25 +150,25 @@ msgstr "Основные настройки"
 msgid "Grant access to LuCI app frpc"
 msgstr "Предоставить доступ к LuCI-приложению frpc"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:219
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:217
 msgid "HTTP Settings"
 msgstr "Настройки HTTP"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:64
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:80
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:62
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:78
 msgid "HTTP password"
 msgstr "Пароль HTTP"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:22
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:20
 msgid "HTTP proxy"
 msgstr "HTTP-прокси"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:63
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:79
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:61
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:77
 msgid "HTTP user"
 msgstr "Пользователь HTTP"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:38
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:36
 msgid ""
 "HeartBeatInterval specifies at what interval heartbeats are sent to the "
 "server, in seconds. It is not recommended to change this value.<br />By "
@@ -178,7 +178,7 @@ msgstr ""
 "отправляется на сервер. Не рекомендуется изменять это значение.<br />По "
 "умолчанию это значение равно 30."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:39
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:37
 msgid ""
 "HeartBeatTimeout specifies the maximum allowed heartbeat response delay "
 "before the connection is terminated, in seconds. It is not recommended to "
@@ -188,19 +188,19 @@ msgstr ""
 "разрыва соединения (в секундах). Не рекомендуется изменять это значение.<br /"
 ">По умолчанию: 90 секунд."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:38
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:36
 msgid "Heartbeat interval"
 msgstr "Heartbeat интервал"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:39
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:37
 msgid "Heartbeat timeout"
 msgstr "Heartbeat тайм-аут"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:65
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:63
 msgid "Host header rewrite"
 msgstr "Перезапись заголовка хоста"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:22
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:20
 msgid ""
 "HttpProxy specifies a proxy address to connect to the server through. If "
 "this value is \"\", the server will be connected to directly.<br />By "
@@ -210,53 +210,45 @@ msgstr ""
 "значение равно \"\", сервер будет подключён напрямую.<br />По умолчанию это "
 "значение считывается из переменной окружения \"http_proxy\"."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:53
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:51
 msgid "If remote_port is 0, frps will assign a random port for you"
 msgstr "Если remote_port равен 0, frps выберет для вас случайный порт"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:48
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:224
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:46
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:222
 msgid "Local IP"
 msgstr "Локальный IP"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:49
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:225
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:47
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:223
 msgid "Local port"
 msgstr "Локальный порт"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:48
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:46
 msgid "LocalIp specifies the IP address or host name to proxy to."
 msgstr "LocalIp указывает IP-адрес или имя хоста для проксирования."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:49
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:47
 msgid "LocalPort specifies the port to proxy to."
 msgstr "LocalPort указывает порт для проксирования."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:62
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:60
 msgid "Locations"
 msgstr "Локации"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:23
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:21
 msgid "Log file"
 msgstr "Файл журнала"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:24
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:22
 msgid "Log level"
 msgstr "Уровень журналирования"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:25
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:23
 msgid "Log max days"
 msgstr "Хранить журнал (дней)"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:11
-msgid "Log stderr"
-msgstr "Сохранять вывод stderr"
-
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:10
-msgid "Log stdout"
-msgstr "Сохранять вывод stdout"
-
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:23
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:21
 msgid ""
 "LogFile specifies a file where logs will be written to. This value will only "
 "be used if LogWay is set appropriately.<br />By default, this value is "
@@ -266,7 +258,7 @@ msgstr ""
 "будет использоваться только в том случае, если LogWay установлен "
 "соответствующим образом.<br />По умолчанию это значение равно \"console\"."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:24
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:22
 msgid ""
 "LogLevel specifies the minimum log level. Valid values are \"trace\", "
 "\"debug\", \"info\", \"warn\", and \"error\".<br />By default, this value is "
@@ -276,7 +268,7 @@ msgstr ""
 "\"debug\", \"info\", \"warn\" и \"error\".<br />По умолчанию это значение "
 "равно \"info\"."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:25
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:23
 msgid ""
 "LogMaxDays specifies the maximum number of days to store log information "
 "before deletion. This is only used if LogWay == \"file\".<br />By default, "
@@ -286,7 +278,7 @@ msgstr ""
 "журнала перед удалением. Это значение используется, только если LogWay == "
 "\"file\".<br />По умолчанию это значение равно 0."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:35
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:33
 msgid ""
 "LoginFailExit controls whether or not the client should exit after a failed "
 "login attempt. If false, the client will retry until a login attempt "
@@ -297,27 +289,27 @@ msgstr ""
 "повторять попытки до тех пор, пока попытка входа не увенчается успехом.<br /"
 ">По умолчанию это значение равно true."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:165
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:163
 msgid "NOT RUNNING"
 msgstr "НЕ ЗАПУЩЕНО"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:15
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:13
 msgid "OS environments pass to frp for config file template, see %s."
 msgstr "Переменные окружения ОС для шаблона конфигурации frp, см. %s."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:78
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:76
 msgid "Plugin"
 msgstr "Плагин"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:220
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:218
 msgid "Plugin Settings"
 msgstr "Настройки плагина"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:36
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:34
 msgid "Protocol"
 msgstr "Протокол"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:36
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:34
 msgid ""
 "Protocol specifies the protocol to use when interacting with the server. "
 "Valid values are \"tcp\", \"kcp\", \"quic\" and \"websocket\".<br />By "
@@ -326,21 +318,21 @@ msgstr ""
 "Указывает протокол для взаимодействия с сервером. Допустимые значения: "
 "\"tcp\", \"kcp\", \"quic\" и \"websocket\".<br />По умолчанию: \"tcp\"."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:210
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:208
 msgid "Proxy Settings"
 msgstr "Настройки прокси"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:44
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:222
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:42
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:220
 msgid "Proxy name"
 msgstr "Имя прокси"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:45
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:223
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:43
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:221
 msgid "Proxy type"
 msgstr "Тип прокси"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:45
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:43
 msgid ""
 "ProxyType specifies the type of this proxy. Valid values include \"tcp\", "
 "\"udp\", \"http\", \"https\", \"stcp\" and \"xtcp\".<br />By default, this "
@@ -349,52 +341,52 @@ msgstr ""
 "Указывает тип прокси. Допустимые значения: \"tcp\", \"udp\", \"http\", "
 "\"https\", \"stcp\" и \"xtcp\".<br />По умолчанию: \"tcp\"."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:163
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:161
 msgid "RUNNING"
 msgstr "ЗАПУЩЕНО"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:53
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:226
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:51
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:224
 msgid "Remote port"
 msgstr "Удалённый порт"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:14
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:12
 msgid "Respawn when crashed"
 msgstr "Перезапускаться после вылета"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:70
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:68
 msgid "Role"
 msgstr "Роль"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:13
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:11
 msgid "Run daemon as group"
 msgstr "Запуск демона от имени группы"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:12
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:10
 msgid "Run daemon as user"
 msgstr "Запуск демона от имени пользователя"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:82
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:80
 msgid "SOCKS5 password"
 msgstr "SOCKS5-пароль"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:81
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:79
 msgid "SOCKS5 user"
 msgstr "SOCKS5-пользователь"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:20
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:18
 msgid "Server address"
 msgstr "Адрес сервера"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:71
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:69
 msgid "Server name"
 msgstr "Имя сервера"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:21
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:19
 msgid "Server port"
 msgstr "Порт сервера"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:20
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:18
 msgid ""
 "ServerAddr specifies the address of the server to connect to.<br />By "
 "default, this value is \"127.0.0.1\"."
@@ -402,7 +394,7 @@ msgstr ""
 "ServerAddr указывает адрес сервера для подключения.<br />По умолчанию это "
 "значение равно \"127.0.0.1\"."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:21
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:19
 msgid ""
 "ServerPort specifies the port to connect to the server on.<br />By default, "
 "this value is 7000."
@@ -410,34 +402,34 @@ msgstr ""
 "ServerPort указывает порт для подключения к серверу.<br />По умолчанию это "
 "значение равно 7000."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:74
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:72
 msgid "Sk"
 msgstr "Sk"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:199
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:203
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:197
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:201
 msgid "Startup Settings"
 msgstr "Настройки запуска"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:58
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:56
 msgid "Subdomain"
 msgstr "Поддомен"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:33
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:31
 msgid "TCP mux"
 msgstr "TCP мультиплексор"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:37
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:35
 msgid "TLS"
 msgstr "TLS"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:37
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:35
 msgid ""
 "TLS Enable specifies whether or not TLS should be used when communicating "
 "with the server."
 msgstr "Включает использование TLS при взаимодействии с сервером."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:33
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:31
 msgid ""
 "TcpMux toggles TCP stream multiplexing. This allows multiple requests from a "
 "client to share a single TCP connection. If this value is true, the server "
@@ -449,7 +441,7 @@ msgstr ""
 "равно true, на сервере также должно быть включено мультиплексирование TCP."
 "<br />По умолчанию это значение равно true."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:40
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:38
 msgid ""
 "This list can be used to specify some additional parameters which have not "
 "been included in this LuCI."
@@ -457,11 +449,11 @@ msgstr ""
 "Этот список может быть использован для указания некоторых дополнительных "
 "параметров, которые не были включены в данный LuCI."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:27
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:25
 msgid "Token"
 msgstr "Токен"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:27
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:25
 msgid ""
 "Token specifies the authorization token used to create keys to be sent to "
 "the server. The server must have a matching token for authorization to "
@@ -471,11 +463,11 @@ msgstr ""
 "отправляемых на сервер. Для успешной авторизации сервер должен иметь "
 "соответствующий токен. <br />По умолчанию это значение равно \"\"."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:83
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:81
 msgid "Unix domain socket path"
 msgstr "Путь к сокету домена Unix"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:47
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:45
 msgid ""
 "UseCompression controls whether or not communication with the server will be "
 "compressed.<br />By default, this value is false."
@@ -483,7 +475,7 @@ msgstr ""
 "UseCompression определяет, будет ли сжиматься трафик при общении с сервером."
 "<br />По умолчанию это значение равно false."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:46
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:44
 msgid ""
 "UseEncryption controls whether or not communication with the server will be "
 "encrypted. Encryption is done using the tokens supplied in the server and "
@@ -493,11 +485,11 @@ msgstr ""
 "Шифрование осуществляется на основе токенов, заданных в настройках сервера и "
 "клиента.<br />По умолчанию это значение равно false."
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:34
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:32
 msgid "User"
 msgstr "Пользователь"
 
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:34
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:32
 msgid ""
 "User specifies a prefix for proxy names to distinguish them from other "
 "clients. If this value is not \"\", proxy names will automatically be "
@@ -508,9 +500,15 @@ msgstr ""
 "изменены на \"{user}.{proxy_name}\".<br />По умолчанию это значение равно "
 "\"\"."
 
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:161
 #: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:163
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:165
-#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:175
+#: applications/luci-app-frpc/htdocs/luci-static/resources/view/frpc.js:173
 #: applications/luci-app-frpc/root/usr/share/luci/menu.d/luci-app-frpc.json:3
 msgid "frp Client"
 msgstr "frp клиент"
+
+#~ msgid "Log stderr"
+#~ msgstr "Сохранять вывод stderr"
+
+#~ msgid "Log stdout"
+#~ msgstr "Сохранять вывод stdout"

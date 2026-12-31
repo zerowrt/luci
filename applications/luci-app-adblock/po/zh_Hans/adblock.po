@@ -244,7 +244,6 @@ msgstr "此标签页上的更改需要重新加载 adblock 服务才能生效。
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:533
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:765
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:813
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:863
 msgid "Changes on this tab needs an adblock service restart to take effect."
 msgstr "此标签页上的更改需要重新加载 adblock 服务才能生效。"
 
@@ -486,12 +485,6 @@ msgstr "启用安全搜索"
 msgid "Enable Unfiltered DNS Routing"
 msgstr "开启直通的 DNS 路由"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid ""
-"Enable a GeoIP map that shows the geographical location of the blocked "
-"domains."
-msgstr "启用 GeoIP 地图显示被拦截域名的地理位置。"
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:417
 msgid "Enable the adblock service."
 msgstr "启用广告拦截服务。"
@@ -671,10 +664,6 @@ msgstr ""
 msgid "General Settings"
 msgstr "常规设置"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid "GeoIP Map"
-msgstr "GeoIP 地图"
-
 #: applications/luci-app-adblock/root/usr/share/rpcd/acl.d/luci-app-adblock.json:3
 msgid "Grant access to LuCI app adblock"
 msgstr "授予访问 LuCI 应用 adblock 的权限"
@@ -731,10 +720,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:231
 msgid "Invalid characters"
 msgstr "无效字符"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:848
-msgid "Invalid characters in the tcpdump filter expression!"
-msgstr "tcpdump 筛选器表达式中有无效字符！"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:43
 msgid "Invalid feed entry: %s"
@@ -921,10 +906,6 @@ msgstr ""
 msgid "Profile used by 'msmtp' for adblock notification E-Mails."
 msgstr "msmtp 发送 adblock 通知电子邮件时的配置文件。"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "协议/URL 格式不受支持"
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:711
 msgid "QRCode for Remote Access"
 msgstr "远程访问的二维码"
@@ -998,14 +979,6 @@ msgstr "tcpdump 抓包文件分块保留数量。"
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:828
 msgid "Report chunk size used by tcpdump in MByte."
 msgstr "tcpdump 抓包文件分块大小（MByte）。"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve IPs"
-msgstr "解析 IP 地址"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
-msgstr "通过反向 DNS (PTR) 查询，将统计报告中的 IP 地址解析为主机名。"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:138
 msgid "Result"
@@ -1363,3 +1336,23 @@ msgstr "smartdns"
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:769
 msgid "unbound"
 msgstr "unbound"
+
+#~ msgid ""
+#~ "Enable a GeoIP map that shows the geographical location of the blocked "
+#~ "domains."
+#~ msgstr "启用 GeoIP 地图显示被拦截域名的地理位置。"
+
+#~ msgid "GeoIP Map"
+#~ msgstr "GeoIP 地图"
+
+#~ msgid "Invalid characters in the tcpdump filter expression!"
+#~ msgstr "tcpdump 筛选器表达式中有无效字符！"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "协议/URL 格式不受支持"
+
+#~ msgid "Resolve IPs"
+#~ msgstr "解析 IP 地址"
+
+#~ msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
+#~ msgstr "通过反向 DNS (PTR) 查询，将统计报告中的 IP 地址解析为主机名。"

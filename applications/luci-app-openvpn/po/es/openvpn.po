@@ -79,7 +79,7 @@ msgstr "Autentificar con nombre usuario y contraseña"
 msgid "Automatically redirect default route"
 msgstr "Redirigir automáticamente la ruta por defecto"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:11
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:12
 msgid "Below is a list of configured OpenVPN instances and their current state"
 msgstr ""
 "A continuación se muestra una lista de instancias OpenVPN configuradas y su "
@@ -263,7 +263,7 @@ msgstr "Activar la fragmentación interna del datagrama"
 msgid "Enable management interface on <em>IP</em> <em>port</em>"
 msgstr "Activar la interfaz de administración en <em>IP</em> <em>puerto</em>"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:105
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:106
 msgid "Enabled"
 msgstr "Activado"
 
@@ -387,7 +387,7 @@ msgstr "Modo principal"
 msgid "Maximum number of queued TCP output packets"
 msgstr "Paquetes máximos en la cola de salida TCP"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:17
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:18
 msgid "Name"
 msgstr ""
 
@@ -420,7 +420,7 @@ msgstr "Procesa solo las esperas a ping si existe la ruta"
 msgid "OpenVPN"
 msgstr "OpenVPN"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:11
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:12
 msgid "OpenVPN instances"
 msgstr "Instancias OpenVPN"
 
@@ -441,6 +441,10 @@ msgstr "Archivo PKCS#12 de claves"
 msgid "Pass environment variables to script"
 msgstr "Pasar variables de entorno al script"
 
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:25
+msgid "Permission denied"
+msgstr "Permiso denegado"
+
 #: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-advanced.lua:651
 msgid "Persist replay-protection state"
 msgstr "Estado continuo de protección antireproducción"
@@ -453,7 +457,7 @@ msgstr "Mantener/no mantener el listado de interfaces"
 msgid "Ping remote every n seconds over TCP/UDP port"
 msgstr "Ping al remoto cada n segundos sobre un puerto TCP/UDP"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:24
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:28
 msgid "Please edit this file directly in a terminal session."
 msgstr "Por favor, edite este archivo directamente en una sesión de terminal."
 
@@ -470,11 +474,11 @@ msgstr "Por favor, seleccione una plantilla VPN válida!"
 msgid "Policy level over usage of external programs and scripts"
 msgstr "Política sobre el uso de programas externos y scripts"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:142
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:143
 msgid "Port"
 msgstr "Puerto"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:157
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:158
 msgid "Protocol"
 msgstr "Protocolo"
 
@@ -577,18 +581,18 @@ msgstr "Script a ejecutar tras una desconexión de cliente"
 msgid "Run up/down scripts for all restarts"
 msgstr "Ejecutar scripts de activación/desactivación en todos los reinicios"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:33
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:41
 msgid "Save"
 msgstr "Guardar"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:57
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:65
 msgid ""
 "Section to add an optional 'auth-user-pass' file with your credentials (%s)"
 msgstr ""
 "Sección para agregar un archivo opcional 'auth-user-pass' con sus "
 "credenciales (%s)"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:36
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:44
 msgid "Section to modify the OVPN config file (%s)"
 msgstr "Sección para modificar el archivo de configuración OVPN (%s)"
 
@@ -707,11 +711,11 @@ msgstr "Especifique si el cliente debe proporcionar un certificado válido"
 msgid "Start OpenVPN in a hibernating state"
 msgstr "Iniciar OpenVPN en estado hibernado"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:118
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:119
 msgid "Start/Stop"
 msgstr "Iniciar/Detener"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:107
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:108
 msgid "Started"
 msgstr "Iniciado"
 
@@ -779,7 +783,7 @@ msgstr "La dirección clave para las opciones 'tls-auth' y 'secret'"
 msgid "The lowest supported TLS version"
 msgstr "La versión TLS más baja soportada"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:23
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:27
 msgid ""
 "The size of the OVPN config file (%s) is too large for online editing in "
 "LuCI (&ge; 100 KB)."
@@ -844,8 +848,8 @@ msgstr "Escribir registro al archivo"
 msgid "Write status to file every n seconds"
 msgstr "Segundos tras los que escribir el archivo de estado"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:113
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:115
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:114
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:116
 msgid "no"
 msgstr "no"
 
@@ -857,6 +861,6 @@ msgstr "dispositivo TUN/TAP"
 msgid "tun/tap inactivity timeout"
 msgstr "Espera de inactividad tun/tap"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:112
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:113
 msgid "yes (%i)"
 msgstr "sí (%i)"

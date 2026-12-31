@@ -946,10 +946,6 @@ msgstr ""
 "Профіль, який використовується «msmtp» для електронних повідомлень про "
 "заборону IP."
 
-#: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "Формат протоколу/URL не підтримується"
-
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:1061
 msgid "RIPE - serving Europe, Middle East and Central Asia"
 msgstr "RIPE — обслуговує Європу, Близький Схід і Центральну Азію"
@@ -1560,3 +1556,6 @@ msgstr ""
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:863
 msgid "warn"
 msgstr "попередження"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "Формат протоколу/URL не підтримується"

@@ -893,10 +893,6 @@ msgstr ""
 msgid "Profile used by 'msmtp' for banIP notification E-Mails."
 msgstr ""
 
-#: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr ""
-
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:1061
 msgid "RIPE - serving Europe, Middle East and Central Asia"
 msgstr ""
@@ -1465,4 +1461,7 @@ msgstr ""
 
 #: applications/luci-app-banip/htdocs/luci-static/resources/view/banip/overview.js:863
 msgid "warn"
-msgstr ""
+msgstr "avisa"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "El format del protocol o de l'adreça URL no és compatible"

@@ -79,7 +79,7 @@ msgstr "Xác thực username/password đang sử dụng"
 msgid "Automatically redirect default route"
 msgstr "Tự động chuyển hướng tuyến mặc định"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:11
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:12
 msgid "Below is a list of configured OpenVPN instances and their current state"
 msgstr ""
 "Dưới đây là một list của OpenVPN instances đã được cấu hình và tình trạng "
@@ -262,7 +262,7 @@ msgstr "Kích hoạt internal datagram fragmentation"
 msgid "Enable management interface on <em>IP</em> <em>port</em>"
 msgstr "Kích hoạt giao diện điều hành trên <em>IP</em> <em>cổng</em>"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:105
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:106
 msgid "Enabled"
 msgstr "Kích Hoạt"
 
@@ -384,7 +384,7 @@ msgstr "Chế độ chính"
 msgid "Maximum number of queued TCP output packets"
 msgstr "Số lượng tối đa của queued TCP output packets"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:17
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:18
 msgid "Name"
 msgstr ""
 
@@ -417,7 +417,7 @@ msgstr "Chỉ xử lý ping timouts nếu tuyến tồn tại"
 msgid "OpenVPN"
 msgstr "OpenVPN"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:11
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:12
 msgid "OpenVPN instances"
 msgstr "OpenVPN instances"
 
@@ -438,6 +438,10 @@ msgstr "PKCS # 12 tập tin có chứa key"
 msgid "Pass environment variables to script"
 msgstr "Bỏ qua yếu tố môi trường tới script"
 
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:25
+msgid "Permission denied"
+msgstr "Bạn không có quyền làm"
+
 #: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-advanced.lua:651
 msgid "Persist replay-protection state"
 msgstr "Tiếp tục tình trạng replay-protection"
@@ -450,7 +454,7 @@ msgstr "Persist/unpersist ifconfig-pool"
 msgid "Ping remote every n seconds over TCP/UDP port"
 msgstr "Ping remote mỗi n giây trên cổng TCP/UDP"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:24
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:28
 msgid "Please edit this file directly in a terminal session."
 msgstr "Vui lòng chỉnh sửa tệp này trực tiếp trong phiên cuối."
 
@@ -467,11 +471,11 @@ msgid "Policy level over usage of external programs and scripts"
 msgstr ""
 "Cấp độ chính sách đối với việc sử dụng các chương trình và tập lệnh bên ngoài"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:142
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:143
 msgid "Port"
 msgstr "Cổng"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:157
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:158
 msgid "Protocol"
 msgstr "Giao thức"
 
@@ -573,18 +577,18 @@ msgstr "Chạy script cmd trên đối tượng không kết nối"
 msgid "Run up/down scripts for all restarts"
 msgstr "Chạy up/down scripts cho tất cả khởi động"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:33
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:41
 msgid "Save"
 msgstr "Lưu"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:57
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:65
 msgid ""
 "Section to add an optional 'auth-user-pass' file with your credentials (%s)"
 msgstr ""
 "Phần để thêm tệp 'auth-user-pass' tùy chọn với thông tin xác thực của bạn "
 "(%s)"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:36
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:44
 msgid "Section to modify the OVPN config file (%s)"
 msgstr "Phần sửa đổi tệp cấu hình OVPN (%s)"
 
@@ -704,11 +708,11 @@ msgstr ""
 msgid "Start OpenVPN in a hibernating state"
 msgstr "Bắt đầu OpenVPN trong một hibernating state"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:118
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:119
 msgid "Start/Stop"
 msgstr "Bắt đầu/ Dừng lại"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:107
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:108
 msgid "Started"
 msgstr "Bắt đầu"
 
@@ -775,7 +779,7 @@ msgstr "Hướng chính cho các tùy chọn 'tls-auth' và 'bí mật'"
 msgid "The lowest supported TLS version"
 msgstr "Phiên bản TLS được hỗ trợ thấp nhất"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:23
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:27
 msgid ""
 "The size of the OVPN config file (%s) is too large for online editing in "
 "LuCI (&ge; 100 KB)."
@@ -837,8 +841,8 @@ msgstr "Viết log lên tập tin"
 msgid "Write status to file every n seconds"
 msgstr "Viết tình trạng tới tập tin mỗi n giây"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:113
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:115
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:114
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:116
 msgid "no"
 msgstr "Không"
 
@@ -850,6 +854,6 @@ msgstr "Công cụ tun/tap"
 msgid "tun/tap inactivity timeout"
 msgstr "tun/tap timeout không có hành động"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:112
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:113
 msgid "yes (%i)"
 msgstr "Có (%i)"

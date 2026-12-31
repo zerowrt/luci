@@ -246,7 +246,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:533
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:765
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:813
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:863
 msgid "Changes on this tab needs an adblock service restart to take effect."
 msgstr ""
 "Az ezen a lapon végzett módosítások az adblock szolgáltatás újraindítása "
@@ -499,13 +498,6 @@ msgstr "SafeSearch engedélyezése"
 msgid "Enable Unfiltered DNS Routing"
 msgstr "Szűretlen DNS-útválasztás engedélyezése"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid ""
-"Enable a GeoIP map that shows the geographical location of the blocked "
-"domains."
-msgstr ""
-"A blokkolt tartományok földrajzi helyét mutató GeoIP-térkép engedélyezése."
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:417
 msgid "Enable the adblock service."
 msgstr "Adblock szolgáltatás engedélyezése."
@@ -706,10 +698,6 @@ msgstr ""
 msgid "General Settings"
 msgstr "Általános beállítások"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid "GeoIP Map"
-msgstr "GeoIP-térkép"
-
 #: applications/luci-app-adblock/root/usr/share/rpcd/acl.d/luci-app-adblock.json:3
 msgid "Grant access to LuCI app adblock"
 msgstr "Hozzáférés megadása a \"LuCI app adblock\"-nak"
@@ -766,10 +754,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:231
 msgid "Invalid characters"
 msgstr "Érvénytelen karakterek"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:848
-msgid "Invalid characters in the tcpdump filter expression!"
-msgstr "Érvénytelen karakterek a tcpdump-szűrőkifejezésben!"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:43
 msgid "Invalid feed entry: %s"
@@ -966,10 +950,6 @@ msgstr ""
 msgid "Profile used by 'msmtp' for adblock notification E-Mails."
 msgstr "Az 'msmtp' által az adblock értesítő E-Mailjeihez használt profil."
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "A protokoll/URL formátuma nem támogatott"
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:711
 msgid "QRCode for Remote Access"
 msgstr "QR-kód a távoli hozzáféréshez"
@@ -1043,16 +1023,6 @@ msgstr "A tcpdump által használt jelentésdarabok száma."
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:828
 msgid "Report chunk size used by tcpdump in MByte."
 msgstr "A tcpdump által használt jelentésdarabok mérete MB-ban."
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve IPs"
-msgstr "IP-címek feloldása"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
-msgstr ""
-"A jelentésben szereplő IP-címek feloldása fordított DNS- (PTR-) "
-"lekérdezéssel."
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:138
 msgid "Result"
@@ -1432,3 +1402,26 @@ msgstr "smartdns"
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:769
 msgid "unbound"
 msgstr "unbound"
+
+#~ msgid ""
+#~ "Enable a GeoIP map that shows the geographical location of the blocked "
+#~ "domains."
+#~ msgstr ""
+#~ "A blokkolt tartományok földrajzi helyét mutató GeoIP-térkép engedélyezése."
+
+#~ msgid "GeoIP Map"
+#~ msgstr "GeoIP-térkép"
+
+#~ msgid "Invalid characters in the tcpdump filter expression!"
+#~ msgstr "Érvénytelen karakterek a tcpdump-szűrőkifejezésben!"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "A protokoll/URL formátuma nem támogatott"
+
+#~ msgid "Resolve IPs"
+#~ msgstr "IP-címek feloldása"
+
+#~ msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
+#~ msgstr ""
+#~ "A jelentésben szereplő IP-címek feloldása fordított DNS- (PTR-) "
+#~ "lekérdezéssel."

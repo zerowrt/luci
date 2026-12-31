@@ -29,11 +29,11 @@ msgstr ""
 msgid "Allow the user to provide additional command line arguments"
 msgstr "Дозволити користувачеві надати додаткові аргументи командного рядка"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:145
+#: applications/luci-app-commands/ucode/template/commands.ut:162
 msgid "Arguments:"
 msgstr "Аргументи:"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:163
+#: applications/luci-app-commands/ucode/template/commands.ut:180
 msgid "Collecting data..."
 msgstr "Збір даних…"
 
@@ -53,7 +53,7 @@ msgstr "Команду завершено з кодом стану %d"
 msgid "Command line to execute"
 msgstr "Командний рядок для виконання"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:143
+#: applications/luci-app-commands/ucode/template/commands.ut:160
 msgid "Command:"
 msgstr "Команда:"
 
@@ -63,7 +63,7 @@ msgstr "Налаштувати"
 
 #: applications/luci-app-commands/htdocs/luci-static/resources/view/commands.js:10
 #: applications/luci-app-commands/root/usr/share/luci/menu.d/luci-app-commands.json:3
-#: applications/luci-app-commands/ucode/template/commands.ut:126
+#: applications/luci-app-commands/ucode/template/commands.ut:143
 msgid "Custom Commands"
 msgstr "Користувацькі команди"
 
@@ -79,7 +79,7 @@ msgstr "Інформаційна панель"
 msgid "Description"
 msgstr "Опис"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:149
+#: applications/luci-app-commands/ucode/template/commands.ut:166
 msgid "Download"
 msgstr "Завантажити"
 
@@ -87,7 +87,7 @@ msgstr "Завантажити"
 msgid "Grant UCI access for luci-app-commands"
 msgstr "Надати доступ до UCI для luci-app-commands"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:151
+#: applications/luci-app-commands/ucode/template/commands.ut:168
 msgid "Link"
 msgstr "Канал"
 
@@ -99,7 +99,7 @@ msgstr "Завантаження"
 msgid "Public access"
 msgstr "Відкритий доступ"
 
-#: applications/luci-app-commands/ucode/template/commands.ut:148
+#: applications/luci-app-commands/ucode/template/commands.ut:165
 msgid "Run"
 msgstr "Запустити"
 
@@ -119,6 +119,6 @@ msgstr ""
 "Ця сторінка дозволяє налаштувати користувацькі команди оболонки, які можна "
 "легко запустити з веб-інтерфейсу."
 
-#: applications/luci-app-commands/ucode/template/commands.ut:133
+#: applications/luci-app-commands/ucode/template/commands.ut:150
 msgid "This section contains no values yet"
 msgstr "Ця секція поки що не містить значень"

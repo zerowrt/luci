@@ -236,7 +236,6 @@ msgstr "ການປ່ຽນແປງໃນແຖບນີ້ຕ້ອງກາ
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:533
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:765
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:813
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:863
 msgid "Changes on this tab needs an adblock service restart to take effect."
 msgstr "ການປ່ຽນແປງໃນແຖບນີ້ຕ້ອງການການຣີສະຕາດບໍລິການ Adblock ເພື່ອໃຫ້ມີຜົນ."
 
@@ -479,12 +478,6 @@ msgstr "ເປີດໃຊ້ງານການຄົ້ນຫາປອດໄພ
 msgid "Enable Unfiltered DNS Routing"
 msgstr "ເປີດໃຊ້ງານການສົ່ງຜ່ານ DNS ແບບບໍ່ກັ່ນກອງ"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid ""
-"Enable a GeoIP map that shows the geographical location of the blocked "
-"domains."
-msgstr "ເປີດໃຊ້ງານແຜນທີ່ GeoIP ເພື່ອສະແດງສະຖານທີ່ທາງພູມສາດຂອງໂດເມນທີ່ຖືກກີດກັນ."
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:417
 msgid "Enable the adblock service."
 msgstr "ເປີດໃຊ້ງານບໍລິການ Adblock."
@@ -665,10 +658,6 @@ msgstr ""
 msgid "General Settings"
 msgstr "ການຕັ້ງຄ່າທົ່ວໄປ"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid "GeoIP Map"
-msgstr "ແຜນທີ່ GeoIP"
-
 #: applications/luci-app-adblock/root/usr/share/rpcd/acl.d/luci-app-adblock.json:3
 msgid "Grant access to LuCI app adblock"
 msgstr "ອະນຸຍາດໃຫ້ເຂົ້າເຖິງແອັບ LuCI Adblock"
@@ -725,10 +714,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:231
 msgid "Invalid characters"
 msgstr "ຕົວອັກສອນບໍ່ຖືກຕ້ອງ"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:848
-msgid "Invalid characters in the tcpdump filter expression!"
-msgstr ""
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:43
 msgid "Invalid feed entry: %s"
@@ -916,10 +901,6 @@ msgstr ""
 msgid "Profile used by 'msmtp' for adblock notification E-Mails."
 msgstr "ໂປຣໄຟລ໌ທີ່ 'msmtp' ໃຊ້ສຳລັບອີເມວແຈ້ງເຕືອນ Adblock."
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr ""
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:711
 msgid "QRCode for Remote Access"
 msgstr "QRCode ສຳລັບການເຂົ້າເຖິງທາງໄກ"
@@ -993,14 +974,6 @@ msgstr "ຈຳນວນລາຍງານທີ່ໃຊ້ໂດຍ tcpdump."
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:828
 msgid "Report chunk size used by tcpdump in MByte."
 msgstr "ຂະໜາດລາຍງານທີ່ໃຊ້ໂດຍ tcpdump ເປັນ MByte."
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve IPs"
-msgstr "ແກ້ໄຂໄອພີ"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
-msgstr "ແກ້ໄຂທີ່ຢູ່ IP ລາຍງານໂດຍໃຊ້ Reverse DNS (PTR) lookups."
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:138
 msgid "Result"
@@ -1366,3 +1339,17 @@ msgstr "smartdns"
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:769
 msgid "unbound"
 msgstr "unbound"
+
+#~ msgid ""
+#~ "Enable a GeoIP map that shows the geographical location of the blocked "
+#~ "domains."
+#~ msgstr "ເປີດໃຊ້ງານແຜນທີ່ GeoIP ເພື່ອສະແດງສະຖານທີ່ທາງພູມສາດຂອງໂດເມນທີ່ຖືກກີດກັນ."
+
+#~ msgid "GeoIP Map"
+#~ msgstr "ແຜນທີ່ GeoIP"
+
+#~ msgid "Resolve IPs"
+#~ msgstr "ແກ້ໄຂໄອພີ"
+
+#~ msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
+#~ msgstr "ແກ້ໄຂທີ່ຢູ່ IP ລາຍງານໂດຍໃຊ້ Reverse DNS (PTR) lookups."

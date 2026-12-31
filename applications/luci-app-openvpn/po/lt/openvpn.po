@@ -80,7 +80,7 @@ msgstr ""
 msgid "Automatically redirect default route"
 msgstr "Automatiškai peradresuoti numatytąjį maršrutą"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:11
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:12
 msgid "Below is a list of configured OpenVPN instances and their current state"
 msgstr ""
 "Žemiau pateikiamas sukonfigūruotų „OpenVPN“ egzempliorių sąrašas ir jų "
@@ -265,7 +265,7 @@ msgstr "Įjungti/Įgalinti vidinį datagramos fragmentavimą"
 msgid "Enable management interface on <em>IP</em> <em>port</em>"
 msgstr "Įjungti/Įgalinti valdymo sąsają <em>IP</em> <em>prievade</em>"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:105
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:106
 msgid "Enabled"
 msgstr "Įjungtas/Įgalintas"
 
@@ -390,7 +390,7 @@ msgstr "Pagrindinė veiksena"
 msgid "Maximum number of queued TCP output packets"
 msgstr "Maksimalus eilėje esančių „TCP“ išvesties paketų skaičius"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:17
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:18
 msgid "Name"
 msgstr ""
 
@@ -424,7 +424,7 @@ msgstr ""
 msgid "OpenVPN"
 msgstr "„OpenVPN“"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:11
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:12
 msgid "OpenVPN instances"
 msgstr "„OpenVPN“ egzemplioriai"
 
@@ -445,6 +445,10 @@ msgstr "„PKCS#12“ failas su raktais"
 msgid "Pass environment variables to script"
 msgstr "Perduoti aplinkos kintamuosius į skriptą/-us"
 
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:25
+msgid "Permission denied"
+msgstr "Prieigą uždrausta/atmesta"
+
 #: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-advanced.lua:651
 msgid "Persist replay-protection state"
 msgstr "Išlaikyti pakartojimo-apsaugos būsena"
@@ -457,7 +461,7 @@ msgstr "Išlaikyti/Neišlaikyti „ifconfig-pool“"
 msgid "Ping remote every n seconds over TCP/UDP port"
 msgstr "Siųsti ryšio atsakas kas n sekundės per „TCP/UDP“ prievadą"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:24
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:28
 msgid "Please edit this file directly in a terminal session."
 msgstr "Prašome redaguoti šį failą tiesiogiai terminalo seanse."
 
@@ -474,11 +478,11 @@ msgstr "Prašome pasirinkti tinkamą „VPN“ šabloną!"
 msgid "Policy level over usage of external programs and scripts"
 msgstr "Išorinių programų ir skriptų naudojimo politikos lygis"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:142
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:143
 msgid "Port"
 msgstr "Prievadas"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:157
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:158
 msgid "Protocol"
 msgstr "Protokolas"
 
@@ -581,18 +585,18 @@ msgstr "Vykdyti skripto komandą klientui atsijungus"
 msgid "Run up/down scripts for all restarts"
 msgstr "Vykdyti įjungimo/išjungimo skriptus visiems paleidimams iš naujo"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:33
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:41
 msgid "Save"
 msgstr "Išsaugoti"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:57
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:65
 msgid ""
 "Section to add an optional 'auth-user-pass' file with your credentials (%s)"
 msgstr ""
 "Skyrius, kuriame galite pridėti pasirenkamą „auth-user-pass“ failą su Jūsų "
 "kredencialais (%s)"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:36
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:44
 msgid "Section to modify the OVPN config file (%s)"
 msgstr "Skyrius, skirtas modifikuoti „OVPN“ konfigūracijos failą (%s)"
 
@@ -711,11 +715,11 @@ msgstr "Nurodyti, ar klientui yra reikalaujamą pateikti tinkamą sertifikatą"
 msgid "Start OpenVPN in a hibernating state"
 msgstr "Paleisti „OpenVPN“ žiemojimo/įrašų migdymo būsenoje"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:118
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:119
 msgid "Start/Stop"
 msgstr "Pradėti/Stabdyti"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:107
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:108
 msgid "Started"
 msgstr "Pradėta"
 
@@ -782,7 +786,7 @@ msgstr "„tls-auth“ ir „secret“ parinkčių rakto kryptis"
 msgid "The lowest supported TLS version"
 msgstr "Žemiausia palaikoma „TLS“ versija"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:23
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:27
 msgid ""
 "The size of the OVPN config file (%s) is too large for online editing in "
 "LuCI (&ge; 100 KB)."
@@ -847,8 +851,8 @@ msgstr "Įrašyti žurnalą į failą"
 msgid "Write status to file every n seconds"
 msgstr "Rašyti būklė/būsena į failą kas n sekundžių"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:113
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:115
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:114
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:116
 msgid "no"
 msgstr "ne"
 
@@ -860,6 +864,6 @@ msgstr "„TUN/TAP“ įrenginys"
 msgid "tun/tap inactivity timeout"
 msgstr "„TUN/TAP“ neveiklumo pasibaigimo užklausos laikas"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:112
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:113
 msgid "yes (%i)"
 msgstr "taip (%i)"

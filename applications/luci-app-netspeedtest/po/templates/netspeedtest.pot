@@ -1,196 +1,304 @@
 msgid ""
 msgstr "Content-Type: text/plain; charset=UTF-8"
 
-#: htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:11
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:203
+msgid "Automatic (Ookla)"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:12
 msgid "Bilibili hdslb"
 msgstr ""
 
-#: root/usr/share/luci/menu.d/luci-app-netspeedtest.json:46
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:220
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:222
+msgid "Choose server"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/root/usr/share/luci/menu.d/luci-app-netspeedtest.json:46
 msgid "Client SpeedTest"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/iperf3.js:66
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:66
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:115
+msgid "Close"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/iperf3.js:66
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:66
 msgid "Collecting data ..."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:177
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:327
 msgid "Download"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:176
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:326
 msgid "Download Ookla® SpeedTest-CLI"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:186
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:336
 msgid "Download failed: %s"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/iperf3.js:77
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/iperf3.js:77
 msgid "Download iperf3 client"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/iperf3.js:73
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed.js:32
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/iperf3.js:73
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed.js:32
 msgid "Enable"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:78
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:78
 msgid "Enable HTTP2"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:82
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:82
 msgid "Enable TLS"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:148
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:298
 msgid "Enable proxy for downloader and test"
 msgstr ""
 
-#: root/usr/share/rpcd/acl.d/luci-app-netspeedtest.json:3
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:237
+msgid "Enter a server ID"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:229
+msgid "Enter or select a valid positive server ID."
+msgstr ""
+
+#: applications/luci-app-netspeedtest/root/usr/share/rpcd/acl.d/luci-app-netspeedtest.json:3
 msgid "Grant access to netspeedtest procedures"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:134
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:143
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:106
+msgid "ID"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:284
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:293
 msgid "Installed"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:73
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:73
 msgid "Listen Port"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:12
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:105
+msgid "Location"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:204
+msgid "Manually specify a server ID"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:16
+msgid "NTU Speed Test"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:15
+msgid "Nanjing University Speed Test"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:13
 msgid "Netflix Fast"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:70
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:50
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:97
+msgid "No available servers"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:160
 msgid "No available servers."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:72
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:162
 msgid "No result."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:134
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:143
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:284
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:293
 msgid "Not Installed"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/iperf3.js:78
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/iperf3.js:78
 msgid "Official website"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:54
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:144
 msgid "Ookla SpeedTest"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:128
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:278
 msgid "Ookla® SpeedTest-CLI Status"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:8
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:8
 msgid "OpenSpeedTest"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:151
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:234
+msgid "Preferred server ID"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:104
+msgid "Provider"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:301
 msgid "Proxy Protocol"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:161
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:311
 msgid "Proxy Server"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed.js:41
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed.js:41
 msgid ""
 "Random port (port=0) is not supported.<br />Change to a fixed port and try "
 "again."
 msgstr ""
 
-#: root/usr/share/luci/menu.d/luci-app-netspeedtest.json:38
+#: applications/luci-app-netspeedtest/root/usr/share/luci/menu.d/luci-app-netspeedtest.json:38
 msgid "Router SpeedTest"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/iperf3.js:50
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:50
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/iperf3.js:50
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:50
 msgid "SERVER NOT RUNNING"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/iperf3.js:48
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:48
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/iperf3.js:48
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:48
 msgid "SERVER RUNNING"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:35
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:92
+msgid "Select"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:99
+msgid "Select a Speedtest server"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:263
+msgid "Select or enter a valid server ID first."
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:211
+msgid "Server ID"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:201
+msgid "Server selection"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:38
 msgid "Service list"
 msgstr ""
 
-#: root/usr/share/luci/menu.d/luci-app-netspeedtest.json:3
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:100
+msgid "Showing the first 30 servers returned by Ookla."
+msgstr ""
+
+#: applications/luci-app-netspeedtest/root/usr/share/luci/menu.d/luci-app-netspeedtest.json:3
 msgid "SpeedTest"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:111
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:112
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:243
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:244
 msgid "Start Test"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:184
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:334
 msgid "Successfully download."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:167
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:317
 msgid "System Arch"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:88
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:88
 msgid "TLS Cert file"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:94
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:94
 msgid "TLS Key file"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:71
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:161
 msgid "Test failed."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:124
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:274
 msgid "Test failed: %s"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/speedtest.js:61
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:151
 msgid "Testing in progress..."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:13
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:235
+msgid ""
+"This ID is saved in UCI and becomes the default server for subsequent tests."
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:14
 msgid "USTC EDU SpeedTest"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:30
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:118
+msgid "Unable to load servers: %s"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:44
+msgid "Unable to retrieve the server list"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:79
+msgid "Unknown provider"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:205
+msgid "Use preferred server"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:227
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/speedtest.js:239
+msgid "Valid positive server ID"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:33
 msgid "Web SpeedTest"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/iperf3.js:60
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/iperf3.js:60
 msgid "iperf3 Bandwidth Performance Test"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/iperf3.js:88
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/iperf3.js:88
 msgid "iperf3 Common commands reference"
 msgstr ""
 
-#: root/usr/share/luci/menu.d/luci-app-netspeedtest.json:14
+#: applications/luci-app-netspeedtest/root/usr/share/luci/menu.d/luci-app-netspeedtest.json:14
 msgid "iperf3 Server"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:60
-#: root/usr/share/luci/menu.d/luci-app-netspeedtest.json:30
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed-cfg.js:60
+#: applications/luci-app-netspeedtest/root/usr/share/luci/menu.d/luci-app-netspeedtest.json:30
 msgid "librespeed Config"
 msgstr ""
 
-#: root/usr/share/luci/menu.d/luci-app-netspeedtest.json:22
+#: applications/luci-app-netspeedtest/root/usr/share/luci/menu.d/luci-app-netspeedtest.json:22
 msgid "librespeed Server"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/netspeedtest/librespeed.js:27
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/librespeed.js:27
 msgid "librespeed Site Speed Test"
+msgstr ""
+
+#: applications/luci-app-netspeedtest/htdocs/luci-static/resources/view/netspeedtest/webspeedtest.js:11
+msgid "speedtest.cn"
 msgstr ""

@@ -83,7 +83,7 @@ msgstr "以用户名/密码的方式进行验证"
 msgid "Automatically redirect default route"
 msgstr "自动重定向至默认路由"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:11
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:12
 msgid "Below is a list of configured OpenVPN instances and their current state"
 msgstr "以下是 OpenVPN 已配置实例及其当前状态的列表"
 
@@ -264,7 +264,7 @@ msgstr "允许内部数据报分片"
 msgid "Enable management interface on <em>IP</em> <em>port</em>"
 msgstr "在 <em>IP</em> <em>port</em> 上启用可管理接口"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:105
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:106
 msgid "Enabled"
 msgstr "启用"
 
@@ -380,7 +380,7 @@ msgstr "主要模式"
 msgid "Maximum number of queued TCP output packets"
 msgstr "TCP队列中输出包的最大数量"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:17
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:18
 msgid "Name"
 msgstr ""
 
@@ -413,7 +413,7 @@ msgstr "仅当路由存在时处理 ping 超时"
 msgid "OpenVPN"
 msgstr "OpenVPN"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:11
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:12
 msgid "OpenVPN instances"
 msgstr "OpenVPN 实例"
 
@@ -434,6 +434,10 @@ msgstr "PKCS#12 文件包含的密钥"
 msgid "Pass environment variables to script"
 msgstr "传递环境变量至脚本"
 
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:25
+msgid "Permission denied"
+msgstr "没有权限"
+
 #: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-advanced.lua:651
 msgid "Persist replay-protection state"
 msgstr "保存重播保护的状态"
@@ -446,7 +450,7 @@ msgstr "持久/非持久 ifconfig 池"
 msgid "Ping remote every n seconds over TCP/UDP port"
 msgstr "每 n 秒 ping 一次远程 TCP/UDP 端口"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:24
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:28
 msgid "Please edit this file directly in a terminal session."
 msgstr "请直接在终端会话中编辑此文件。"
 
@@ -462,11 +466,11 @@ msgstr "请选择有效的 VPN 模板！"
 msgid "Policy level over usage of external programs and scripts"
 msgstr "外部程序和脚本超出了策略允许的使用范围"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:142
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:143
 msgid "Port"
 msgstr "端口"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:157
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:158
 msgid "Protocol"
 msgstr "协议"
 
@@ -568,16 +572,16 @@ msgstr "当客户端断开时在命令行下允许脚本"
 msgid "Run up/down scripts for all restarts"
 msgstr "每次重启都执行启动/关闭脚本"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:33
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:41
 msgid "Save"
 msgstr "保存"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:57
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:65
 msgid ""
 "Section to add an optional 'auth-user-pass' file with your credentials (%s)"
 msgstr "在此区域编辑“auth-user-pass”文件的内容（%s）"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:36
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:44
 msgid "Section to modify the OVPN config file (%s)"
 msgstr "在此区域修改 OVPN 配置文件（%s）"
 
@@ -692,11 +696,11 @@ msgstr "指定是否要求客户端提供有效证书"
 msgid "Start OpenVPN in a hibernating state"
 msgstr "以休眠的状态打开 OpenVPN"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:118
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:119
 msgid "Start/Stop"
 msgstr "启动/停止"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:107
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:108
 msgid "Started"
 msgstr "已运行的"
 
@@ -763,7 +767,7 @@ msgstr "“tls-auth”和“secret”选项的密钥类型"
 msgid "The lowest supported TLS version"
 msgstr "最低支持的 TLS 版本"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:23
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn-file.lua:27
 msgid ""
 "The size of the OVPN config file (%s) is too large for online editing in "
 "LuCI (&ge; 100 KB)."
@@ -825,8 +829,8 @@ msgstr "保存日志至文件"
 msgid "Write status to file every n seconds"
 msgstr "每 n 秒后写入状态至文件"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:113
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:115
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:114
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:116
 msgid "no"
 msgstr "否"
 
@@ -838,6 +842,6 @@ msgstr "tun/tap 设备"
 msgid "tun/tap inactivity timeout"
 msgstr "tun/tap 休眠超时"
 
-#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:112
+#: applications/luci-app-openvpn/luasrc/model/cbi/openvpn.lua:113
 msgid "yes (%i)"
 msgstr "是（%i）"

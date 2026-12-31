@@ -250,7 +250,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:533
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:765
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:813
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:863
 msgid "Changes on this tab needs an adblock service restart to take effect."
 msgstr ""
 "Cambios en esta pestaña necesitan un reinicio del servicio adblock para "
@@ -501,14 +500,6 @@ msgstr "Activar Búsqueda Segura"
 msgid "Enable Unfiltered DNS Routing"
 msgstr "Activar enrutamiento DNS sin filtrar"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid ""
-"Enable a GeoIP map that shows the geographical location of the blocked "
-"domains."
-msgstr ""
-"Activar un mapa GeoIP que muestre la ubicación geográfica de los dominios "
-"bloqueados."
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:417
 msgid "Enable the adblock service."
 msgstr "Activa el servicio adblock."
@@ -711,10 +702,6 @@ msgstr ""
 msgid "General Settings"
 msgstr "Configuración general"
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:854
-msgid "GeoIP Map"
-msgstr "Mapa GeoIP"
-
 #: applications/luci-app-adblock/root/usr/share/rpcd/acl.d/luci-app-adblock.json:3
 msgid "Grant access to LuCI app adblock"
 msgstr "Conceder acceso a la aplicación adblock de LuCI"
@@ -771,10 +758,6 @@ msgstr ""
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:231
 msgid "Invalid characters"
 msgstr "Caracteres no válidos"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:848
-msgid "Invalid characters in the tcpdump filter expression!"
-msgstr "¡Caracteres no válidos en la expresión de filtro de tcpdump!"
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:43
 msgid "Invalid feed entry: %s"
@@ -977,10 +960,6 @@ msgid "Profile used by 'msmtp' for adblock notification E-Mails."
 msgstr ""
 "Perfil utilizado por 'msmtp' para los correos de notificación de adblock."
 
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/feeds.js:114
-msgid "Protocol/URL format not supported"
-msgstr "El formato de protocolo/URL no es soportado"
-
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:711
 msgid "QRCode for Remote Access"
 msgstr "Código QR para acceso remoto"
@@ -1054,16 +1033,6 @@ msgstr "Informar la cantidad de fragmentos utilizada por tcpdump."
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:828
 msgid "Report chunk size used by tcpdump in MByte."
 msgstr "Informar tamaño de fragmentos utilizados por tcpdump en MByte."
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve IPs"
-msgstr "Resolver IPs"
-
-#: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:851
-msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
-msgstr ""
-"Resuelve las direcciones IP de informes mediante búsquedas de DNS inversas "
-"(PTR)."
 
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/dnsreport.js:138
 msgid "Result"
@@ -1448,3 +1417,27 @@ msgstr "SmartDNS"
 #: applications/luci-app-adblock/htdocs/luci-static/resources/view/adblock/overview.js:769
 msgid "unbound"
 msgstr "unbound"
+
+#~ msgid ""
+#~ "Enable a GeoIP map that shows the geographical location of the blocked "
+#~ "domains."
+#~ msgstr ""
+#~ "Activar un mapa GeoIP que muestre la ubicación geográfica de los dominios "
+#~ "bloqueados."
+
+#~ msgid "GeoIP Map"
+#~ msgstr "Mapa GeoIP"
+
+#~ msgid "Invalid characters in the tcpdump filter expression!"
+#~ msgstr "¡Caracteres no válidos en la expresión de filtro de tcpdump!"
+
+#~ msgid "Protocol/URL format not supported"
+#~ msgstr "El formato de protocolo/URL no es soportado"
+
+#~ msgid "Resolve IPs"
+#~ msgstr "Resolver IPs"
+
+#~ msgid "Resolve reporting IP addresses by using reverse DNS (PTR) lookups."
+#~ msgstr ""
+#~ "Resuelve las direcciones IP de informes mediante búsquedas de DNS "
+#~ "inversas (PTR)."

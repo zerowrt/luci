@@ -557,7 +557,6 @@ msgstr "Hostapd 인접 리포트 설정"
 
 #: applications/luci-app-dawn/htdocs/luci-static/resources/view/status/dawn/hearing_map.js:65
 #: applications/luci-app-dawn/htdocs/luci-static/resources/view/status/dawn/network_overview.js:61
-#, fuzzy
 msgid "Signal"
 msgstr "신호"
 

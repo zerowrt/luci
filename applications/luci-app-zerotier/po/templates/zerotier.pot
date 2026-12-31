@@ -112,15 +112,15 @@ msgstr ""
 msgid "Grant access to ZeroTier configuration"
 msgstr ""
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:91
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:103
 msgid "IPv4 Address"
 msgstr ""
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:95
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:107
 msgid "IPv6 Address"
 msgstr ""
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:83
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:95
 msgid "Interface Name"
 msgstr ""
 
@@ -141,11 +141,11 @@ msgstr ""
 msgid "Local config path"
 msgstr ""
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:87
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:99
 msgid "MAC Address"
 msgstr ""
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:99
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:111
 msgid "MTU"
 msgstr ""
 
@@ -165,7 +165,7 @@ msgstr ""
 msgid "Network ID"
 msgstr ""
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:81
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:93
 msgid "Network Interface Information"
 msgstr ""
 
@@ -173,7 +173,7 @@ msgstr ""
 msgid "Network configuration"
 msgstr ""
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:77
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:86
 msgid "No interface online."
 msgstr ""
 
@@ -197,26 +197,18 @@ msgstr ""
 msgid "RUNNING"
 msgstr ""
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:103
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:115
 msgid "Total Download"
 msgstr ""
 
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:107
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:119
 msgid "Total Upload"
-msgstr ""
-
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:30
-msgid "Unable to get interface %s info: %s."
-msgstr ""
-
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:15
-msgid "Unable to get interface info: %s."
 msgstr ""
 
 #: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/config.js:35
 #: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/config.js:37
 #: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/config.js:46
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:73
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:127
 #: applications/luci-app-zerotier/root/usr/share/luci/menu.d/luci-app-zerotier.json:3
 msgid "ZeroTier"
 msgstr ""
@@ -226,6 +218,6 @@ msgid "ZeroTier Central"
 msgstr ""
 
 #: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/config.js:47
-#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:74
+#: applications/luci-app-zerotier/htdocs/luci-static/resources/view/zerotier/interface.js:128
 msgid "ZeroTier is an open source, cross-platform and easy to use virtual LAN."
 msgstr ""

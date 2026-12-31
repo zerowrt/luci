@@ -324,7 +324,7 @@ msgstr "무선 업링크 연결이 성공할 때까지 travelmate가 대기할 �
 #: applications/luci-app-travelmate/htdocs/luci-static/resources/view/travelmate/stations.js:672
 #: applications/luci-app-travelmate/htdocs/luci-static/resources/view/travelmate/stations.js:1194
 msgid "Identity"
-msgstr "사용자 ID"
+msgstr "ID"
 
 #: applications/luci-app-travelmate/htdocs/luci-static/resources/view/travelmate/stations.js:1137
 msgid "Ignore BSSID"
