@@ -1,0 +1,614 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: luci-app-airscan 20261115-r2\n"
+"PO-Revision-Date: 2027-01-02 00:25+0800\n"
+"Last-Translator: ZeroWrt maintainers\n"
+"Language-Team: Simplified Chinese\n"
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:39
+msgid "%d clients heard: %d connected to a network, %d not connected (probing); %d with randomized addresses. Last update %s."
+msgstr "侦听到 %d 个客户端：%d 个已连接网络，%d 个未连接（探测中）；%d 个使用随机地址。最后更新 %s。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:20
+msgid "%d devices heard on %s (%d look like trackers); last scan %s, %d s long."
+msgstr "在 %s 上侦听到 %d 台设备（%d 台疑似追踪器）；上次扫描 %s，耗时 %d 秒。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/airscan/common.js:72
+msgid "%d h ago"
+msgstr "%d 小时前"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:194
+msgid "%d min"
+msgstr "%d 分钟"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/airscan/common.js:71
+msgid "%d min ago"
+msgstr "%d 分钟前"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/airscan/common.js:70
+msgid "%d s ago"
+msgstr "%d 秒前"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:59
+msgid "(a network not surveyed)"
+msgstr "（未勘测到的网络）"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:53
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:92
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:112
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:167
+msgid "(hidden)"
+msgstr "（隐藏）"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:59
+msgid "(not connected)"
+msgstr "（未连接）"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/airscan/common.js:20
+msgid "2.4 GHz"
+msgstr "2.4 GHz"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/airscan/common.js:21
+msgid "5 GHz"
+msgstr "5 GHz"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/airscan/common.js:22
+msgid "6 GHz"
+msgstr "6 GHz"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:51
+msgid "A BLE scan has started."
+msgstr "BLE 扫描已启动。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:150
+msgid "A network survey has started; this page updates when it finishes."
+msgstr "网络勘测已启动；完成后本页将更新。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:244
+msgid "A sweep has started; the charts update when it finishes (about a minute per band)."
+msgstr "频谱扫描已启动；完成后图表将更新（每个频段约一分钟）。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+msgid "Address"
+msgstr "地址"
+
+#: applications/luci-app-airscan/root/usr/share/luci/menu.d/luci-app-airscan.json:3
+msgid "Air Scan"
+msgstr "无线扫描"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:55
+msgid "Air Scan: Bluetooth LE"
+msgstr "无线扫描：蓝牙低功耗"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:103
+msgid "Air Scan: Clients"
+msgstr "无线扫描：客户端"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:154
+msgid "Air Scan: Networks"
+msgstr "无线扫描：网络"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:11
+msgid "Air Scan: Settings"
+msgstr "无线扫描：设置"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:252
+msgid "Air Scan: Spectrum"
+msgstr "无线扫描：频谱"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:47
+msgid "Alert"
+msgstr "告警"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:131
+msgid "Alerts"
+msgstr "告警"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:233
+msgid "All bands"
+msgstr "全部频段"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:94
+msgid "All clients"
+msgstr "全部客户端"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:94
+msgid "All clients: the %d heard most recently"
+msgstr "全部客户端：最近侦听到的 %d 个"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:65
+msgid "Always accepted; a prefix such as 00:11:22 matches a whole vendor or AP. For APs that filter broadcast ARP."
+msgstr "始终接受；如 00:11:22 的前缀可匹配整个厂商或 AP。适用于过滤广播 ARP 的 AP。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:47
+msgid "An ARP probe from this AP on each of its L2 domains: a network that relays it over the air is bridged into your LAN. With one of your SSIDs it is verified; with another SSID it is a wired rogue; one of your SSIDs that never relays it is an evil twin."
+msgstr "本 AP 在其每个二层域上发出的 ARP 探测：若某网络通过无线中继该探测，则它已桥接进你的局域网。使用你的 SSID 时为已验证；使用其他 SSID 时为有线流氓 AP；使用你的 SSID 却从不中继该探测的则为邪恶双子。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+msgid "Average"
+msgstr "平均值"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:68
+msgid "BLE survey"
+msgstr "BLE 勘测"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:19
+msgid "BLE survey error: %s"
+msgstr "BLE 勘测错误：%s"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:66
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:47
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+msgid "BSSID"
+msgstr "BSSID"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:172
+msgid "Band"
+msgstr "频段"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:17
+#: applications/luci-app-airscan/root/usr/share/luci/menu.d/luci-app-airscan.json:42
+msgid "Bluetooth LE"
+msgstr "蓝牙低功耗"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:172
+msgid "Busy"
+msgstr "忙碌度"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:85
+msgid "By channel"
+msgstr "按信道"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:84
+msgid "By network"
+msgstr "按网络"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/airscan/common.js:109
+msgid "Cannot read the airscan service. Is it running (System > Startup)? After installing this page, log in again."
+msgstr "无法读取 airscan 服务。它是否正在运行（系统 > 启动项）？安装本页后请重新登录。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:43
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:66
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:85
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:47
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:86
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:172
+msgid "Channel"
+msgstr "信道"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:204
+msgid "Channel %d (%d MHz)"
+msgstr "信道 %d（%d MHz）"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:77
+msgid "Channel %d (%d MHz): %.1f%% busy, noise %d dBm"
+msgstr "信道 %d（%d MHz）：忙碌度 %.1f%%，噪声 %d dBm"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:103
+msgid "Channel %d: %d samples at %d dBm"
+msgstr "信道 %d：%d 个采样位于 %d dBm"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:204
+msgid "Channel detail"
+msgstr "信道详情"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:201
+msgid "Channel occupancy"
+msgstr "信道占用"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:132
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:207
+msgid "Channels"
+msgstr "信道"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+msgid "Class"
+msgstr "类别"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:129
+msgid "Click a channel above to see its spectrum."
+msgstr "点击上方信道查看其频谱。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:24
+#: applications/luci-app-airscan/root/usr/share/luci/menu.d/luci-app-airscan.json:33
+msgid "Clients"
+msgstr "客户端"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:86
+msgid "Clients heard"
+msgstr "侦听到的客户端"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:29
+msgid "Deauthentication flood"
+msgstr "去认证洪泛"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:90
+msgid "Devices heard that are connected to no network: phones and laptops looking for one, usually with wildcard probes that name no SSID."
+msgstr "侦听到但未连接任何网络的设备：正在寻找网络的手机和笔记本电脑，通常发出不指定 SSID 的通配探测。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:38
+msgid "Dwell per channel"
+msgstr "每信道停留时间"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:19
+msgid "Enabled"
+msgstr "启用"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:50
+msgid "Evil twin after"
+msgstr "判定邪恶双子的阈值"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:27
+msgid "Evil twin: one of your SSIDs on a network that never relays the wired probes"
+msgstr "邪恶双子：使用你的 SSID、却从不中继有线探测的网络"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:26
+msgid "FFT size"
+msgstr "FFT 大小"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:43
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:66
+msgid "First heard"
+msgstr "首次侦听"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:42
+msgid "Forget a client after"
+msgstr "遗忘客户端的时限"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:81
+msgid "Forget a device after"
+msgstr "遗忘设备的时限"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:66
+msgid "Frames"
+msgstr "帧数"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:15
+msgid "General"
+msgstr "常规"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+msgid "Generation"
+msgstr "代际"
+
+#: applications/luci-app-airscan/root/usr/share/rpcd/acl.d/luci-app-airscan.json:3
+msgid "Grant access to the airscan survey and its settings"
+msgstr "授予访问 airscan 勘测及其设置的权限"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:43
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:66
+msgid "Last heard"
+msgstr "最后侦听"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:128
+msgid "Last network survey %s (%s); %d networks, %d clients heard."
+msgstr "上次网络勘测 %s（%s）；侦听到 %d 个网络、%d 个客户端。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:43
+msgid "Looking for"
+msgstr "正在寻找"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:43
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:66
+msgid "MAC"
+msgstr "MAC"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:172
+msgid "MHz"
+msgstr "MHz"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+msgid "Maker"
+msgstr "厂商"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+msgid "Name"
+msgstr "名称"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:34
+msgid "Network survey every"
+msgstr "网络勘测间隔"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:86
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:133
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:172
+#: applications/luci-app-airscan/root/usr/share/luci/menu.d/luci-app-airscan.json:24
+msgid "Networks"
+msgstr "网络"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:45
+msgid "No alerts."
+msgstr "无告警。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:42
+msgid "No devices heard yet."
+msgstr "尚未侦听到设备。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:100
+msgid "No networks heard yet."
+msgstr "尚未侦听到网络。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:197
+msgid "No spectral data yet: the first sweep runs a few minutes after airscan starts."
+msgstr "暂无频谱数据：首次扫描在 airscan 启动几分钟后运行。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:172
+msgid "Noise"
+msgstr "噪声"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:91
+msgid "None heard yet."
+msgstr "尚未侦听到。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:88
+msgid "Not connected (probing)"
+msgstr "未连接（探测中）"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:64
+msgid "Other APs of yours relay the probes too: list their SSIDs (or BSSIDs) as trusted under Settings, or they show as wired rogues."
+msgstr "你的其他 AP 也会中继探测：请在设置中将其 SSID（或 BSSID）列为受信任，否则它们会显示为有线流氓 AP。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+msgid "Peak"
+msgstr "峰值"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:202
+msgid "Power density"
+msgstr "功率密度"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:43
+msgid "Probe requests"
+msgstr "探测请求数"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:55
+msgid "Probe settled channels every"
+msgstr "已判定信道的探测间隔"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:66
+msgid "Probes for"
+msgstr "探测目标"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:66
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:84
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:47
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+msgid "SSID"
+msgstr "SSID"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:86
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:172
+msgid "SSIDs"
+msgstr "SSID"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:62
+msgid "SSIDs served by your other APs. The SSIDs this AP serves count by themselves."
+msgstr "你的其他 AP 提供的 SSID。本 AP 提供的 SSID 自动计入。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:30
+msgid "Samples per channel"
+msgstr "每信道采样数"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:71
+msgid "Scan every"
+msgstr "扫描间隔"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:76
+msgid "Scan for"
+msgstr "扫描时长"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:53
+msgid "Scan now"
+msgstr "立即扫描"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:191
+msgid "Scan radio %s; last sweep %s (%s), %d channels; next sweep in about %s."
+msgstr "扫描射频 %s；上次扫描 %s（%s），共 %d 个信道；下次扫描约在 %s 后。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+msgid "Security"
+msgstr "加密方式"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+msgid "Seen"
+msgstr "侦听次数"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+msgid "Services"
+msgstr "服务"
+
+#: applications/luci-app-airscan/root/usr/share/luci/menu.d/luci-app-airscan.json:51
+msgid "Settings"
+msgstr "设置"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:43
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:47
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+msgid "Signal"
+msgstr "信号"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:47
+msgid "Since"
+msgstr "起始时间"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:22
+msgid "Spectral sweep every"
+msgstr "频谱扫描间隔"
+
+#: applications/luci-app-airscan/root/usr/share/luci/menu.d/luci-app-airscan.json:15
+msgid "Spectrum"
+msgstr "频谱"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:28
+msgid "Spoofed: this AP's own BSSID heard where it is not"
+msgstr "伪造：本 AP 自身的 BSSID 出现在它不该出现的地方"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:86
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:172
+msgid "Strongest"
+msgstr "最强信号"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:152
+msgid "Survey now"
+msgstr "立即勘测"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:246
+msgid "Sweep now"
+msgstr "立即扫描"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:255
+msgid "The dedicated scan radio samples each channel with the spectral scan (20 MHz windows on 2.4 and 5 GHz, wider ones on 6 GHz); the serving radios never leave their channels."
+msgstr "专用扫描射频通过频谱扫描对每个信道采样（2.4 和 5 GHz 使用 20 MHz 窗口，6 GHz 使用更宽窗口）；服务射频从不离开其信道。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:12
+msgid "The survey runs on the dedicated scan radio only; the serving radios never scan."
+msgstr "勘测仅在专用扫描射频上运行；服务射频从不扫描。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:241
+msgid "The sweep could not be started: %s"
+msgstr "无法启动扫描：%s"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:64
+msgid "Trusted BSSIDs"
+msgstr "受信任的 BSSID"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+msgid "Type"
+msgstr "类型"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:47
+msgid "VLANs"
+msgstr "VLAN"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+msgid "Width"
+msgstr "带宽"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:86
+msgid "Widths"
+msgstr "带宽"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:46
+msgid "Wired probe"
+msgstr "有线探测"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:26
+msgid "Wired rogue: relays this AP's wired probes, but is not one of your SSIDs"
+msgstr "有线流氓 AP：中继本 AP 的有线探测，但不使用你的 SSID"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:61
+msgid "Your SSIDs"
+msgstr "你的 SSID"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:16
+msgid "Your networks"
+msgstr "你的网络"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:30
+msgid "about 0.23 ms each"
+msgstr "每个约 0.23 毫秒"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:50
+msgid "any network"
+msgstr "任意网络"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:32
+msgid "beacon"
+msgstr "信标"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:152
+msgid "blue: average, amber: peak, grey: noise floor (dBm per FFT bin)"
+msgstr "蓝色：平均值，琥珀色：峰值，灰色：噪声底（每个 FFT 频点的 dBm）"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:22
+msgid "deauth flood"
+msgstr "去认证洪泛"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:50
+msgid "dwells without a relayed probe"
+msgstr "次停留无中继探测后判定"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:20
+msgid "evil twin"
+msgstr "邪恶双子"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:26
+msgid "in-band bins are half of this; a QCA988x scan radio (ath10k, the C-260's) takes at most 256"
+msgstr "带内频点数为其一半；QCA988x 扫描射频（ath10k，如 C-260 的）最多取 256"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:38
+msgid "milliseconds, for the client survey"
+msgstr "毫秒，用于客户端勘测"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:18
+msgid "neighbour"
+msgstr "邻居"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:118
+msgid "open"
+msgstr "开放"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:123
+msgid "power of each sample (dBm), coloured by how many samples; dashed: the busy threshold"
+msgstr "每个采样的功率（dBm），按采样数量着色；虚线为忙碌阈值"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:48
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:71
+msgid "random"
+msgstr "随机"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:22
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:34
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:71
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:76
+msgid "seconds"
+msgstr "秒"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:42
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:81
+msgid "seconds unheard"
+msgstr "秒未侦听后遗忘"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:56
+msgid "seconds. A channel is probed while a network heard there has no verdict yet, and otherwise this often: each probe is a broadcast that APs may copy to every client."
+msgstr "秒。当某信道上侦听到的网络尚无判定结果时会对该信道探测，其余时候按此间隔探测：每次探测都是广播，AP 可能将其复制给每个客户端。"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:84
+msgid "share of samples above %d dBm per 20 MHz (+3 dB per doubling of a window's width)"
+msgstr "每 20 MHz 内高于 %d dBm 的采样占比（窗口带宽每翻倍 +3 dB）"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:21
+msgid "spoofed BSSID"
+msgstr "伪造的 BSSID"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:13
+msgid "this AP"
+msgstr "本 AP"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:14
+msgid "trusted"
+msgstr "受信任"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:15
+msgid "verified"
+msgstr "已验证"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:16
+msgid "verified (sibling)"
+msgstr "已验证（同组）"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:19
+msgid "wired rogue"
+msgstr "有线流氓 AP"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:17
+msgid "your SSID, not yet verified"
+msgstr "你的 SSID，尚未验证"

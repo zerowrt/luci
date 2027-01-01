@@ -1,0 +1,641 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8"
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:39
+msgid ""
+"%d clients heard: %d connected to a network, %d not connected (probing); %d "
+"with randomized addresses. Last update %s."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:20
+msgid ""
+"%d devices heard on %s (%d look like trackers); last scan %s, %d s long."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/airscan/common.js:72
+msgid "%d h ago"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:194
+msgid "%d min"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/airscan/common.js:71
+msgid "%d min ago"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/airscan/common.js:70
+msgid "%d s ago"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:59
+msgid "(a network not surveyed)"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:53
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:92
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:112
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:167
+msgid "(hidden)"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:59
+msgid "(not connected)"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/airscan/common.js:20
+msgid "2.4 GHz"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/airscan/common.js:21
+msgid "5 GHz"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/airscan/common.js:22
+msgid "6 GHz"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:51
+msgid "A BLE scan has started."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:150
+msgid "A network survey has started; this page updates when it finishes."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:244
+msgid ""
+"A sweep has started; the charts update when it finishes (about a minute per "
+"band)."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+msgid "Address"
+msgstr ""
+
+#: applications/luci-app-airscan/root/usr/share/luci/menu.d/luci-app-airscan.json:3
+msgid "Air Scan"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:55
+msgid "Air Scan: Bluetooth LE"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:103
+msgid "Air Scan: Clients"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:154
+msgid "Air Scan: Networks"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:11
+msgid "Air Scan: Settings"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:252
+msgid "Air Scan: Spectrum"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:47
+msgid "Alert"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:131
+msgid "Alerts"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:233
+msgid "All bands"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:94
+msgid "All clients"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:94
+msgid "All clients: the %d heard most recently"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:65
+msgid ""
+"Always accepted; a prefix such as 00:11:22 matches a whole vendor or AP. For "
+"APs that filter broadcast ARP."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:47
+msgid ""
+"An ARP probe from this AP on each of its L2 domains: a network that relays "
+"it over the air is bridged into your LAN. With one of your SSIDs it is "
+"verified; with another SSID it is a wired rogue; one of your SSIDs that "
+"never relays it is an evil twin."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+msgid "Average"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:68
+msgid "BLE survey"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:19
+msgid "BLE survey error: %s"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:66
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:47
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+msgid "BSSID"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:172
+msgid "Band"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:17
+#: applications/luci-app-airscan/root/usr/share/luci/menu.d/luci-app-airscan.json:42
+msgid "Bluetooth LE"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:172
+msgid "Busy"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:85
+msgid "By channel"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:84
+msgid "By network"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/airscan/common.js:109
+msgid ""
+"Cannot read the airscan service. Is it running (System > Startup)? After "
+"installing this page, log in again."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:43
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:66
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:85
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:47
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:86
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:172
+msgid "Channel"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:204
+msgid "Channel %d (%d MHz)"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:77
+msgid "Channel %d (%d MHz): %.1f%% busy, noise %d dBm"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:103
+msgid "Channel %d: %d samples at %d dBm"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:204
+msgid "Channel detail"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:201
+msgid "Channel occupancy"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:132
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:207
+msgid "Channels"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+msgid "Class"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:129
+msgid "Click a channel above to see its spectrum."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:24
+#: applications/luci-app-airscan/root/usr/share/luci/menu.d/luci-app-airscan.json:33
+msgid "Clients"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:86
+msgid "Clients heard"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:29
+msgid "Deauthentication flood"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:90
+msgid ""
+"Devices heard that are connected to no network: phones and laptops looking "
+"for one, usually with wildcard probes that name no SSID."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:38
+msgid "Dwell per channel"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:19
+msgid "Enabled"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:50
+msgid "Evil twin after"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:27
+msgid ""
+"Evil twin: one of your SSIDs on a network that never relays the wired probes"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:26
+msgid "FFT size"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:43
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:66
+msgid "First heard"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:42
+msgid "Forget a client after"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:81
+msgid "Forget a device after"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:66
+msgid "Frames"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:15
+msgid "General"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+msgid "Generation"
+msgstr ""
+
+#: applications/luci-app-airscan/root/usr/share/rpcd/acl.d/luci-app-airscan.json:3
+msgid "Grant access to the airscan survey and its settings"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:43
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:66
+msgid "Last heard"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:128
+msgid "Last network survey %s (%s); %d networks, %d clients heard."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:43
+msgid "Looking for"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:43
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:66
+msgid "MAC"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:172
+msgid "MHz"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+msgid "Maker"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+msgid "Name"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:34
+msgid "Network survey every"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:86
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:133
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:172
+#: applications/luci-app-airscan/root/usr/share/luci/menu.d/luci-app-airscan.json:24
+msgid "Networks"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:45
+msgid "No alerts."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:42
+msgid "No devices heard yet."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:100
+msgid "No networks heard yet."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:197
+msgid ""
+"No spectral data yet: the first sweep runs a few minutes after airscan "
+"starts."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:172
+msgid "Noise"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:91
+msgid "None heard yet."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:88
+msgid "Not connected (probing)"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:64
+msgid ""
+"Other APs of yours relay the probes too: list their SSIDs (or BSSIDs) as "
+"trusted under Settings, or they show as wired rogues."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+msgid "Peak"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:202
+msgid "Power density"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:43
+msgid "Probe requests"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:55
+msgid "Probe settled channels every"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:66
+msgid "Probes for"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:66
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:84
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:47
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+msgid "SSID"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:86
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:172
+msgid "SSIDs"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:62
+msgid ""
+"SSIDs served by your other APs. The SSIDs this AP serves count by themselves."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:30
+msgid "Samples per channel"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:71
+msgid "Scan every"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:76
+msgid "Scan for"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:53
+msgid "Scan now"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:191
+msgid "Scan radio %s; last sweep %s (%s), %d channels; next sweep in about %s."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+msgid "Security"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+msgid "Seen"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+msgid "Services"
+msgstr ""
+
+#: applications/luci-app-airscan/root/usr/share/luci/menu.d/luci-app-airscan.json:51
+msgid "Settings"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:43
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:47
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+msgid "Signal"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:47
+msgid "Since"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:22
+msgid "Spectral sweep every"
+msgstr ""
+
+#: applications/luci-app-airscan/root/usr/share/luci/menu.d/luci-app-airscan.json:15
+msgid "Spectrum"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:28
+msgid "Spoofed: this AP's own BSSID heard where it is not"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:86
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:172
+msgid "Strongest"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:152
+msgid "Survey now"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:246
+msgid "Sweep now"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:255
+msgid ""
+"The dedicated scan radio samples each channel with the spectral scan (20 MHz "
+"windows on 2.4 and 5 GHz, wider ones on 6 GHz); the serving radios never "
+"leave their channels."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:12
+msgid ""
+"The survey runs on the dedicated scan radio only; the serving radios never "
+"scan."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:241
+msgid "The sweep could not be started: %s"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:64
+msgid "Trusted BSSIDs"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:24
+msgid "Type"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:47
+msgid "VLANs"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:107
+msgid "Width"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:86
+msgid "Widths"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:46
+msgid "Wired probe"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:26
+msgid ""
+"Wired rogue: relays this AP's wired probes, but is not one of your SSIDs"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:61
+msgid "Your SSIDs"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:16
+msgid "Your networks"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:30
+msgid "about 0.23 ms each"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:50
+msgid "any network"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/ble.js:32
+msgid "beacon"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:152
+msgid "blue: average, amber: peak, grey: noise floor (dBm per FFT bin)"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:22
+msgid "deauth flood"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:50
+msgid "dwells without a relayed probe"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:20
+msgid "evil twin"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:26
+msgid ""
+"in-band bins are half of this; a QCA988x scan radio (ath10k, the C-260's) "
+"takes at most 256"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:38
+msgid "milliseconds, for the client survey"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:18
+msgid "neighbour"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:118
+msgid "open"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:123
+msgid ""
+"power of each sample (dBm), coloured by how many samples; dashed: the busy "
+"threshold"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:48
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/clients.js:71
+msgid "random"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:22
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:34
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:71
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:76
+msgid "seconds"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:42
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:81
+msgid "seconds unheard"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/settings.js:56
+msgid ""
+"seconds. A channel is probed while a network heard there has no verdict yet, "
+"and otherwise this often: each probe is a broadcast that APs may copy to "
+"every client."
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/spectrum.js:84
+msgid ""
+"share of samples above %d dBm per 20 MHz (+3 dB per doubling of a window's "
+"width)"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:21
+msgid "spoofed BSSID"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:13
+msgid "this AP"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:14
+msgid "trusted"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:15
+msgid "verified"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:16
+msgid "verified (sibling)"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:19
+msgid "wired rogue"
+msgstr ""
+
+#: applications/luci-app-airscan/htdocs/luci-static/resources/view/airscan/networks.js:17
+msgid "your SSID, not yet verified"
+msgstr ""

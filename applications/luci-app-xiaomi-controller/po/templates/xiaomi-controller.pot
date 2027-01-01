@@ -1,0 +1,410 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8"
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:39
+msgid "Access point"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:262
+msgid "Animation speed"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:194
+msgid "Automatic (45–85 °C)"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:196
+msgid "Balanced (45–75 °C)"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:208
+msgid "Breathing"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:210
+msgid "CPU load"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:82
+msgid "Choose a color"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:171
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:173
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:183
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:184
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:185
+msgid "Collecting data..."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/root/usr/libexec/xiaomi-nfc.uc:179
+msgid "Configuration changed during NFC update."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/root/usr/share/luci/menu.d/luci-app-xiaomi-controller.json:3
+msgid "Control"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:24
+msgid ""
+"Disabling NFC clears the tag. Saved content is restored at boot and when "
+"wireless settings change. WPA3-only networks are not supported."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:23
+msgid "Enable NFC"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:203
+msgid "Enable RGB lighting"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:62
+msgid "Encryption"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/root/usr/libexec/xiaomi-nfc.uc:139
+msgid "Enter a URI, for example https://example.com"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:98
+msgid "Enter a color in #RRGGBB format."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:102
+msgid "Enter a time in HH:MM format."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:58
+msgid "Enter a valid URI (up to 1900 UTF-8 bytes)."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:269
+msgid "Enter a valid interface or device name (up to 15 characters)."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:274
+msgid ""
+"Equal start and end times cover the whole day. Time ranges may cross "
+"midnight."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:187
+msgid "Fan"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:112
+msgid "Fan control failed; requesting full speed"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:107
+msgid "Fan controller unavailable"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:192
+msgid "Fan profile"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:167
+msgid "Fan speed"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:111
+msgid "Fan stalled; requesting full speed"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:180
+msgid "Fan, RGB lighting and NFC control for supported Xiaomi routers."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:171
+msgid "Fault"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/root/usr/share/rpcd/acl.d/luci-app-xiaomi-controller.json:3
+msgid "Grant access to Xiaomi fan, RGB lighting and NFC control"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:169
+msgid "Hottest sensor"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:125
+msgid "Invalid NFC option: %s"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/root/usr/libexec/xiaomi-nfc.uc:42
+msgid "Invalid NFC read response."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/root/usr/libexec/xiaomi-nfc.uc:111
+msgid "Invalid Wi-Fi key."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:206
+msgid "Lighting mode"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:36
+msgid "Link (URI)"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:265
+msgid "Logical interface or network device, for example wan or pppoe-wan."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:36
+msgid "Manual Wi-Fi"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:53
+msgid "Maximum 1900 UTF-8 bytes."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:260
+msgid "Maximum brightness"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:286
+msgid "Maximum night brightness"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:261
+msgid "Minimum brightness"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/root/usr/libexec/xiaomi-nfc.uc:35
+msgid "NFC I2C transfer failed."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:159
+msgid "NFC disabled."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:158
+msgid "NFC hardware unavailable."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:123
+msgid "NFC rollback failed."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/root/usr/libexec/xiaomi-nfc.uc:174
+msgid "NFC verification failed."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:60
+msgid "Network name (SSID)"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:210
+msgid "Network traffic"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:280
+msgid "Night brightness"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:285
+msgid "Night end"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:284
+msgid "Night start"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:64
+msgid "No password"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:116
+msgid "None"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:279
+msgid "Off time"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:278
+msgid "On time"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:168
+msgid "PWM output"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:67
+msgid "Password"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:72
+msgid "Password must contain 8–63 bytes or 64 hexadecimal digits."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:197
+msgid "Performance (38–65 °C)"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:250
+msgid "Primary color"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:195
+msgid "Quiet (52–80 °C)"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:188
+msgid "RGB lighting"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:114
+msgid "RGB lighting control failed"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:209
+msgid "Rainbow"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:35
+msgid "Router Wi-Fi"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:165
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:174
+msgid "Running"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:21
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:190
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:201
+msgid "Runtime status"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:61
+#: applications/luci-app-xiaomi-controller/root/usr/libexec/xiaomi-nfc.uc:107
+msgid "SSID must contain 1–32 UTF-8 bytes."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:273
+msgid "Scheduled lighting"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:255
+msgid "Secondary color"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:49
+#: applications/luci-app-xiaomi-controller/root/usr/libexec/xiaomi-nfc.uc:125
+msgid "Selected AP is unavailable or uses unsupported security."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:263
+msgid "Sensitivity"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:165
+msgid "Service"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:208
+msgid "Static"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:165
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:174
+msgid "Stopped"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:34
+msgid "Tag content"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:166
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:210
+msgid "Temperature"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:108
+msgid "Temperature unavailable; requesting full fan speed"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:35
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:51
+msgid "Text"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:54
+#: applications/luci-app-xiaomi-controller/root/usr/libexec/xiaomi-nfc.uc:136
+msgid "Text must contain 1–1900 UTF-8 bytes."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:264
+msgid "Traffic interface"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:209
+msgid "Two-color fade"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:55
+msgid "URL"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:110
+msgid "Unable to confirm fan output; requesting full speed"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/root/usr/libexec/xiaomi-nfc.uc:71
+msgid "Unable to create NFC configuration snapshot."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/root/usr/libexec/xiaomi-nfc.uc:202
+msgid "Unable to lock NFC update."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/root/usr/libexec/xiaomi-nfc.uc:82
+msgid "Unable to parse NFC configuration."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/root/usr/libexec/xiaomi-nfc.uc:79
+msgid "Unable to read NFC configuration."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:109
+msgid "Unable to read fan output; requesting full speed"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:113
+msgid "Unable to write RGB lighting output"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:116
+msgid "Unknown error"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/root/usr/libexec/xiaomi-nfc.uc:209
+msgid "Unsupported NFC mode."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/root/usr/libexec/xiaomi-nfc.uc:130
+msgid "Unsupported security."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:193
+msgid ""
+"Uses the highest valid thermal-zone temperature, with hysteresis, a startup "
+"boost and full-speed recovery on faults."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:170
+msgid "Valid sensors"
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:159
+msgid "Written."
+msgstr ""
+
+#: applications/luci-app-xiaomi-controller/htdocs/luci-static/resources/view/xiaomi-controller.js:179
+#: applications/luci-app-xiaomi-controller/root/usr/share/luci/menu.d/luci-app-xiaomi-controller.json:10
+msgid "Xiaomi Control"
+msgstr ""
