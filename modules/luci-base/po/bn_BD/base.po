@@ -2017,7 +2017,7 @@ msgstr ""
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/10_system.js:120
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/processes.js:68
 msgid "CPU usage (%)"
-msgstr ""
+msgstr "CPU ব্যবহার (%)"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:196
 msgid "Cache"

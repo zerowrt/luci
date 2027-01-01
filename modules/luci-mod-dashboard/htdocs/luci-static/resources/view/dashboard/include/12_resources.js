@@ -40,7 +40,7 @@ function progressbar(percent, text) {
 
 return baseclass.extend({
 	widgets: [
-		{ id: 'cpu', slot: 'cards', title: _('CPU usage'), order: 20 },
+		{ id: 'cpu', slot: 'cards', title: _('CPU usage (%)'), order: 20 },
 		{ id: 'memory', slot: 'cards', title: _('Memory'), order: 30 },
 		{ id: 'load', slot: 'cards', title: _('Load average'), order: 80, hidden: true },
 		{ id: 'system', slot: 'charts', title: _('System load'), order: 20 },
@@ -84,7 +84,7 @@ return baseclass.extend({
 	renderCpuCard(cpu, cores, load) {
 		return charts.kpi({
 			icon: 'cpu',
-			title: _('CPU usage'),
+			title: _('CPU usage (%)'),
 			value: [ cpu ? '%d%%'.format(Math.round(cpu.cpu.busy)) : '-' ],
 			sub: cpu ? [ N_(cores, '%d core', '%d cores').format(cores), load ? _('load %.2f').format(load[0]) : null ]
 				: [ E('em', {}, [ history.status() ]) ]
@@ -159,7 +159,7 @@ return baseclass.extend({
 			progressbar(share.busy, '%.1f%%'.format(share.busy))
 		];
 
-		rows.push(cpu ? core(_('CPU usage'), cpu.cpu) : [ _('CPU usage'), pending() ]);
+		rows.push(cpu ? core(_('CPU usage (%)'), cpu.cpu) : [ _('CPU usage (%)'), pending() ]);
 
 		if (cpu && Object.keys(cpu).length > 2)
 			Object.keys(cpu).filter(name => name != 'cpu' && cpu[name] != null).forEach(name => {
